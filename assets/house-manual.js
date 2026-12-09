@@ -1,0 +1,571 @@
+/* OpenDoor House Manual – seven site languages, version 1.3. */
+(() => {
+'use strict';
+const data={
+  "it": {
+    "title": "Manuale della casa",
+    "intro": "Benvenuti in OpenDoor. Prendetevi cura della casa come fareste con la vostra.",
+    "quick": [
+      "Vietato fumare, anche sigarette elettroniche e IQOS, salvo sul balcone.",
+      "Niente animali domestici, salvo gli obblighi applicabili agli animali di assistenza.",
+      "Solo ospiti registrati; niente visitatori, feste o eventi.",
+      "Silenzio dalle 22:00 alle 08:00.",
+      "Vietati candele, incensi e fiamme libere estranee alla cucina.",
+      "Non usate insieme più apparecchi ad alto consumo. Non scollegate o modificate i dispositivi smart.",
+      "Non spostate arredi e dotazioni. Sorvegliate i bambini. Segnalate subito guasti e danni."
+    ],
+    "checkout": "Check-out entro le 10:00",
+    "green": "Risparmio energetico e riduzione delle emissioni di CO₂",
+    "temp": "Temperatura di riferimento in tutta la casa",
+    "schedule": "Programmazione dello scaldabagno – tutto l’anno",
+    "water": "Manca l’acqua calda? Chiamate subito il gestore: può attivare lo scaldabagno da remoto, anche fuori orario, e verificare eventuali guasti. Non scollegatelo né modificatene le impostazioni.",
+    "sections": [
+      [
+        "Accesso e soggiorno",
+        "Gli orari di accesso vengono comunicati direttamente. Arrivo anticipato e partenza posticipata solo previo accordo. Non condividete il codice; chiudete e verificate le porte dell’appartamento e del condominio. Le chiavi fisiche servono solo per l’ingresso condominiale. In caso di smarrimento o problemi chiamateci subito; non forzate le serrature. Eventuali costi documentati imputabili agli ospiti potranno essere addebitati. Rispettate i residenti e lasciate liberi e puliti gli spazi comuni."
+      ],
+      [
+        "Energia e comfort",
+        "Riscaldamento e climatizzazione sono gestiti automaticamente in tutta la casa. Potete regolare la temperatura manualmente con buon senso; tenete chiuse porte e finestre durante il funzionamento, non coprite i termosifoni ed evitate sprechi. Non cambiate le programmazioni. La fornitura elettrica ha potenza limitata: usate in momenti diversi phon, bollitore, macchina del caffè, pompa di calore e altri apparecchi energivori. Lo scaldabagno può accendersi automaticamente."
+      ],
+      [
+        "Smart Home e sicurezza elettrica",
+        "Usate normalmente luci, interruttori e apparecchi. Non scollegate, spostate, resettate o riconfigurate prese smart, termostati, router, centraline e dispositivi installati; non liberate prese occupate da questi. In caso di guasto non intervenite: chiamateci. Solo se necessario per evitare un pericolo e se è possibile farlo senza rischi, interrompete l’alimentazione mediante un comando normalmente accessibile. Non toccate apparecchi bagnati, surriscaldati o danneggiati."
+      ],
+      [
+        "Cucina e bagno",
+        "Pulite stoviglie e superfici dopo l’uso, riponete gli utensili, proteggete i piani da pentole calde e sorvegliate la cottura. Non versate grassi o residui negli scarichi. Nel WC solo carta igienica; altri rifiuti nei cestini. Usate gli asciugamani per l’igiene personale, non per trucco, scarpe o superfici."
+      ],
+      [
+        "Biancheria, arredi e rifiuti",
+        "Biancheria e asciugamani puliti all’arrivo; cambio gratuito per soggiorni superiori a sette giorni, da concordare. Riponete gli oggetti al loro posto e non spostate mobili o dotazioni. Raccogliamo noi i rifiuti: lasciate i sacchetti ben chiusi all’ingresso, dentro l’appartamento e senza ostruire il passaggio, mai negli spazi comuni."
+      ],
+      [
+        "Balcone e fumo",
+        "Fumate solo sul balcone, con porta chiusa e posacenere. Non gettate cenere, mozziconi o oggetti all’esterno. Potete stendere vestiti e asciugamani fissandoli bene; non appoggiate oggetti sulla ringhiera. Gli ospiti rispondono degli eventuali danni causati dalla caduta dei loro oggetti nei limiti di legge."
+      ],
+      [
+        "SICUREZZA DEI BAMBINI",
+        "L’appartamento è al quinto piano. Sorvegliate sempre i bambini, soprattutto vicino a balcone, finestre, apparecchi elettrici e superfici calde. Non lasciateli soli sul balcone e non permettete che si arrampichino su ringhiere, mobili o davanzali."
+      ],
+      [
+        "Privacy e identificazione",
+        "Il gestore verifica personalmente a distanza l’identità di ciascun ospite all’arrivo tramite il dispositivo EZVIZ all’ingresso e il relativo documento. Nessun riconoscimento biometrico automatizzato. Sono installati dispositivi video esterni all’ingresso e sul balcone per sicurezza e, all’ingresso, verifica degli accessi. Quello sul balcone inquadra il balcone e non registra audio."
+      ],
+      [
+        "Dispositivi di sicurezza e danni",
+        "Non toccate, scollegate, coprite, rimuovete o manomettete sensori, allarmi e dispositivi di sicurezza. Se non funzionano, chiamateci: interverremo noi. Segnalate subito danni e guasti; non riparateli autonomamente. Danni imputabili agli ospiti, macchie che richiedono trattamenti straordinari, sostituzioni, riparazioni e rimozione dell’odore di fumo potranno comportare l’addebito dei costi documentati secondo le condizioni di prenotazione e la legge."
+      ],
+      [
+        "È saltata la corrente?",
+        "Spegnete gli apparecchi energivori. Scendete con le scale al piano terra (0), proseguite per l’ulteriore rampa: al termine trovate i contatori. Individuate quello con scritto OPENDOOR. Solo in caso di normale sovraccarico e in sicurezza riattivate la leva. Se non torna la corrente o salta di nuovo chiamateci. Non toccate altri contatori o componenti; con acqua, scintille o odore di bruciato non intervenite."
+      ],
+      [
+        "Perdita d’acqua, Wi-Fi o accesso",
+        "Se c’è una perdita, chiudete, se accessibile in sicurezza, la valvola dell’acqua accanto al WC in bagno e chiamateci subito. Non usate dispositivi elettrici vicino all’acqua. Per il Wi-Fi controllate la rete ospiti, senza resettare il router. Per problemi di accesso chiamateci, senza forzare la serratura."
+      ],
+      [
+        "Allarmi ed emergenze",
+        "Per incendio, fumo, sospetto monossido di carbonio o pericolo immediato uscite in sicurezza usando le scale, non l’ascensore, e chiamate il 112. Per qualsiasi problema di soggiorno siamo sempre a disposizione: chiamateci."
+      ],
+      [
+        "Prima di partire",
+        "Riponete gli oggetti, lasciate pulite le stoviglie, gli asciugamani in bagno e la biancheria sui letti. Lasciate i sacchetti chiusi all’ingresso. Spegnete luci, TV e climatizzatore senza scollegare i dispositivi smart né cambiare le programmazioni. Chiudete finestre e balcone; controllate gli effetti personali, restituite le chiavi del condominio come indicato e chiudete la porta d’ingresso con il codice, verificando che sia bloccata. Se ritroviamo oggetti dimenticati, organizziamo su richiesta la spedizione a vostro carico."
+      ]
+    ],
+    "privacy": "ALL’INTERNO DEGLI AMBIENTI ABITATIVI NON SONO INSTALLATE TELECAMERE.",
+    "clean": "Non è necessario effettuare le pulizie dell’appartamento. Vi chiediamo semplicemente di lasciarlo in condizioni rispettose.",
+    "contact": "Assistenza OpenDoor – siamo sempre a disposizione",
+    "primary": "Contatto principale",
+    "secondary": "Contatto secondario",
+    "emergency": "Emergenze e pericolo immediato",
+    "close": "Chiudete la porta dell’appartamento con il codice e verificate che sia bloccata.",
+    "waste": "Raccogliamo noi i rifiuti. Lasciate i sacchetti ben chiusi all’ingresso, dentro l’appartamento, senza ostacolare il passaggio."
+  },
+  "en": {
+    "title": "House Manual",
+    "intro": "Welcome to OpenDoor. Please take care of the apartment as you would your own home.",
+    "quick": [
+      "No smoking, including e-cigarettes and IQOS, except on the balcony.",
+      "No pets, subject to applicable assistance animal requirements.",
+      "Registered guests only; no visitors, parties or events.",
+      "Quiet hours: 22:00–08:00.",
+      "No candles, incense or open flames unrelated to normal cooking.",
+      "Do not run several high-power appliances together or unplug or reconfigure smart devices.",
+      "Do not move furniture or equipment. Supervise children and report faults or damage immediately."
+    ],
+    "checkout": "Check-out by 10:00",
+    "green": "Saving energy and reducing CO₂ emissions",
+    "temp": "Reference temperature throughout the apartment",
+    "schedule": "Water heater schedule – all year",
+    "water": "No hot water? Call the host immediately. We can activate the water heater remotely, even outside scheduled hours, and check for faults. Do not unplug it or change its settings.",
+    "sections": [
+      [
+        "Access and your stay",
+        "Arrival times are communicated directly. Early arrival and late departure must be agreed in advance. Do not share the code; close and check the apartment and building doors. Physical keys are only for the building entrance. If lost or access fails, call us immediately; do not force locks. Documented costs attributable to guests may be charged. Respect residents and keep common areas clean and clear."
+      ],
+      [
+        "Energy and comfort",
+        "Heating and air conditioning are managed automatically throughout the apartment. Adjust the temperature manually with care; keep doors and windows closed while operating, do not cover radiators and avoid waste. Do not change schedules. Electricity capacity is limited: use hairdryers, kettles, coffee machines, heat pumps and other high-power devices at different times. The water heater can start automatically."
+      ],
+      [
+        "Smart home and electrical safety",
+        "Use lights, switches and appliances normally. Do not unplug, move, reset or reconfigure smart plugs, thermostats, routers, hubs or installed devices, or free sockets they occupy. If anything fails, call us rather than intervening. Only if needed to prevent danger and safe to do so, switch off power using a normally accessible control. Do not touch wet, overheated or damaged appliances."
+      ],
+      [
+        "Kitchen and bathroom",
+        "Clean dishes and surfaces after use, put utensils back, protect surfaces from hot pans and supervise cooking. Do not pour grease or food waste down drains. Only toilet paper goes in the toilet; use bins for other waste. Towels are for personal hygiene, not makeup, shoes or cleaning surfaces."
+      ],
+      [
+        "Linen, furnishings and waste",
+        "Clean linen and towels are provided on arrival; a free change is available for stays over seven days by arrangement. Put items back and do not move furniture or equipment. We collect waste: leave securely closed bags inside the entrance without blocking access, never in communal areas."
+      ],
+      [
+        "Balcony and smoking",
+        "Smoke only on the balcony, with the door closed and an ashtray. Never throw ash, cigarette ends or objects outside. Secure clothes and towels when drying them; do not place items on the railing. Guests are responsible for damage caused by their falling belongings within legal limits."
+      ],
+      [
+        "CHILD SAFETY",
+        "The apartment is on the fifth floor. Always supervise children, especially near the balcony, windows, electrical appliances and hot surfaces. Never leave them alone on the balcony or allow climbing on railings, furniture or windowsills."
+      ],
+      [
+        "Privacy and identification",
+        "At arrival the host personally checks each guest’s identity remotely using the EZVIZ entrance device and identity document. No automated biometric recognition is used. Exterior video devices are installed at the entrance and balcony for security and, at the entrance, access verification. The balcony device covers the balcony and does not record audio."
+      ],
+      [
+        "Safety devices and damage",
+        "Do not touch, unplug, cover, remove or tamper with sensors, alarms or safety devices. If they fail, call us; we will intervene. Report damage and faults immediately; do not repair them yourself. Documented costs for guest-caused damage, extraordinary stain treatment, replacements, repairs or smoke removal may be charged under booking terms and applicable law."
+      ],
+      [
+        "Power outage",
+        "Switch off high-power appliances. Take the stairs to the ground floor (0), then down the additional flight; the meters are at the bottom. Find the one marked OPENDOOR. Only for a normal overload and if safe, reset its lever. If power does not return or trips again, call us. Do not touch other meters or components; do not intervene if there is water, sparking or a burning smell."
+      ],
+      [
+        "Water leak, Wi-Fi or access",
+        "For a leak, close the water valve beside the toilet in the bathroom if safely accessible and call us immediately. Do not use electrical devices near water. For Wi-Fi, check the guest network without resetting the router. For access problems, call us rather than forcing the lock."
+      ],
+      [
+        "Alarms and emergencies",
+        "For fire, smoke, suspected carbon monoxide or immediate danger, leave safely by the stairs, not the lift, and call 112. For any stay-related issue we are always available: call us."
+      ],
+      [
+        "Before leaving",
+        "Put items back; leave dishes clean, used towels in the bathroom and linen on beds. Leave closed waste bags inside the entrance. Switch off lights, TV and air conditioning without unplugging smart devices or changing schedules. Close windows and balcony door, check belongings, return building keys as instructed and lock the entrance door with the code; verify it is locked. Found belongings can be shipped on request at your expense."
+      ]
+    ],
+    "privacy": "NO CAMERAS ARE INSTALLED INSIDE THE LIVING AREAS.",
+    "clean": "You do not need to clean the apartment. Please simply leave it in a respectful condition.",
+    "contact": "OpenDoor assistance – we are always available",
+    "primary": "Primary contact",
+    "secondary": "Secondary contact",
+    "emergency": "Emergencies and immediate danger",
+    "close": "Lock the apartment door with the code and check that it is locked.",
+    "waste": "We collect waste. Leave securely closed bags inside the apartment entrance without obstructing access."
+  },
+  "de": {
+    "title": "Haushandbuch",
+    "intro": "Willkommen bei OpenDoor. Bitte behandeln Sie die Wohnung wie Ihr eigenes Zuhause.",
+    "quick": [
+      "Rauchen, auch E-Zigaretten und IQOS, nur auf dem Balkon.",
+      "Keine Haustiere; geltende Vorschriften für Assistenztiere bleiben unberührt.",
+      "Nur registrierte Gäste; keine Besucher, Partys oder Veranstaltungen.",
+      "Ruhezeit: 22:00–08:00.",
+      "Keine Kerzen, Räucherstäbchen oder offenen Flammen außerhalb des normalen Kochens.",
+      "Keine leistungsstarken Geräte gleichzeitig betreiben; Smart-Geräte nicht ausstecken oder umkonfigurieren.",
+      "Möbel und Ausstattung nicht verschieben. Kinder beaufsichtigen; Schäden und Störungen sofort melden."
+    ],
+    "checkout": "Check-out bis 10:00 Uhr",
+    "green": "Energie sparen und CO₂-Emissionen reduzieren",
+    "temp": "Richttemperatur in der gesamten Wohnung",
+    "schedule": "Zeitprogramm des Warmwasserboilers – ganzjährig",
+    "water": "Kein Warmwasser? Rufen Sie sofort den Gastgeber an. Wir können den Boiler auch außerhalb der Zeiten aus der Ferne einschalten und Störungen prüfen. Nicht ausstecken oder Einstellungen ändern.",
+    "sections": [
+      [
+        "Zugang und Aufenthalt",
+        "Die Ankunftszeit wird direkt mitgeteilt. Frühe Anreise und spätere Abreise nur nach Absprache. Code nicht weitergeben; Wohnungs- und Haustür schließen und prüfen. Physische Schlüssel sind nur für den Hauseingang. Bei Verlust oder Zugangsproblemen sofort anrufen; Schlösser nicht gewaltsam öffnen. Nachgewiesene, von Gästen verursachte Kosten können berechnet werden. Bewohner respektieren; Gemeinschaftsflächen sauber und frei halten."
+      ],
+      [
+        "Energie und Komfort",
+        "Heizung und Klimaanlage werden in der ganzen Wohnung automatisch geregelt. Temperatur manuell mit Bedacht einstellen; während des Betriebs Türen und Fenster schließen, Heizkörper nicht abdecken und Energieverschwendung vermeiden. Zeitprogramme nicht ändern. Die elektrische Leistung ist begrenzt: Föhn, Wasserkocher, Kaffeemaschine, Wärmepumpe und andere leistungsstarke Geräte zeitversetzt verwenden. Der Boiler kann automatisch einschalten."
+      ],
+      [
+        "Smart Home und elektrische Sicherheit",
+        "Licht, Schalter und Geräte normal benutzen. Smart-Steckdosen, Thermostate, Router, Steuerzentralen und installierte Geräte nicht ausstecken, versetzen, zurücksetzen oder umkonfigurieren; belegte Steckdosen nicht freimachen. Bei Störungen anrufen, nicht selbst eingreifen. Nur wenn zur Gefahrenabwehr nötig und sicher möglich, die Stromzufuhr über ein normalerweise zugängliches Bedienelement abschalten. Nasse, überhitzte oder beschädigte Geräte nicht berühren."
+      ],
+      [
+        "Küche und Bad",
+        "Geschirr und Flächen reinigen, Utensilien zurücklegen, heiße Töpfe nicht ungeschützt abstellen und beim Kochen dabeibleiben. Kein Fett oder Essensreste in Abflüsse. Nur Toilettenpapier ins WC; andere Abfälle in den Mülleimer. Handtücher nur zur Körperpflege, nicht für Make-up, Schuhe oder Flächen."
+      ],
+      [
+        "Wäsche, Einrichtung und Abfall",
+        "Saubere Bettwäsche und Handtücher bei Ankunft; bei Aufenthalten über sieben Tagen kostenloser Wechsel nach Absprache. Gegenstände zurücklegen, Möbel und Ausstattung nicht verschieben. Wir entsorgen den Müll: verschlossene Beutel innen am Wohnungseingang abstellen, Durchgang frei halten, nie im Gemeinschaftsbereich."
+      ],
+      [
+        "Balkon und Rauchen",
+        "Nur auf dem Balkon rauchen, bei geschlossener Tür und mit Aschenbecher. Keine Asche, Kippen oder Gegenstände hinauswerfen. Kleidung und Handtücher beim Trocknen sichern; nichts aufs Geländer legen. Gäste haften im gesetzlichen Rahmen für Schäden durch herabfallende eigene Gegenstände."
+      ],
+      [
+        "KINDERSICHERHEIT",
+        "Die Wohnung liegt im fünften Stock. Kinder stets beaufsichtigen, besonders am Balkon, an Fenstern, Elektrogeräten und heißen Flächen. Nie allein auf den Balkon lassen; nicht auf Geländer, Möbel oder Fensterbänke klettern lassen."
+      ],
+      [
+        "Datenschutz und Identifizierung",
+        "Bei Ankunft prüft der Gastgeber persönlich aus der Ferne die Identität jedes Gastes über das EZVIZ-Gerät am Eingang und das Ausweisdokument. Keine automatisierte biometrische Erkennung. Außen sind Videogeräte am Eingang und Balkon zur Sicherheit installiert, am Eingang auch zur Zugangskontrolle. Das Balkongerät erfasst den Balkon und zeichnet keinen Ton auf."
+      ],
+      [
+        "Sicherheitsgeräte und Schäden",
+        "Sensoren, Alarme und Sicherheitsgeräte nicht berühren, ausstecken, abdecken, entfernen oder manipulieren. Bei Störung anrufen; wir kümmern uns darum. Schäden und Störungen sofort melden, nicht selbst reparieren. Nachgewiesene Kosten für von Gästen verursachte Schäden, Sonderreinigung von Flecken, Ersatz, Reparaturen oder Rauchgeruchsbeseitigung können nach Buchungsbedingungen und geltendem Recht berechnet werden."
+      ],
+      [
+        "Stromausfall",
+        "Leistungsstarke Geräte ausschalten. Über die Treppe ins Erdgeschoss (0), dann eine weitere Treppe hinunter; unten befinden sich die Zähler. Den Zähler mit OPENDOOR suchen. Nur bei normaler Überlastung und wenn sicher möglich den Hebel wieder einschalten. Kommt der Strom nicht zurück oder fällt erneut aus, anrufen. Andere Zähler oder Komponenten nicht berühren; bei Wasser, Funken oder Brandgeruch nicht eingreifen."
+      ],
+      [
+        "Wasserleck, WLAN oder Zugang",
+        "Bei Wasserleck das Ventil neben dem WC im Bad schließen, sofern sicher erreichbar, und sofort anrufen. Keine Elektrogeräte in Wassernähe benutzen. Beim WLAN Gastnetz prüfen, Router nicht zurücksetzen. Bei Zugangsproblemen anrufen, Schloss nicht gewaltsam öffnen."
+      ],
+      [
+        "Alarm und Notfälle",
+        "Bei Feuer, Rauch, Verdacht auf Kohlenmonoxid oder unmittelbarer Gefahr das Gebäude sicher über die Treppe verlassen, nicht den Aufzug benutzen, und 112 anrufen. Bei allen Anliegen zum Aufenthalt sind wir jederzeit erreichbar."
+      ],
+      [
+        "Vor der Abreise",
+        "Gegenstände zurücklegen, Geschirr sauber, Handtücher im Bad und Bettwäsche auf den Betten lassen. Geschlossene Müllbeutel innen am Eingang abstellen. Licht, TV und Klimaanlage ausschalten, Smart-Geräte angeschlossen lassen und Programme nicht ändern. Fenster und Balkontür schließen, persönliche Dinge prüfen, Hausschlüssel wie angewiesen zurückgeben und Wohnungstür mit Code verriegeln; Verriegelung prüfen. Gefundene Gegenstände versenden wir auf Wunsch auf Ihre Kosten."
+      ]
+    ],
+    "privacy": "IN DEN WOHNRÄUMEN SIND KEINE KAMERAS INSTALLIERT.",
+    "clean": "Sie müssen die Wohnung nicht reinigen. Bitte hinterlassen Sie sie einfach in einem respektvollen Zustand.",
+    "contact": "OpenDoor-Hilfe – wir sind jederzeit erreichbar",
+    "primary": "Erster Kontakt",
+    "secondary": "Zweiter Kontakt",
+    "emergency": "Notfälle und unmittelbare Gefahr",
+    "close": "Wohnungstür mit dem Code verriegeln und Verriegelung prüfen.",
+    "waste": "Wir entsorgen den Müll. Verschlossene Beutel innen am Wohnungseingang abstellen und den Durchgang frei halten."
+  },
+  "fr": {
+    "title": "Guide de la maison",
+    "intro": "Bienvenue chez OpenDoor. Prenez soin du logement comme de votre propre maison.",
+    "quick": [
+      "Interdiction de fumer, y compris cigarettes électroniques et IQOS, sauf sur le balcon.",
+      "Pas d’animaux domestiques, sous réserve des obligations concernant les animaux d’assistance.",
+      "Uniquement les voyageurs enregistrés ; pas de visiteurs, fêtes ou événements.",
+      "Heures de tranquillité : 22 h–8 h.",
+      "Pas de bougies, d’encens ou de flammes nues hors cuisson normale.",
+      "N’utilisez pas plusieurs appareils puissants ensemble ; ne débranchez ni ne reconfigurez les appareils connectés.",
+      "Ne déplacez pas le mobilier. Surveillez les enfants et signalez immédiatement pannes et dommages."
+    ],
+    "checkout": "Départ avant 10 h",
+    "green": "Économies d’énergie et réduction des émissions de CO₂",
+    "temp": "Température de référence dans tout le logement",
+    "schedule": "Programmation du chauffe-eau – toute l’année",
+    "water": "Pas d’eau chaude ? Appelez immédiatement le gestionnaire. Nous pouvons activer le chauffe-eau à distance, même hors horaires, et vérifier les pannes. Ne le débranchez pas et ne modifiez pas ses réglages.",
+    "sections": [
+      [
+        "Accès et séjour",
+        "Les horaires d’arrivée sont communiqués directement. Arrivée anticipée et départ tardif sur accord préalable. Ne partagez pas le code ; fermez et vérifiez les portes du logement et de l’immeuble. Les clés physiques servent uniquement à l’entrée de l’immeuble. En cas de perte ou de problème, appelez-nous immédiatement, sans forcer la serrure. Les frais justifiés imputables aux voyageurs pourront être facturés. Respectez les résidents et gardez les espaces communs propres et dégagés."
+      ],
+      [
+        "Énergie et confort",
+        "Chauffage et climatisation sont gérés automatiquement dans tout le logement. Réglez la température manuellement avec bon sens ; fermez portes et fenêtres pendant le fonctionnement, ne couvrez pas les radiateurs et évitez le gaspillage. Ne modifiez pas les programmes. La puissance électrique est limitée : utilisez séparément sèche-cheveux, bouilloire, machine à café, pompe à chaleur et autres appareils puissants. Le chauffe-eau peut démarrer automatiquement."
+      ],
+      [
+        "Domotique et sécurité électrique",
+        "Utilisez normalement éclairage, interrupteurs et appareils. Ne débranchez, déplacez, réinitialisez ni reconfigurez prises connectées, thermostats, routeur, centrales et appareils installés ; ne libérez pas leurs prises. En cas de panne, appelez-nous sans intervenir. Uniquement pour éviter un danger et si cela est sans risque, coupez l’alimentation via une commande normalement accessible. Ne touchez pas les appareils mouillés, surchauffés ou endommagés."
+      ],
+      [
+        "Cuisine et salle de bains",
+        "Nettoyez vaisselle et surfaces, rangez les ustensiles, protégez les surfaces des casseroles chaudes et surveillez la cuisson. Ne versez ni graisse ni restes dans les canalisations. Uniquement du papier toilette dans les WC ; autres déchets dans les poubelles. Serviettes réservées à l’hygiène personnelle, pas au maquillage, aux chaussures ou aux surfaces."
+      ],
+      [
+        "Linge, mobilier et déchets",
+        "Linge et serviettes propres à l’arrivée ; changement gratuit pour les séjours de plus de sept jours, sur accord. Rangez les objets et ne déplacez pas meubles ou équipements. Nous collectons les déchets : laissez les sacs bien fermés à l’intérieur de l’entrée sans bloquer le passage, jamais dans les parties communes."
+      ],
+      [
+        "Balcon et tabac",
+        "Fumez uniquement sur le balcon, porte fermée, avec un cendrier. Ne jetez ni cendres, mégots ni objets dehors. Fixez bien vêtements et serviettes à sécher ; ne posez rien sur la rambarde. Les voyageurs répondent des dommages causés par la chute de leurs affaires dans les limites légales."
+      ],
+      [
+        "SÉCURITÉ DES ENFANTS",
+        "Le logement est au cinquième étage. Surveillez toujours les enfants, notamment près du balcon, des fenêtres, des appareils électriques et des surfaces chaudes. Ne les laissez jamais seuls sur le balcon ni grimper aux rambardes, meubles ou rebords de fenêtres."
+      ],
+      [
+        "Confidentialité et identification",
+        "À l’arrivée, le gestionnaire vérifie personnellement à distance l’identité de chaque voyageur via le dispositif EZVIZ à l’entrée et sa pièce d’identité. Aucune reconnaissance biométrique automatisée. Des dispositifs vidéo extérieurs sont installés à l’entrée et sur le balcon pour la sécurité, et à l’entrée pour la vérification des accès. Celui du balcon filme le balcon et n’enregistre pas le son."
+      ],
+      [
+        "Dispositifs de sécurité et dommages",
+        "Ne touchez, débranchez, couvrez, retirez ni manipulez capteurs, alarmes et dispositifs de sécurité. En cas de panne, appelez-nous : nous interviendrons. Signalez immédiatement dommages et pannes, sans réparer vous-même. Les frais justifiés de dommages imputables aux voyageurs, traitement exceptionnel des taches, remplacement, réparation ou élimination des odeurs de fumée pourront être facturés selon les conditions de réservation et la loi."
+      ],
+      [
+        "Coupure électrique",
+        "Éteignez les appareils puissants. Descendez par l’escalier au rez-de-chaussée (0), puis descendez encore une volée : les compteurs sont en bas. Repérez celui marqué OPENDOOR. Uniquement en cas de surcharge normale et sans risque, réenclenchez son levier. Si le courant ne revient pas ou disjoncte à nouveau, appelez-nous. Ne touchez pas les autres compteurs ou composants ; n’intervenez pas en présence d’eau, d’étincelles ou d’odeur de brûlé."
+      ],
+      [
+        "Fuite d’eau, Wi-Fi ou accès",
+        "En cas de fuite, fermez la vanne d’eau à côté des WC dans la salle de bains si elle est accessible sans risque et appelez-nous immédiatement. N’utilisez pas d’appareils électriques près de l’eau. Vérifiez le réseau Wi-Fi invités sans réinitialiser le routeur. Pour l’accès, appelez-nous sans forcer la serrure."
+      ],
+      [
+        "Alarmes et urgences",
+        "En cas d’incendie, fumée, suspicion de monoxyde de carbone ou danger immédiat, sortez en sécurité par les escaliers, pas l’ascenseur, et appelez le 112. Pour tout problème lié au séjour, nous sommes toujours disponibles."
+      ],
+      [
+        "Avant le départ",
+        "Rangez les objets ; laissez la vaisselle propre, les serviettes dans la salle de bains et le linge sur les lits. Laissez les sacs fermés à l’intérieur de l’entrée. Éteignez lumières, TV et climatisation sans débrancher les appareils connectés ni modifier les programmes. Fermez fenêtres et balcon, vérifiez vos affaires, rendez les clés de l’immeuble comme indiqué et verrouillez la porte avec le code ; vérifiez le verrouillage. Les objets retrouvés peuvent être expédiés à votre demande et à vos frais."
+      ]
+    ],
+    "privacy": "AUCUNE CAMÉRA N’EST INSTALLÉE À L’INTÉRIEUR DES ESPACES HABITABLES.",
+    "clean": "Il n’est pas nécessaire de faire le ménage du logement. Laissez-le simplement dans un état respectueux.",
+    "contact": "Assistance OpenDoor – toujours à votre disposition",
+    "primary": "Contact principal",
+    "secondary": "Contact secondaire",
+    "emergency": "Urgences et danger immédiat",
+    "close": "Verrouillez la porte du logement avec le code et vérifiez le verrouillage.",
+    "waste": "Nous collectons les déchets. Laissez les sacs fermés à l’intérieur de l’entrée, sans bloquer le passage."
+  },
+  "nl": {
+    "title": "Huishandleiding",
+    "intro": "Welkom bij OpenDoor. Zorg voor het appartement zoals voor uw eigen huis.",
+    "quick": [
+      "Roken, ook e-sigaretten en IQOS, uitsluitend op het balkon.",
+      "Geen huisdieren, behoudens toepasselijke verplichtingen voor assistentiedieren.",
+      "Alleen geregistreerde gasten; geen bezoekers, feesten of evenementen.",
+      "Rusttijd: 22:00–08:00.",
+      "Geen kaarsen, wierook of open vuur buiten normaal koken.",
+      "Gebruik niet meerdere krachtige apparaten tegelijk; koppel slimme apparaten niet los en wijzig hun instellingen niet.",
+      "Verplaats geen meubels of apparatuur. Houd toezicht op kinderen en meld schade of storingen direct."
+    ],
+    "checkout": "Uitchecken uiterlijk 10:00",
+    "green": "Energie besparen en CO₂-uitstoot verminderen",
+    "temp": "Referentietemperatuur in het hele appartement",
+    "schedule": "Programma van de warmwaterboiler – het hele jaar",
+    "water": "Geen warm water? Bel direct de host. Wij kunnen de boiler op afstand inschakelen, ook buiten de uren, en storingen controleren. Trek de stekker niet uit en wijzig geen instellingen.",
+    "sections": [
+      [
+        "Toegang en verblijf",
+        "Aankomsttijden worden rechtstreeks meegedeeld. Eerder aankomen en later vertrekken alleen na overleg. Deel de code niet; sluit en controleer de woning- en gebouwdeur. Fysieke sleutels zijn alleen voor de ingang van het gebouw. Bel direct bij verlies of toegangsproblemen; forceer geen sloten. Aantoonbare kosten veroorzaakt door gasten kunnen worden doorberekend. Respecteer bewoners en houd gemeenschappelijke ruimten schoon en vrij."
+      ],
+      [
+        "Energie en comfort",
+        "Verwarming en airconditioning worden in het hele appartement automatisch geregeld. Pas de temperatuur handmatig verstandig aan; houd deuren en ramen gesloten tijdens gebruik, bedek radiatoren niet en voorkom verspilling. Wijzig geen programma’s. Het elektrische vermogen is beperkt: gebruik föhn, waterkoker, koffiezetapparaat, warmtepomp en andere krachtige apparaten op verschillende momenten. De boiler kan automatisch inschakelen."
+      ],
+      [
+        "Smart home en elektrische veiligheid",
+        "Gebruik verlichting, schakelaars en apparaten normaal. Trek slimme stekkers, thermostaten, router, hubs en geïnstalleerde apparatuur niet los; verplaats, reset of herconfigureer ze niet en maak hun stopcontacten niet vrij. Bel bij storing en grijp niet zelf in. Schakel alleen om gevaar te voorkomen en als dat veilig kan de voeding uit via een normaal toegankelijk bedieningspunt. Raak natte, oververhitte of beschadigde apparaten niet aan."
+      ],
+      [
+        "Keuken en badkamer",
+        "Maak vaat en oppervlakken schoon, leg keukengerei terug, bescherm oppervlakken tegen hete pannen en houd toezicht tijdens het koken. Geen vet of etensresten in de afvoer. Alleen toiletpapier in het toilet; ander afval in de bakken. Handdoeken alleen voor persoonlijke hygiëne, niet voor make-up, schoenen of oppervlakken."
+      ],
+      [
+        "Linnengoed, meubels en afval",
+        "Schoon linnengoed en handdoeken bij aankomst; gratis wissel bij verblijf langer dan zeven dagen, in overleg. Leg spullen terug en verplaats geen meubels of apparatuur. Wij halen afval op: zet gesloten zakken binnen bij de ingang zonder doorgang te blokkeren, nooit in gemeenschappelijke ruimten."
+      ],
+      [
+        "Balkon en roken",
+        "Rook alleen op het balkon met gesloten deur en asbak. Gooi geen as, peuken of voorwerpen naar buiten. Zet drogende kleding en handdoeken stevig vast; leg niets op de reling. Gasten zijn binnen wettelijke grenzen verantwoordelijk voor schade door hun vallende spullen."
+      ],
+      [
+        "VEILIGHEID VAN KINDEREN",
+        "Het appartement ligt op de vijfde verdieping. Houd altijd toezicht op kinderen, vooral bij het balkon, ramen, elektrische apparaten en hete oppervlakken. Laat hen nooit alleen op het balkon en laat hen niet op relingen, meubels of vensterbanken klimmen."
+      ],
+      [
+        "Privacy en identificatie",
+        "Bij aankomst controleert de host persoonlijk op afstand de identiteit van iedere gast via het EZVIZ-apparaat bij de ingang en het identiteitsdocument. Geen geautomatiseerde biometrische herkenning. Buiten zijn videoapparaten bij de ingang en het balkon geïnstalleerd voor beveiliging en bij de ingang ook toegangscontrole. Het balkonapparaat filmt het balkon en neemt geen geluid op."
+      ],
+      [
+        "Veiligheidsapparaten en schade",
+        "Raak sensoren, alarmen en veiligheidsapparaten niet aan; koppel ze niet los, bedek, verwijder of manipuleer ze niet. Bel bij storing; wij grijpen in. Meld schade en defecten direct en repareer niets zelf. Aantoonbare kosten voor door gasten veroorzaakte schade, bijzondere vlekbehandeling, vervanging, reparatie of rookgeurverwijdering kunnen volgens boekingsvoorwaarden en wetgeving worden doorberekend."
+      ],
+      [
+        "Stroomuitval",
+        "Schakel krachtige apparaten uit. Neem de trap naar de begane grond (0), dan nog een trap omlaag; onderaan staan de meters. Zoek OPENDOOR. Zet alleen bij normale overbelasting en als het veilig is de hendel terug. Bel ons als stroom niet terugkomt of opnieuw uitvalt. Raak andere meters of onderdelen niet aan; grijp niet in bij water, vonken of brandlucht."
+      ],
+      [
+        "Waterlek, wifi of toegang",
+        "Sluit bij een lek de waterkraan naast het toilet in de badkamer indien veilig bereikbaar en bel direct. Gebruik geen elektrische apparaten nabij water. Controleer bij wifi het gastennetwerk zonder de router te resetten. Bel bij toegangsproblemen, forceer het slot niet."
+      ],
+      [
+        "Alarmen en noodsituaties",
+        "Verlaat bij brand, rook, vermoedelijke koolmonoxide of onmiddellijk gevaar het appartement veilig via de trap, niet de lift, en bel 112. Voor ieder verblijfsprobleem zijn wij altijd bereikbaar."
+      ],
+      [
+        "Voor vertrek",
+        "Leg spullen terug, laat vaat schoon, handdoeken in de badkamer en beddengoed op de bedden. Laat gesloten afvalzakken binnen bij de ingang. Zet licht, tv en airco uit zonder slimme apparaten los te koppelen of programma’s te wijzigen. Sluit ramen en balkondeur, controleer uw spullen, geef gebouwsleutels volgens instructies terug en vergrendel de woningdeur met de code; controleer de vergrendeling. Gevonden spullen kunnen op verzoek op uw kosten worden verzonden."
+      ]
+    ],
+    "privacy": "BINNEN DE WOONRUIMTEN ZIJN GEEN CAMERA’S GEÏNSTALLEERD.",
+    "clean": "U hoeft het appartement niet schoon te maken. Laat het eenvoudigweg in een respectvolle staat achter.",
+    "contact": "OpenDoor-hulp – wij zijn altijd bereikbaar",
+    "primary": "Eerste contact",
+    "secondary": "Tweede contact",
+    "emergency": "Noodsituaties en onmiddellijk gevaar",
+    "close": "Vergrendel de woningdeur met de code en controleer de vergrendeling.",
+    "waste": "Wij halen het afval op. Laat gesloten zakken binnen bij de ingang zonder de doorgang te blokkeren."
+  },
+  "pl": {
+    "title": "Poradnik gościa",
+    "intro": "Witamy w OpenDoor. Prosimy dbać o apartament jak o własny dom.",
+    "quick": [
+      "Palenie, także e-papierosów i IQOS, tylko na balkonie.",
+      "Zakaz wprowadzania zwierząt domowych z uwzględnieniem przepisów dotyczących zwierząt asystujących.",
+      "Tylko zarejestrowani goście; bez odwiedzających, imprez i wydarzeń.",
+      "Cisza nocna: 22:00–08:00.",
+      "Zakaz świec, kadzideł i otwartego ognia poza normalnym gotowaniem.",
+      "Nie używaj kilku urządzeń o dużej mocy jednocześnie; nie odłączaj ani nie zmieniaj konfiguracji urządzeń smart.",
+      "Nie przestawiaj wyposażenia. Nadzoruj dzieci i natychmiast zgłaszaj usterki oraz szkody."
+    ],
+    "checkout": "Wymeldowanie do 10:00",
+    "green": "Oszczędzanie energii i ograniczanie emisji CO₂",
+    "temp": "Temperatura referencyjna w całym apartamencie",
+    "schedule": "Harmonogram podgrzewacza wody – przez cały rok",
+    "water": "Brak ciepłej wody? Natychmiast zadzwoń do gospodarza. Możemy zdalnie uruchomić podgrzewacz także poza harmonogramem i sprawdzić usterki. Nie odłączaj urządzenia ani nie zmieniaj ustawień.",
+    "sections": [
+      [
+        "Dostęp i pobyt",
+        "Godziny przyjazdu przekazujemy bezpośrednio. Wcześniejszy przyjazd i późniejszy wyjazd po uzgodnieniu. Nie udostępniaj kodu; zamykaj i sprawdzaj drzwi apartamentu i budynku. Fizyczne klucze służą tylko do wejścia do budynku. W razie zgubienia lub problemu z dostępem zadzwoń natychmiast; nie otwieraj zamków siłą. Udokumentowane koszty zawinione przez gości mogą zostać naliczone. Szanuj mieszkańców, utrzymuj czystość i drożność części wspólnych."
+      ],
+      [
+        "Energia i komfort",
+        "Ogrzewanie i klimatyzacja są sterowane automatycznie w całym apartamencie. Reguluj temperaturę ręcznie rozsądnie; podczas pracy zamykaj okna i drzwi, nie zasłaniaj grzejników i unikaj marnowania energii. Nie zmieniaj harmonogramów. Moc elektryczna jest ograniczona: używaj suszarki, czajnika, ekspresu, pompy ciepła i innych urządzeń o dużej mocy w różnych porach. Podgrzewacz może włączać się automatycznie."
+      ],
+      [
+        "Smart home i bezpieczeństwo elektryczne",
+        "Korzystaj normalnie z oświetlenia, włączników i urządzeń. Nie odłączaj, nie przestawiaj, nie resetuj ani nie zmieniaj konfiguracji inteligentnych gniazdek, termostatów, routera, central i urządzeń; nie zwalniaj zajętych przez nie gniazd. W razie usterki zadzwoń, nie interweniuj samodzielnie. Tylko gdy konieczne dla uniknięcia zagrożenia i bezpieczne, odłącz zasilanie za pomocą normalnie dostępnego elementu sterującego. Nie dotykaj mokrych, przegrzanych ani uszkodzonych urządzeń."
+      ],
+      [
+        "Kuchnia i łazienka",
+        "Umyj naczynia i powierzchnie, odłóż przybory, chroń blaty przed gorącymi garnkami i pilnuj gotowania. Nie wlewaj tłuszczu ani resztek do odpływów. Do WC tylko papier toaletowy; pozostałe odpady do koszy. Ręczniki wyłącznie do higieny osobistej, nie do makijażu, butów lub powierzchni."
+      ],
+      [
+        "Pościel, wyposażenie i odpady",
+        "Czysta pościel i ręczniki na przyjazd; bezpłatna wymiana przy pobytach powyżej siedmiu dni po uzgodnieniu. Odkładaj przedmioty i nie przestawiaj mebli ani sprzętu. Odpady odbieramy my: zostaw szczelnie zamknięte worki wewnątrz przy wejściu, bez blokowania przejścia, nigdy w częściach wspólnych."
+      ],
+      [
+        "Balkon i palenie",
+        "Pal wyłącznie na balkonie przy zamkniętych drzwiach, używając popielniczki. Nie wyrzucaj popiołu, niedopałków ani przedmiotów. Zabezpiecz suszone ubrania i ręczniki; nie kładź nic na balustradzie. Goście odpowiadają w granicach prawa za szkody spowodowane upadkiem ich rzeczy."
+      ],
+      [
+        "BEZPIECZEŃSTWO DZIECI",
+        "Apartament znajduje się na piątym piętrze. Zawsze nadzoruj dzieci, szczególnie przy balkonie, oknach, urządzeniach elektrycznych i gorących powierzchniach. Nie zostawiaj ich samych na balkonie i nie pozwalaj wspinać się na balustrady, meble lub parapety."
+      ],
+      [
+        "Prywatność i identyfikacja",
+        "Przy przyjeździe gospodarz osobiście zdalnie sprawdza tożsamość każdego gościa za pomocą urządzenia EZVIZ przy wejściu oraz dokumentu tożsamości. Brak automatycznego rozpoznawania biometrycznego. Na zewnątrz przy wejściu i na balkonie zainstalowano urządzenia wideo dla bezpieczeństwa, przy wejściu także do weryfikacji dostępu. Urządzenie na balkonie obejmuje balkon i nie nagrywa dźwięku."
+      ],
+      [
+        "Urządzenia bezpieczeństwa i szkody",
+        "Nie dotykaj, nie odłączaj, nie zakrywaj, nie usuwaj ani nie manipuluj czujnikami, alarmami i urządzeniami bezpieczeństwa. Przy usterce zadzwoń; zajmiemy się tym. Natychmiast zgłaszaj szkody i usterki; nie naprawiaj samodzielnie. Udokumentowane koszty szkód zawinionych przez gości, specjalnego usuwania plam, wymiany, napraw i usuwania zapachu dymu mogą być naliczone zgodnie z warunkami rezerwacji i prawem."
+      ],
+      [
+        "Brak prądu",
+        "Wyłącz urządzenia o dużej mocy. Zejdź schodami na parter (0), następnie jeszcze jeden bieg schodów w dół; na końcu znajdują się liczniki. Znajdź OPENDOOR. Tylko przy zwykłym przeciążeniu i gdy jest to bezpieczne, przestaw dźwignię licznika. Jeżeli prąd nie wróci lub znowu zaniknie, zadzwoń. Nie dotykaj innych liczników ani elementów; nie interweniuj przy wodzie, iskrach lub zapachu spalenizny."
+      ],
+      [
+        "Wyciek wody, Wi-Fi lub dostęp",
+        "Przy wycieku zamknij zawór wody obok WC w łazience, jeśli dostęp jest bezpieczny, i natychmiast zadzwoń. Nie używaj urządzeń elektrycznych w pobliżu wody. Sprawdź sieć Wi-Fi dla gości bez resetowania routera. Przy problemach z dostępem zadzwoń, nie otwieraj zamka siłą."
+      ],
+      [
+        "Alarmy i sytuacje awaryjne",
+        "W razie pożaru, dymu, podejrzenia tlenku węgla lub bezpośredniego zagrożenia wyjdź bezpiecznie schodami, nie windą, i zadzwoń pod 112. W każdej sprawie dotyczącej pobytu jesteśmy zawsze dostępni."
+      ],
+      [
+        "Przed wyjazdem",
+        "Odłóż przedmioty, zostaw czyste naczynia, ręczniki w łazience i pościel na łóżkach. Zamknięte worki zostaw wewnątrz przy wejściu. Wyłącz światła, telewizor i klimatyzację bez odłączania urządzeń smart i zmiany programów. Zamknij okna i balkon, sprawdź rzeczy osobiste, oddaj klucze do budynku zgodnie z instrukcją i zamknij drzwi apartamentu kodem; sprawdź blokadę. Znalezione rzeczy możemy wysłać na życzenie na Twój koszt."
+      ]
+    ],
+    "privacy": "WEWNĄTRZ POMIESZCZEŃ MIESZKALNYCH NIE MA ZAINSTALOWANYCH KAMER.",
+    "clean": "Nie trzeba sprzątać apartamentu. Prosimy jedynie pozostawić go w odpowiednim stanie.",
+    "contact": "Pomoc OpenDoor – jesteśmy zawsze dostępni",
+    "primary": "Kontakt główny",
+    "secondary": "Kontakt dodatkowy",
+    "emergency": "Sytuacje awaryjne i bezpośrednie zagrożenie",
+    "close": "Zamknij drzwi apartamentu kodem i sprawdź blokadę.",
+    "waste": "Odbieramy odpady. Zostaw zamknięte worki wewnątrz przy wejściu, nie blokując przejścia."
+  },
+  "ro": {
+    "title": "Ghidul locuinței",
+    "intro": "Bun venit la OpenDoor. Aveți grijă de apartament ca de propria locuință.",
+    "quick": [
+      "Fumatul, inclusiv țigările electronice și IQOS, doar pe balcon.",
+      "Animalele de companie nu sunt admise, cu respectarea obligațiilor aplicabile animalelor de asistență.",
+      "Doar oaspeții înregistrați; fără vizitatori, petreceri sau evenimente.",
+      "Ore de liniște: 22:00–08:00.",
+      "Fără lumânări, tămâie sau flăcări deschise în afara gătitului normal.",
+      "Nu folosiți simultan mai multe aparate puternice; nu deconectați și nu reconfigurați dispozitivele inteligente.",
+      "Nu mutați mobilierul sau echipamentele. Supravegheați copiii și anunțați imediat daunele sau defecțiunile."
+    ],
+    "checkout": "Check-out până la 10:00",
+    "green": "Economisirea energiei și reducerea emisiilor de CO₂",
+    "temp": "Temperatura de referință în întregul apartament",
+    "schedule": "Programul boilerului de apă caldă – tot anul",
+    "water": "Nu aveți apă caldă? Sunați imediat gazda. Putem porni boilerul de la distanță, chiar și în afara programului, și verifica defecțiunile. Nu îl deconectați și nu modificați setările.",
+    "sections": [
+      [
+        "Acces și sejur",
+        "Orele de sosire sunt comunicate direct. Sosirea devreme și plecarea târzie doar cu acord prealabil. Nu divulgați codul; închideți și verificați ușile apartamentului și clădirii. Cheile fizice sunt doar pentru intrarea în clădire. Dacă le pierdeți sau aveți probleme, sunați imediat; nu forțați încuietorile. Costurile documentate imputabile oaspeților pot fi facturate. Respectați locatarii și păstrați spațiile comune curate și libere."
+      ],
+      [
+        "Energie și confort",
+        "Încălzirea și climatizarea sunt gestionate automat în întregul apartament. Reglați manual temperatura cu bun-simț; țineți ușile și ferestrele închise în timpul funcționării, nu acoperiți caloriferele și evitați risipa. Nu modificați programările. Puterea electrică este limitată: folosiți uscătorul de păr, fierbătorul, aparatul de cafea, pompa de căldură și alte aparate puternice în momente diferite. Boilerul poate porni automat."
+      ],
+      [
+        "Casă inteligentă și siguranță electrică",
+        "Folosiți normal luminile, întrerupătoarele și aparatele. Nu deconectați, mutați, resetați sau reconfigurați prizele inteligente, termostatele, routerul, centralele de control și dispozitivele instalate; nu eliberați prizele ocupate de acestea. La defecțiuni sunați-ne, nu interveniți singuri. Doar dacă este necesar pentru a evita un pericol și dacă se poate în siguranță, întrerupeți alimentarea folosind o comandă accesibilă în mod normal. Nu atingeți aparate ude, supraîncălzite sau deteriorate."
+      ],
+      [
+        "Bucătărie și baie",
+        "Curățați vasele și suprafețele, puneți ustensilele la loc, protejați suprafețele de vasele fierbinți și supravegheați gătitul. Nu aruncați grăsimi sau resturi în scurgeri. În WC doar hârtie igienică; alte deșeuri în coșuri. Prosoapele sunt pentru igiena personală, nu pentru machiaj, încălțăminte sau suprafețe."
+      ],
+      [
+        "Lenjerie, mobilier și deșeuri",
+        "Lenjerie și prosoape curate la sosire; schimb gratuit pentru sejururi de peste șapte zile, de comun acord. Puneți lucrurile la loc și nu mutați mobilierul sau echipamentele. Noi colectăm deșeurile: lăsați sacii bine închiși în interior, lângă intrare, fără a bloca trecerea, niciodată în spațiile comune."
+      ],
+      [
+        "Balcon și fumat",
+        "Fumați doar pe balcon, cu ușa închisă și folosind scrumiera. Nu aruncați cenușă, mucuri sau obiecte afară. Fixați bine hainele și prosoapele puse la uscat; nu așezați obiecte pe balustradă. Oaspeții răspund, în limitele legii, pentru daunele cauzate de căderea obiectelor proprii."
+      ],
+      [
+        "SIGURANȚA COPIILOR",
+        "Apartamentul se află la etajul cinci. Supravegheați mereu copiii, mai ales lângă balcon, ferestre, aparate electrice și suprafețe fierbinți. Nu îi lăsați singuri pe balcon și nu îi lăsați să se urce pe balustrade, mobilier sau pervazuri."
+      ],
+      [
+        "Confidențialitate și identificare",
+        "La sosire, gazda verifică personal de la distanță identitatea fiecărui oaspete prin dispozitivul EZVIZ de la intrare și actul de identitate. Nu există recunoaștere biometrică automată. Sunt instalate dispozitive video exterioare la intrare și pe balcon pentru securitate, iar la intrare și pentru verificarea accesului. Dispozitivul de pe balcon filmează balconul și nu înregistrează sunet."
+      ],
+      [
+        "Dispozitive de siguranță și daune",
+        "Nu atingeți, deconectați, acoperiți, îndepărtați sau manipulați senzorii, alarmele și dispozitivele de siguranță. La defecțiuni sunați-ne; intervenim noi. Anunțați imediat daunele și defecțiunile; nu reparați singuri. Costurile documentate pentru daune imputabile oaspeților, tratarea specială a petelor, înlocuiri, reparații sau eliminarea mirosului de fum pot fi facturate conform condițiilor rezervării și legii."
+      ],
+      [
+        "Întreruperea curentului",
+        "Opriți aparatele puternice. Coborâți pe scări la parter (0), apoi încă un rând de scări; la capăt se află contoarele. Identificați contorul OPENDOOR. Doar în caz de suprasarcină normală și dacă este sigur, rearmați maneta. Dacă nu revine curentul sau se întrerupe din nou, sunați-ne. Nu atingeți alte contoare sau componente; nu interveniți în prezența apei, scânteilor sau mirosului de ars."
+      ],
+      [
+        "Scurgere de apă, Wi-Fi sau acces",
+        "La o scurgere, închideți robinetul de apă de lângă WC, în baie, dacă este accesibil în siguranță, și sunați imediat. Nu folosiți aparate electrice lângă apă. Verificați rețeaua Wi-Fi pentru oaspeți fără a reseta routerul. La probleme de acces sunați-ne, fără a forța încuietoarea."
+      ],
+      [
+        "Alarme și urgențe",
+        "În caz de incendiu, fum, suspiciune de monoxid de carbon sau pericol imediat, ieșiți în siguranță pe scări, nu cu liftul, și sunați la 112. Pentru orice problemă legată de sejur suntem mereu disponibili."
+      ],
+      [
+        "Înainte de plecare",
+        "Puneți obiectele la loc, lăsați vasele curate, prosoapele în baie și lenjeria pe paturi. Lăsați sacii închiși în interior lângă intrare. Opriți luminile, televizorul și climatizarea fără a deconecta dispozitivele inteligente sau a schimba programările. Închideți ferestrele și ușa balconului, verificați bunurile personale, returnați cheile clădirii conform indicațiilor și încuiați ușa apartamentului cu codul; verificați blocarea. Obiectele găsite pot fi expediate la cerere, pe cheltuiala dumneavoastră."
+      ]
+    ],
+    "privacy": "ÎN INTERIORUL SPAȚIILOR DE LOCUIT NU SUNT INSTALATE CAMERE VIDEO.",
+    "clean": "Nu este necesar să faceți curățenie în apartament. Vă rugăm doar să îl lăsați într-o stare corespunzătoare.",
+    "contact": "Asistență OpenDoor – suntem mereu disponibili",
+    "primary": "Contact principal",
+    "secondary": "Contact secundar",
+    "emergency": "Urgențe și pericol imediat",
+    "close": "Încuiați ușa apartamentului cu codul și verificați blocarea.",
+    "waste": "Noi colectăm deșeurile. Lăsați sacii bine închiși în interior lângă intrare, fără a bloca trecerea."
+  }
+};
+const schedule="05:00–10:00 · 14:00–16:00 · 18:00–23:00";
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function apply(config){for(const [code,d] of Object.entries(data)){if(!config.strings[code])continue;Object.assign(config.strings[code],{rules:d.title,rulesIntro:d.intro,hotWaterIntro:d.schedule,hotWaterAvailable:d.water,hotWaterHours:schedule,hotWaterEco:'',closeDoor:d.close,wasteText:d.waste});}config.property.wasteDropoffLocation=null;return config;}
+function render(lang){const d=data[lang]||data.it;const panel=(title,body)=>'<section class="panel"><h2>'+esc(title)+'</h2>'+body+'</section>';const p=s=>'<p>'+esc(s)+'</p>';const strong=s=>'<p style="font-weight:750;font-size:1.13rem">'+esc(s)+'</p>';const leaf='<svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#367849" stroke-width="2" stroke-linecap="round"><path d="M16 28V15M16 19C5 19 4 11 3 6c9-1 16 5 13 13ZM16 15C16 6 24 3 29 3c0 10-5 15-13 12Z"/></svg>';return '<div class="content-narrow rules-groups">'+panel(d.checkout,'<ul class="rule-list">'+d.quick.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>')+'<section class="panel" style="border-top:4px solid #367849"><div style="display:flex;align-items:center;gap:12px"><img src="assets/images/logo-opendoor-black.png" alt="OPENDOOR" style="max-width:145px;width:50%">'+leaf+'<strong style="color:#367849">GREEN STAY</strong></div>'+p(d.green)+'<div style="text-align:center;font-size:3rem;color:#367849;font-weight:800">22 °C</div><p style="text-align:center;font-weight:700">'+esc(d.temp)+'</p><h2>'+esc(d.schedule)+'</h2><p style="font-size:1.2rem;font-weight:750;color:#367849">'+esc(schedule)+'</p>'+strong(d.water)+'</section>'+d.sections.map(([title,body],i)=>panel(title,(i===7?strong(d.privacy):'')+(i===6?strong(body):p(body))+(i===12?strong(d.clean):''))).join('')+panel(d.contact,'<div class="actions"><a class="button" href="tel:+393426992850">'+esc(d.primary)+' · +39 342 699 2850</a><a class="button secondary" href="tel:+393407381943">'+esc(d.secondary)+' · +39 340 738 1943</a><a class="button danger" href="tel:112">'+esc(d.emergency)+' · 112</a></div><p><a href="https://www.opendoorstay.it">www.opendoorstay.it</a></p>')+'</div>';}
+window.OpendoorHouseManual={apply,render};
+})();
