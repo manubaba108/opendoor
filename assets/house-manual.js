@@ -1,4 +1,4 @@
-/* OpenDoor House Manual – seven site languages, version 1.3. */
+/* OpenDoor House Manual – seven site languages, version 1.5. */
 (() => {
 'use strict';
 const data={
@@ -80,7 +80,33 @@ const data={
     "secondary": "Contatto secondario",
     "emergency": "Emergenze e pericolo immediato",
     "close": "Chiudete la porta dell’appartamento con il codice e verificate che sia bloccata.",
-    "waste": "Raccogliamo noi i rifiuti. Lasciate i sacchetti ben chiusi all’ingresso, dentro l’appartamento, senza ostacolare il passaggio."
+    "waste": "Raccogliamo noi i rifiuti. Lasciate i sacchetti ben chiusi all’ingresso, dentro l’appartamento, senza ostacolare il passaggio.",
+    "head": [
+      "Regole essenziali",
+      "Accesso e soggiorno",
+      "Utilizzo degli ambienti",
+      "Sicurezza e privacy",
+      "Kit di primo soccorso e prodotti di emergenza",
+      "Guida agli imprevisti",
+      "Check-out",
+      "Contatti e assistenza"
+    ],
+    "aidLocation": "Nell’armadietto situato all’ingresso dell’appartamento trovate:",
+    "aid": [
+      "Kit di primo soccorso",
+      "Cerotti",
+      "Acqua ossigenata (perossido di idrogeno)",
+      "Assorbenti igienici"
+    ],
+    "aidNote": "Utilizzate questi prodotti responsabilmente, seguendo le indicazioni sulle confezioni. Se utilizzate o esaurite un prodotto, avvisateci per permetterci di ripristinare le scorte.",
+    "aidEmergency": "Per qualsiasi necessità siamo a vostra disposizione. In caso di emergenza sanitaria chiamate il 112.",
+    "times": [
+      "Mattina",
+      "Pomeriggio",
+      "Sera"
+    ],
+    "greenTitle": "Ospitalità responsabile",
+    "quickHelp": "Per qualsiasi problema chiamateci. In caso di emergenza o pericolo immediato chiamate il 112."
   },
   "en": {
     "title": "House Manual",
@@ -160,7 +186,33 @@ const data={
     "secondary": "Secondary contact",
     "emergency": "Emergencies and immediate danger",
     "close": "Lock the apartment door with the code and check that it is locked.",
-    "waste": "We collect waste. Leave securely closed bags inside the apartment entrance without obstructing access."
+    "waste": "We collect waste. Leave securely closed bags inside the apartment entrance without obstructing access.",
+    "head": [
+      "Essential rules",
+      "Access and your stay",
+      "Using the apartment",
+      "Safety and privacy",
+      "First-aid kit and emergency supplies",
+      "Troubleshooting",
+      "Check-out",
+      "Contacts and assistance"
+    ],
+    "aidLocation": "In the cupboard at the apartment entrance you will find:",
+    "aid": [
+      "First-aid kit",
+      "Adhesive bandages",
+      "Hydrogen peroxide",
+      "Sanitary pads"
+    ],
+    "aidNote": "Use these products responsibly and follow the instructions on their packaging. Let us know if you use or finish a product so we can replenish supplies.",
+    "aidEmergency": "We are available if you need anything. In a medical emergency, call 112.",
+    "times": [
+      "Morning",
+      "Afternoon",
+      "Evening"
+    ],
+    "greenTitle": "Responsible hospitality",
+    "quickHelp": "Call us for any problem. In an emergency or immediate danger, call 112."
   },
   "de": {
     "title": "Haushandbuch",
@@ -240,7 +292,33 @@ const data={
     "secondary": "Zweiter Kontakt",
     "emergency": "Notfälle und unmittelbare Gefahr",
     "close": "Wohnungstür mit dem Code verriegeln und Verriegelung prüfen.",
-    "waste": "Wir entsorgen den Müll. Verschlossene Beutel innen am Wohnungseingang abstellen und den Durchgang frei halten."
+    "waste": "Wir entsorgen den Müll. Verschlossene Beutel innen am Wohnungseingang abstellen und den Durchgang frei halten.",
+    "head": [
+      "Wichtige Hausregeln",
+      "Zugang und Aufenthalt",
+      "Nutzung der Wohnung",
+      "Sicherheit und Datenschutz",
+      "Erste-Hilfe-Set und Notfallbedarf",
+      "Hilfe bei Problemen",
+      "Check-out",
+      "Kontakt und Hilfe"
+    ],
+    "aidLocation": "Im Schrank am Wohnungseingang finden Sie:",
+    "aid": [
+      "Erste-Hilfe-Set",
+      "Pflaster",
+      "Wasserstoffperoxid",
+      "Damenbinden"
+    ],
+    "aidNote": "Verwenden Sie diese Produkte verantwortungsvoll und beachten Sie die Hinweise auf den Verpackungen. Informieren Sie uns, wenn Sie ein Produkt verwenden oder aufbrauchen, damit wir den Vorrat ergänzen können.",
+    "aidEmergency": "Bei Fragen sind wir erreichbar. Rufen Sie bei einem medizinischen Notfall die 112 an.",
+    "times": [
+      "Morgens",
+      "Nachmittags",
+      "Abends"
+    ],
+    "greenTitle": "Verantwortungsvolle Gastfreundschaft",
+    "quickHelp": "Rufen Sie uns bei Problemen an. Bei einem Notfall oder unmittelbarer Gefahr wählen Sie 112."
   },
   "fr": {
     "title": "Guide de la maison",
@@ -320,7 +398,33 @@ const data={
     "secondary": "Contact secondaire",
     "emergency": "Urgences et danger immédiat",
     "close": "Verrouillez la porte du logement avec le code et vérifiez le verrouillage.",
-    "waste": "Nous collectons les déchets. Laissez les sacs fermés à l’intérieur de l’entrée, sans bloquer le passage."
+    "waste": "Nous collectons les déchets. Laissez les sacs fermés à l’intérieur de l’entrée, sans bloquer le passage.",
+    "head": [
+      "Règles essentielles",
+      "Accès et séjour",
+      "Utilisation du logement",
+      "Sécurité et confidentialité",
+      "Trousse de secours et produits de première nécessité",
+      "En cas de problème",
+      "Départ",
+      "Contacts et assistance"
+    ],
+    "aidLocation": "Dans le placard à l’entrée du logement, vous trouverez :",
+    "aid": [
+      "Trousse de premiers secours",
+      "Pansements adhésifs",
+      "Eau oxygénée (peroxyde d’hydrogène)",
+      "Serviettes hygiéniques"
+    ],
+    "aidNote": "Utilisez ces produits de manière responsable en suivant les indications des emballages. Prévenez-nous si vous utilisez ou épuisez un produit afin que nous puissions le remplacer.",
+    "aidEmergency": "Nous sommes à votre disposition. En cas d’urgence médicale, appelez le 112.",
+    "times": [
+      "Matin",
+      "Après-midi",
+      "Soir"
+    ],
+    "greenTitle": "Hospitalité responsable",
+    "quickHelp": "Appelez-nous en cas de problème. En cas d’urgence ou de danger immédiat, appelez le 112."
   },
   "nl": {
     "title": "Huishandleiding",
@@ -400,7 +504,33 @@ const data={
     "secondary": "Tweede contact",
     "emergency": "Noodsituaties en onmiddellijk gevaar",
     "close": "Vergrendel de woningdeur met de code en controleer de vergrendeling.",
-    "waste": "Wij halen het afval op. Laat gesloten zakken binnen bij de ingang zonder de doorgang te blokkeren."
+    "waste": "Wij halen het afval op. Laat gesloten zakken binnen bij de ingang zonder de doorgang te blokkeren.",
+    "head": [
+      "Belangrijkste huisregels",
+      "Toegang en verblijf",
+      "Gebruik van het appartement",
+      "Veiligheid en privacy",
+      "EHBO-set en noodbenodigdheden",
+      "Hulp bij problemen",
+      "Uitchecken",
+      "Contact en hulp"
+    ],
+    "aidLocation": "In de kast bij de ingang van het appartement vindt u:",
+    "aid": [
+      "EHBO-set",
+      "Pleisters",
+      "Waterstofperoxide",
+      "Maandverband"
+    ],
+    "aidNote": "Gebruik deze producten verantwoord en volg de aanwijzingen op de verpakking. Laat het ons weten als u een product gebruikt of opmaakt, zodat wij de voorraad kunnen aanvullen.",
+    "aidEmergency": "Wij staan voor u klaar. Bel bij een medisch noodgeval 112.",
+    "times": [
+      "Ochtend",
+      "Middag",
+      "Avond"
+    ],
+    "greenTitle": "Verantwoorde gastvrijheid",
+    "quickHelp": "Bel ons bij problemen. Bel bij een noodsituatie of onmiddellijk gevaar 112."
   },
   "pl": {
     "title": "Poradnik gościa",
@@ -480,7 +610,33 @@ const data={
     "secondary": "Kontakt dodatkowy",
     "emergency": "Sytuacje awaryjne i bezpośrednie zagrożenie",
     "close": "Zamknij drzwi apartamentu kodem i sprawdź blokadę.",
-    "waste": "Odbieramy odpady. Zostaw zamknięte worki wewnątrz przy wejściu, nie blokując przejścia."
+    "waste": "Odbieramy odpady. Zostaw zamknięte worki wewnątrz przy wejściu, nie blokując przejścia.",
+    "head": [
+      "Najważniejsze zasady",
+      "Dostęp i pobyt",
+      "Korzystanie z apartamentu",
+      "Bezpieczeństwo i prywatność",
+      "Apteczka i artykuły pierwszej potrzeby",
+      "Pomoc w razie problemów",
+      "Wymeldowanie",
+      "Kontakt i pomoc"
+    ],
+    "aidLocation": "W szafce przy wejściu do apartamentu znajdziesz:",
+    "aid": [
+      "Apteczkę pierwszej pomocy",
+      "Plastry opatrunkowe",
+      "Wodę utlenioną (nadtlenek wodoru)",
+      "Podpaski higieniczne"
+    ],
+    "aidNote": "Używaj tych produktów odpowiedzialnie i zgodnie z instrukcjami na opakowaniach. Daj nam znać, jeśli skorzystasz z produktu lub go zużyjesz, abyśmy mogli uzupełnić zapasy.",
+    "aidEmergency": "Jesteśmy do dyspozycji. W nagłym przypadku medycznym zadzwoń pod 112.",
+    "times": [
+      "Rano",
+      "Po południu",
+      "Wieczorem"
+    ],
+    "greenTitle": "Odpowiedzialna gościnność",
+    "quickHelp": "Zadzwoń do nas w razie problemu. W nagłym przypadku lub przy bezpośrednim zagrożeniu zadzwoń pod 112."
   },
   "ro": {
     "title": "Ghidul locuinței",
@@ -560,12 +716,69 @@ const data={
     "secondary": "Contact secundar",
     "emergency": "Urgențe și pericol imediat",
     "close": "Încuiați ușa apartamentului cu codul și verificați blocarea.",
-    "waste": "Noi colectăm deșeurile. Lăsați sacii bine închiși în interior lângă intrare, fără a bloca trecerea."
+    "waste": "Noi colectăm deșeurile. Lăsați sacii bine închiși în interior lângă intrare, fără a bloca trecerea.",
+    "head": [
+      "Reguli esențiale",
+      "Acces și sejur",
+      "Utilizarea apartamentului",
+      "Siguranță și confidențialitate",
+      "Trusă de prim ajutor și produse de urgență",
+      "Ajutor în caz de probleme",
+      "Check-out",
+      "Contact și asistență"
+    ],
+    "aidLocation": "În dulapul de la intrarea în apartament găsiți:",
+    "aid": [
+      "Trusă de prim ajutor",
+      "Plasturi",
+      "Apă oxigenată (peroxid de hidrogen)",
+      "Absorbante igienice"
+    ],
+    "aidNote": "Utilizați aceste produse responsabil și urmați indicațiile de pe ambalaje. Anunțați-ne dacă utilizați sau terminați un produs, pentru a putea reface stocul.",
+    "aidEmergency": "Suntem la dispoziția dumneavoastră. În caz de urgență medicală, sunați la 112.",
+    "times": [
+      "Dimineața",
+      "După-amiaza",
+      "Seara"
+    ],
+    "greenTitle": "Ospitalitate responsabilă",
+    "quickHelp": "Sunați-ne pentru orice problemă. În caz de urgență sau pericol imediat, sunați la 112."
   }
 };
-const schedule="05:00–10:00 · 14:00–16:00 · 18:00–23:00";
+const times=['05:00–10:00','14:00–16:00','18:00–23:00'];
+const schedule=times.join(' · ');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function apply(config){for(const [code,d] of Object.entries(data)){if(!config.strings[code])continue;Object.assign(config.strings[code],{rules:d.title,rulesIntro:d.intro,hotWaterIntro:d.schedule,hotWaterAvailable:d.water,hotWaterHours:schedule,hotWaterEco:'',closeDoor:d.close,wasteText:d.waste});}config.property.wasteDropoffLocation=null;return config;}
-function render(lang){const d=data[lang]||data.it;const panel=(title,body)=>'<section class="panel"><h2>'+esc(title)+'</h2>'+body+'</section>';const p=s=>'<p>'+esc(s)+'</p>';const strong=s=>'<p style="font-weight:750;font-size:1.13rem">'+esc(s)+'</p>';const leaf='<svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#367849" stroke-width="2" stroke-linecap="round"><path d="M16 28V15M16 19C5 19 4 11 3 6c9-1 16 5 13 13ZM16 15C16 6 24 3 29 3c0 10-5 15-13 12Z"/></svg>';return '<div class="content-narrow rules-groups">'+panel(d.checkout,'<ul class="rule-list">'+d.quick.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>')+'<section class="panel" style="border-top:4px solid #367849"><div style="display:flex;align-items:center;gap:12px"><img src="assets/images/logo-opendoor-black.png" alt="OPENDOOR" style="max-width:145px;width:50%">'+leaf+'<strong style="color:#367849">GREEN STAY</strong></div>'+p(d.green)+'<div style="text-align:center;font-size:3rem;color:#367849;font-weight:800">22 °C</div><p style="text-align:center;font-weight:700">'+esc(d.temp)+'</p><h2>'+esc(d.schedule)+'</h2><p style="font-size:1.2rem;font-weight:750;color:#367849">'+esc(schedule)+'</p>'+strong(d.water)+'</section>'+d.sections.map(([title,body],i)=>panel(title,(i===7?strong(d.privacy):'')+(i===6?strong(body):p(body))+(i===12?strong(d.clean):''))).join('')+panel(d.contact,'<div class="actions"><a class="button" href="tel:+393426992850">'+esc(d.primary)+' · +39 342 699 2850</a><a class="button secondary" href="tel:+393407381943">'+esc(d.secondary)+' · +39 340 738 1943</a><a class="button danger" href="tel:112">'+esc(d.emergency)+' · 112</a></div><p><a href="https://www.opendoorstay.it">www.opendoorstay.it</a></p>')+'</div>';}
+function apply(config){
+  for(const [code,d] of Object.entries(data)){
+    if(!config.strings[code])continue;
+    Object.assign(config.strings[code],{rules:d.title,rulesIntro:d.intro,hotWaterIntro:d.schedule,hotWaterAvailable:d.water,hotWaterHours:schedule,hotWaterEco:'',closeDoor:d.close,wasteText:d.waste,firstAidLocationText:d.aidLocation+' '+d.aid.join(', ')+'. '+d.aidNote+' '+d.aidEmergency});
+  }
+  config.property.wasteDropoffLocation=null;
+  config.property.firstAidLocation='firstAidLocationText';
+  return config;
+}
+function render(lang){
+  const d=data[lang]||data.it;
+  const p=s=>'<p>'+esc(s)+'</p>';
+  const emphasis=s=>'<p class="hm-emphasis">'+esc(s)+'</p>';
+  const list=(items,cls='')=>'<ul class="'+cls+'">'+items.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
+  const sentences=s=>s.split(/(?<=[.!?])\s+/).filter(Boolean);
+  const paragraphs=s=>{const parts=sentences(s);let out=[];for(let i=0;i<parts.length;i+=2)out.push(p(parts.slice(i,i+2).join(' ')));return out.join('');};
+  const subsection=(i,body)=>'<div class="hm-subsection"><h3>'+esc(d.sections[i][0])+'</h3>'+(body??paragraphs(d.sections[i][1]))+'</div>';
+  const section=(i,body)=>'<section class="hm-section"><div class="hm-heading"><span class="hm-number">'+String(i+1).padStart(2,'0')+'</span><h2>'+esc(d.head[i])+'</h2></div>'+body+'</section>';
+  const leaf='<svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 28V15M16 19C5 19 4 11 3 6c9-1 16 5 13 13ZM16 15C16 6 24 3 29 3c0 10-5 15-13 12Z"/></svg>';
+  const call=(num,label,cls='')=>'<a class="button '+cls+'" href="tel:'+num.replace(/ /g,'')+'"><span>'+esc(label)+'</span><strong>'+esc(num)+'</strong></a>';
+  const contacts=call('+39 342 699 2850',d.primary)+call('+39 340 738 1943',d.secondary,'secondary')+call('112',d.emergency,'danger');
+  const green='<section class="hm-section hm-green"><div class="hm-green-brand"><img src="assets/images/logo-opendoor-black.png" alt="OPENDOOR" width="176" height="28">'+leaf+'<strong>GREEN STAY</strong></div><p class="hm-green-tagline">'+esc(d.green)+'</p><div class="hm-temperature"><strong>22 °C</strong><span>'+esc(d.temp)+'</span></div><h3>'+esc(d.schedule)+'</h3><div class="hm-times">'+times.map((time,i)=>'<div><span>'+esc(d.times[i])+'</span><strong>'+esc(time)+'</strong></div>').join('')+'</div><p class="hm-water">'+esc(d.water)+'</p></section>';
+  const quick=section(0,list(d.quick,'hm-quick')+'<div class="hm-checkout">'+esc(d.checkout)+'</div>');
+  const access=section(1,paragraphs(d.sections[0][1]));
+  const living=section(2,[1,2,3,4,5].map(i=>subsection(i)).join(''));
+  const safety=section(3,subsection(6,emphasis(d.sections[6][1]))+subsection(7,emphasis(d.privacy)+paragraphs(d.sections[7][1]))+subsection(8));
+  const aid=section(4,p(d.aidLocation)+list(d.aid,'hm-bullets')+p(d.aidNote)+emphasis(d.aidEmergency));
+  const power='<ol class="hm-steps">'+sentences(d.sections[9][1]).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>';
+  const issues=section(5,subsection(9,power)+'<div class="hm-subsection hm-water">'+emphasis(d.water)+'</div>'+subsection(10)+subsection(11,emphasis(d.sections[11][1]))+p(d.quickHelp));
+  const departure=section(6,'<div class="hm-checkout">'+esc(d.checkout)+'</div>'+list(sentences(d.sections[12][1]),'hm-bullets')+emphasis(d.clean));
+  return '<div class="hm-manual">'+quick+green+access+living+safety+aid+issues+departure+section(7,p(d.contact)+'<div class="hm-contacts">'+contacts+'</div><p class="hm-website"><a href="https://opendoorstay.it">www.opendoorstay.it</a></p>')+'</div>';
+}
 window.OpendoorHouseManual={apply,render};
 })();
