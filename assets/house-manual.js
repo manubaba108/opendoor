@@ -62,7 +62,7 @@ const data={
       ],
       [
         "Perdita d’acqua, Wi-Fi o accesso",
-        "Se c’è una perdita, chiudete, se accessibile in sicurezza, la valvola dell’acqua accanto al WC in bagno e chiamateci subito. Non usate dispositivi elettrici vicino all’acqua. Per il Wi-Fi controllate la rete ospiti, senza resettare il router. Per problemi di accesso chiamateci, senza forzare la serratura."
+        "Se c’è una perdita, chiudete, se accessibile in sicurezza, la valvola generale dell’acqua, situata in bagno a destra del WC e chiamateci subito. Non usate dispositivi elettrici vicino all’acqua. Per il Wi-Fi controllate la rete ospiti, senza resettare il router. Per problemi di accesso chiamateci, senza forzare la serratura."
       ],
       [
         "Allarmi ed emergenze",
@@ -142,7 +142,7 @@ const data={
       ],
       [
         "Water leak, Wi-Fi or access",
-        "For a leak, close the water valve beside the toilet in the bathroom if safely accessible and call us immediately. Do not use electrical devices near water. For Wi-Fi, check the guest network without resetting the router. For access problems, call us rather than forcing the lock."
+        "For a leak, close the main water shut-off valve on the right-hand side of the toilet in the bathroom if safely accessible and call us immediately. Do not use electrical devices near water. For Wi-Fi, check the guest network without resetting the router. For access problems, call us rather than forcing the lock."
       ],
       [
         "Alarms and emergencies",
@@ -222,7 +222,7 @@ const data={
       ],
       [
         "Wasserleck, WLAN oder Zugang",
-        "Bei Wasserleck das Ventil neben dem WC im Bad schließen, sofern sicher erreichbar, und sofort anrufen. Keine Elektrogeräte in Wassernähe benutzen. Beim WLAN Gastnetz prüfen, Router nicht zurücksetzen. Bei Zugangsproblemen anrufen, Schloss nicht gewaltsam öffnen."
+        "Bei Wasserleck das Hauptabsperrventil rechts neben dem WC im Bad schließen, sofern sicher erreichbar, und sofort anrufen. Keine Elektrogeräte in Wassernähe benutzen. Beim WLAN Gastnetz prüfen, Router nicht zurücksetzen. Bei Zugangsproblemen anrufen, Schloss nicht gewaltsam öffnen."
       ],
       [
         "Alarm und Notfälle",
@@ -302,7 +302,7 @@ const data={
       ],
       [
         "Fuite d’eau, Wi-Fi ou accès",
-        "En cas de fuite, fermez la vanne d’eau à côté des WC dans la salle de bains si elle est accessible sans risque et appelez-nous immédiatement. N’utilisez pas d’appareils électriques près de l’eau. Vérifiez le réseau Wi-Fi invités sans réinitialiser le routeur. Pour l’accès, appelez-nous sans forcer la serrure."
+        "En cas de fuite, fermez la vanne d’arrêt générale de l’eau, située à droite des WC dans la salle de bains si elle est accessible sans risque et appelez-nous immédiatement. N’utilisez pas d’appareils électriques près de l’eau. Vérifiez le réseau Wi-Fi invités sans réinitialiser le routeur. Pour l’accès, appelez-nous sans forcer la serrure."
       ],
       [
         "Alarmes et urgences",
@@ -382,7 +382,7 @@ const data={
       ],
       [
         "Waterlek, wifi of toegang",
-        "Sluit bij een lek de waterkraan naast het toilet in de badkamer indien veilig bereikbaar en bel direct. Gebruik geen elektrische apparaten nabij water. Controleer bij wifi het gastennetwerk zonder de router te resetten. Bel bij toegangsproblemen, forceer het slot niet."
+        "Sluit bij een lek de hoofdafsluitkraan rechts naast het toilet in de badkamer indien veilig bereikbaar en bel direct. Gebruik geen elektrische apparaten nabij water. Controleer bij wifi het gastennetwerk zonder de router te resetten. Bel bij toegangsproblemen, forceer het slot niet."
       ],
       [
         "Alarmen en noodsituaties",
@@ -462,7 +462,7 @@ const data={
       ],
       [
         "Wyciek wody, Wi-Fi lub dostęp",
-        "Przy wycieku zamknij zawór wody obok WC w łazience, jeśli dostęp jest bezpieczny, i natychmiast zadzwoń. Nie używaj urządzeń elektrycznych w pobliżu wody. Sprawdź sieć Wi-Fi dla gości bez resetowania routera. Przy problemach z dostępem zadzwoń, nie otwieraj zamka siłą."
+        "Przy wycieku zamknij główny zawór odcinający wodę po prawej stronie WC w łazience, jeśli dostęp jest bezpieczny, i natychmiast zadzwoń. Nie używaj urządzeń elektrycznych w pobliżu wody. Sprawdź sieć Wi-Fi dla gości bez resetowania routera. Przy problemach z dostępem zadzwoń, nie otwieraj zamka siłą."
       ],
       [
         "Alarmy i sytuacje awaryjne",
@@ -542,7 +542,7 @@ const data={
       ],
       [
         "Scurgere de apă, Wi-Fi sau acces",
-        "La o scurgere, închideți robinetul de apă de lângă WC, în baie, dacă este accesibil în siguranță, și sunați imediat. Nu folosiți aparate electrice lângă apă. Verificați rețeaua Wi-Fi pentru oaspeți fără a reseta routerul. La probleme de acces sunați-ne, fără a forța încuietoarea."
+        "La o scurgere, închideți robinetul principal de închidere a apei, situat în baie în dreapta WC-ului, dacă este accesibil în siguranță, și sunați imediat. Nu folosiți aparate electrice lângă apă. Verificați rețeaua Wi-Fi pentru oaspeți fără a reseta routerul. La probleme de acces sunați-ne, fără a forța încuietoarea."
       ],
       [
         "Alarme și urgențe",
