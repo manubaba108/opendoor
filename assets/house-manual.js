@@ -1,4 +1,4 @@
-/* OpenDoor House Manual – seven site languages, version 1.5. */
+/* OpenDoor House Manual – seven site languages, version 1.6. */
 (() => {
 'use strict';
 const data={
@@ -757,6 +757,8 @@ function apply(config){
   config.property.firstAidLocation='firstAidLocationText';
   return config;
 }
+const hmIcons={"smoke":"<path d=\"M3 15h13v4H3zM19 15v4m-3-7c0-3-4-2-4-5m7 5c0-5-4-3-4-7M3 3l18 18\"/>","paw":"<ellipse cx=\"5\" cy=\"8\" rx=\"2\" ry=\"3\"/><ellipse cx=\"10\" cy=\"5\" rx=\"2\" ry=\"3\"/><ellipse cx=\"16\" cy=\"6\" rx=\"2\" ry=\"3\"/><ellipse cx=\"20\" cy=\"10\" rx=\"2\" ry=\"3\"/><path d=\"M6 17c0-3 4-6 6-6s6 3 6 6-3 4-6 2c-3 2-6 1-6-2Z\"/>","users":"<circle cx=\"9\" cy=\"7\" r=\"3\"/><path d=\"M3 21v-3a6 6 0 0 1 12 0v3m1-17a3 3 0 0 1 0 6m2 4a5 5 0 0 1 3 4v3\"/>","moon":"<path d=\"M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z\"/>","flame":"<path d=\"M12 3c2 5 7 6 7 12a7 7 0 0 1-14 0c0-3 2-6 4-8 0 3 2 4 3 4 1-3 1-5 0-8ZM12 14c-3 3-3 6 0 6s3-3 0-6ZM3 3l18 18\"/>","bolt":"<path d=\"m13 2-9 12h7l-1 8 10-12h-7z\"/>","shield":"<path d=\"m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6Z\"/><path d=\"m8 12 3 3 5-6\"/>","key":"<circle cx=\"7\" cy=\"12\" r=\"5\"/><path d=\"M12 12h10m-2 0v4m-4-4v3\"/>","home":"<path d=\"m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z\"/>","cross":"<path d=\"M9 3h6v6h6v6h-6v6H9v-6H3V9h6Z\"/>","alert":"<path d=\"m12 3 10 18H2zM12 9v5m0 3h.01\"/>","logout":"<path d=\"M9 3H4v18h5m3-9h10m-4-4 4 4-4 4\"/>","phone":"<path d=\"M5 3h4l2 5-3 2a16 16 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2Z\"/>","list":"<path d=\"M9 5h12M9 12h12M9 19h12M3 5h.01M3 12h.01M3 19h.01\"/>","thermometer":"<path d=\"M9 14V5a3 3 0 0 1 6 0v9a5 5 0 1 1-6 0Z\"/><path d=\"M12 7v10\"/><circle cx=\"12\" cy=\"18\" r=\"1\"/>","plug":"<path d=\"M9 3v5m6-5v5M6 8h12v3a6 6 0 0 1-6 6v4m0-4a6 6 0 0 1-6-6Z\"/>","utensils":"<path d=\"M5 3v7m4-7v7M3 3v5a4 4 0 0 0 8 0V3M7 12v9m11 0V3c-3 2-4 5-4 9h4\"/>","bed":"<path d=\"M3 5v16m18-10v10M3 16h18M3 9h16a2 2 0 0 1 2 2v5M7 9V6h5v3\"/>","balcony":"<path d=\"M3 21h18M5 21V4h14v17M3 12h18M8 12v9m4-9v9m4-9v9\"/>","child":"<circle cx=\"12\" cy=\"5\" r=\"3\"/><path d=\"m4 10 8 3 8-3m-8 3v4m0 0-5 5m5-5 5 5\"/>","camera":"<path d=\"M3 6h4l2-3h6l2 3h4v15H3Z\"/><circle cx=\"12\" cy=\"13\" r=\"4\"/>","droplet":"<path d=\"M12 2s-7 8-7 13a7 7 0 0 0 14 0c0-5-7-13-7-13Z\"/>","siren":"<path d=\"M5 21h14M6 21v-7a6 6 0 0 1 12 0v7M12 2v2M3 5l2 2m14 0 2-2M2 12h2m16 0h2M12 11v3\"/>","check":"<path d=\"m5 12 4 4L19 6\"/>","clock":"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>","sun":"<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5\"/>","sunset":"<path d=\"M3 18h18M3 22h18M7 15a5 5 0 0 1 10 0M12 2v5M4 8l2 2m12 0 2-2\"/>","bandage":"<rect x=\"3\" y=\"8\" width=\"18\" height=\"8\" rx=\"4\" transform=\"rotate(-45 12 12)\"/><path d=\"m9 9 6 6m-5-3h.01m4 0h.01\"/>","bag":"<path d=\"M4 8h16l-1 13H5Z M9 8V5a3 3 0 0 1 6 0v3\"/>"};
+const hmIcon=name=>'<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+(hmIcons[name]||hmIcons.list)+'</svg>';
 function render(lang){
   const d=data[lang]||data.it;
   const p=s=>'<p>'+esc(s)+'</p>';
@@ -764,20 +766,25 @@ function render(lang){
   const list=(items,cls='')=>'<ul class="'+cls+'">'+items.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
   const sentences=s=>s.split(/(?<=[.!?])\s+/).filter(Boolean);
   const paragraphs=s=>{const parts=sentences(s);let out=[];for(let i=0;i<parts.length;i+=2)out.push(p(parts.slice(i,i+2).join(' ')));return out.join('');};
-  const subsection=(i,body)=>'<div class="hm-subsection"><h3>'+esc(d.sections[i][0])+'</h3>'+(body??paragraphs(d.sections[i][1]))+'</div>';
-  const section=(i,body)=>'<section class="hm-section"><div class="hm-heading"><span class="hm-number">'+String(i+1).padStart(2,'0')+'</span><h2>'+esc(d.head[i])+'</h2></div>'+body+'</section>';
+  const subIcons=['key','thermometer','plug','utensils','bed','balcony','child','camera','shield','bolt','droplet','siren','logout'];
+  const subsection=(i,body)=>'<div class="hm-subsection hm-sub-'+i+'"><h3><span class="hm-sub-icon">'+hmIcon(subIcons[i])+'</span>'+esc(d.sections[i][0])+'</h3>'+(body??paragraphs(d.sections[i][1]))+'</div>';
+  const sectionIcons=['list','key','home','shield','cross','alert','logout','phone'];
+  const sectionTones=['rules','info','info','warning','aid','warning','info','info'];
+  const section=(i,body)=>'<section class="hm-section hm-tone-'+sectionTones[i]+'"><div class="hm-heading"><span class="hm-heading-icon">'+hmIcon(sectionIcons[i])+'</span><div><span class="hm-number">'+String(i+1).padStart(2,'0')+'</span><h2>'+esc(d.head[i])+'</h2></div></div>'+body+'</section>';
   const leaf='<svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 28V15M16 19C5 19 4 11 3 6c9-1 16 5 13 13ZM16 15C16 6 24 3 29 3c0 10-5 15-13 12Z"/></svg>';
-  const call=(num,label,cls='')=>'<a class="button '+cls+'" href="tel:'+num.replace(/ /g,'')+'"><span>'+esc(label)+'</span><strong>'+esc(num)+'</strong></a>';
+  const call=(num,label,cls='')=>'<a class="button '+cls+'" href="tel:'+num.replace(/ /g,'')+'">'+hmIcon(num==='112'?'siren':'phone')+'<span>'+esc(label)+'</span><strong>'+esc(num)+'</strong></a>';
   const contacts=call('+39 342 699 2850',d.primary)+call('+39 340 738 1943',d.secondary,'secondary')+call('112',d.emergency,'danger');
-  const green='<section class="hm-section hm-green"><div class="hm-green-brand"><img src="assets/images/logo-opendoor-black.png" alt="OPENDOOR" width="176" height="28">'+leaf+'<strong>GREEN STAY</strong></div><p class="hm-green-tagline">'+esc(d.green)+'</p><div class="hm-temperature"><strong>22 °C</strong><span>'+esc(d.temp)+'</span></div><h3>'+esc(d.schedule)+'</h3><div class="hm-times">'+times.map((time,i)=>'<div><span>'+esc(d.times[i])+'</span><strong>'+esc(time)+'</strong></div>').join('')+'</div><p class="hm-water">'+esc(d.water)+'</p></section>';
-  const quick=section(0,list(d.quick,'hm-quick')+'<div class="hm-checkout">'+esc(d.checkout)+'</div>');
+  const green='<section class="hm-section hm-green"><div class="hm-green-brand"><img src="assets/images/logo-opendoor-black.png" alt="OPENDOOR" width="176" height="28">'+leaf+'<strong>GREEN STAY</strong></div><p class="hm-green-tagline">'+esc(d.green)+'</p><div class="hm-temperature"><strong>22 °C</strong><span>'+esc(d.temp)+'</span></div><h3>'+esc(d.schedule)+'</h3><div class="hm-times">'+times.map((time,i)=>'<div>'+hmIcon(['sun','sun','sunset'][i])+'<span>'+esc(d.times[i])+'</span><strong>'+esc(time)+'</strong></div>').join('')+'</div><p class="hm-water">'+esc(d.water)+'</p></section>';
+  const quickIcons=['smoke','paw','users','moon','flame','bolt','shield'];
+  const quickTones=['danger','danger','danger','warning','danger','green','warning'];
+  const quick=section(0,'<ul class="hm-quick">'+d.quick.map((s,i)=>'<li class="hm-rule hm-rule-'+quickTones[i]+'"><span class="hm-rule-icon">'+hmIcon(quickIcons[i])+'</span><span>'+esc(s)+'</span></li>').join('')+'</ul><div class="hm-checkout">'+hmIcon('clock')+'<span>'+esc(d.checkout)+'</span></div>');
   const access=section(1,paragraphs(d.sections[0][1]));
   const living=section(2,[1,2,3,4,5].map(i=>subsection(i)).join(''));
   const safety=section(3,subsection(6,emphasis(d.sections[6][1]))+subsection(7,emphasis(d.privacy)+paragraphs(d.sections[7][1]))+subsection(8));
-  const aid=section(4,p(d.aidLocation)+list(d.aid,'hm-bullets')+p(d.aidNote)+emphasis(d.aidEmergency));
+  const aid=section(4,p(d.aidLocation)+'<ul class="hm-aid-items">'+d.aid.map((s,i)=>'<li>'+hmIcon(['cross','bandage','droplet','bag'][i])+'<span>'+esc(s)+'</span></li>').join('')+'</ul>'+p(d.aidNote)+emphasis(d.aidEmergency));
   const power='<ol class="hm-steps">'+sentences(d.sections[9][1]).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>';
   const issues=section(5,subsection(9,power)+'<div class="hm-subsection hm-water">'+emphasis(d.water)+'</div>'+subsection(10)+subsection(11,emphasis(d.sections[11][1]))+p(d.quickHelp));
-  const departure=section(6,'<div class="hm-checkout">'+esc(d.checkout)+'</div>'+list(sentences(d.sections[12][1]),'hm-bullets')+emphasis(d.clean));
+  const departure=section(6,'<div class="hm-checkout">'+hmIcon('clock')+'<span>'+esc(d.checkout)+'</span></div><ul class="hm-departure">'+sentences(d.sections[12][1]).map(s=>'<li>'+hmIcon('check')+'<span>'+esc(s)+'</span></li>').join('')+'</ul>'+emphasis(d.clean));
   return '<div class="hm-manual">'+quick+green+access+living+safety+aid+issues+departure+section(7,p(d.contact)+'<div class="hm-contacts">'+contacts+'</div><p class="hm-website"><a href="https://opendoorstay.it">www.opendoorstay.it</a></p>')+'</div>';
 }
 window.OpendoorHouseManual={apply,render};

@@ -39,3 +39,23 @@
 .hm-website a{text-decoration:underline}
 @media(max-width:600px){.hm-manual{gap:16px}.hm-section{padding:20px;border-radius:16px}.hm-quick,.hm-contacts,.hm-times{grid-template-columns:minmax(0,1fr)}.hm-times>div{flex-direction:row;align-items:center;justify-content:space-between;text-align:left;gap:8px}.hm-heading{gap:10px}.hm-green-brand{gap:9px}.hm-green-brand img{width:128px}.hm-section .hm-emphasis,.hm-section .hm-water{padding:13px}.hm-subsection.hm-water{padding:0}}
 @media print{.hm-manual{max-width:none}.hm-section{break-inside:avoid;border-color:#ccc}.hm-section p,.hm-section li{color:#111}.hm-contacts .button{color:#111;background:#fff;border:1px solid #ccc}}
+
+/* V1.6 – semantic colour and line icons, scoped to the manual. */
+.hm-manual{--hm-red:#a32835;--hm-red-bg:#fff2f3;--hm-amber:#92530d;--hm-amber-bg:#fff6e8;--hm-green:#28643d;--hm-green-bg:#eff7ef;--hm-teal:#086b63;--hm-teal-bg:#e9f5f2}
+.hm-icon{width:24px;height:24px;flex:0 0 24px;display:block}
+.hm-section{border-top:3px solid #cfe5df}
+.hm-tone-rules{border-top-color:var(--hm-red)}.hm-tone-warning{border-top-color:#c28739}.hm-tone-aid{border-top-color:#379087}.hm-green{border-top:4px solid #367849}
+.hm-heading{align-items:center}.hm-heading-icon{width:48px;height:48px;display:grid;place-items:center;flex:0 0 48px;background:var(--hm-teal-bg);color:var(--hm-teal);border-radius:13px}
+.hm-heading-icon .hm-icon{width:26px;height:26px}.hm-tone-rules .hm-heading-icon{color:var(--hm-red);background:var(--hm-red-bg)}.hm-tone-warning .hm-heading-icon{color:var(--hm-amber);background:var(--hm-amber-bg)}
+.hm-number{display:block;background:none;padding:0;line-height:1.2;font-size:.75rem;letter-spacing:.08em;margin-bottom:4px}
+.hm-quick{gap:10px 12px}.hm-quick li.hm-rule{border:1px solid #dfece7;border-radius:12px;padding:13px;display:flex;align-items:flex-start;gap:12px;line-height:1.5;background:#f6faf8}
+.hm-quick li.hm-rule:before{display:none}.hm-rule-icon{display:grid;place-items:center;width:34px;height:34px;flex:0 0 34px;border-radius:9px}
+.hm-quick li.hm-rule-danger{background:var(--hm-red-bg);border-color:#f1d0d4}.hm-rule-danger .hm-rule-icon{color:var(--hm-red);background:#fbe2e5}
+.hm-quick li.hm-rule-warning{background:var(--hm-amber-bg);border-color:#efdcb9}.hm-rule-warning .hm-rule-icon{color:var(--hm-amber);background:#f9e9cf}
+.hm-quick li.hm-rule-green{background:var(--hm-green-bg);border-color:#d6e8d8}.hm-rule-green .hm-rule-icon{color:var(--hm-green);background:#dceede}
+.hm-checkout{display:flex;gap:12px;align-items:center}.hm-subsection h3{display:flex;align-items:center;gap:10px}.hm-sub-icon{display:grid;place-items:center;color:var(--hm-teal);background:var(--hm-teal-bg);width:36px;height:36px;flex:0 0 36px;border-radius:9px}.hm-sub-icon .hm-icon{width:21px;height:21px}
+.hm-sub-1 .hm-sub-icon{background:var(--hm-green-bg);color:var(--hm-green)}.hm-sub-2 .hm-sub-icon,.hm-sub-6 .hm-sub-icon,.hm-sub-8 .hm-sub-icon,.hm-sub-9 .hm-sub-icon,.hm-sub-10 .hm-sub-icon{background:var(--hm-amber-bg);color:var(--hm-amber)}
+.hm-sub-11 .hm-sub-icon{background:var(--hm-red-bg);color:var(--hm-red)}.hm-sub-6 .hm-emphasis{background:var(--hm-amber-bg);color:#75440e;border-left:3px solid #c28739}.hm-sub-7 .hm-emphasis{background:var(--hm-teal-bg);color:var(--hm-teal);border-left:3px solid var(--hm-teal);font-size:1.15rem;line-height:1.5}.hm-sub-11 .hm-emphasis{background:var(--hm-red-bg);color:var(--hm-red);border-left:3px solid var(--hm-red)}
+.hm-times>div{align-items:center}.hm-times .hm-icon{color:var(--hm-green);width:21px;height:21px}
+.hm-aid-items,.hm-departure{list-style:none;padding:0;margin:16px 0;display:grid;gap:8px}.hm-aid-items{grid-template-columns:repeat(2,minmax(0,1fr))}.hm-aid-items li,.hm-departure li{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border:1px solid #dcebe6;border-radius:10px;background:#f5faf8}.hm-aid-items .hm-icon,.hm-departure .hm-icon{color:var(--hm-teal);width:21px;height:21px;flex-basis:21px;margin-top:3px}.hm-contacts .hm-icon{width:22px;height:22px;flex-basis:auto}.hm-contacts .button{gap:5px}
+@media(max-width:600px){.hm-heading-icon{width:42px;height:42px;flex-basis:42px}.hm-aid-items{grid-template-columns:1fr}.hm-times>div{justify-content:flex-start}.hm-times>div strong{margin-left:auto}.hm-rule-icon{width:32px;height:32px;flex-basis:32px}.hm-quick li.hm-rule{padding:12px;gap:10px}.hm-sub-7 .hm-emphasis{font-size:1.05rem}}
