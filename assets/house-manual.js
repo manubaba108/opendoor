@@ -1,4 +1,4 @@
-/* OpenDoor House Manual – seven site languages, version 1.8. */
+/* OpenDoor House Manual – seven site languages, version 1.9. */
 (() => {
 'use strict';
 const data={
@@ -115,8 +115,8 @@ const data={
     "ev": "A circa 100 metri dall’appartamento, secondo le indicazioni della nostra guida, si trova la colonnina Plenitude On The Road, in Strada Provinciale 52, 23A, Pegognaga. Verificate disponibilità, tariffe e compatibilità tramite il gestore della ricarica.",
     "map": "Indicazioni stradali",
     "detTitle": "Rilevatore di fumo e monossido di carbonio",
-    "det": "Il rilevatore combinato di fumo e monossido di carbonio (CO) è installato all’inizio del corridoio. Non toccatelo, non copritelo e non disattivatelo. In caso di allarme uscite immediatamente all’aperto con tutti gli ospiti, utilizzando le scale, e chiamate il 112. Non rientrate finché i soccorritori non confermano che è sicuro. Avvisate OpenDoor dopo esservi messi al sicuro.",
-    "ext": "L’estintore si trova a metà del corridoio.",
+    "det": "Il rilevatore combinato di fumo e monossido di carbonio (CO) è installato a metà del corridoio. Non toccatelo, non copritelo e non disattivatelo. In caso di allarme uscite immediatamente all’aperto con tutti gli ospiti, utilizzando le scale, e chiamate il 112. Non rientrate finché i soccorritori non confermano che è sicuro. Avvisate OpenDoor dopo esservi messi al sicuro.",
+    "ext": "L’estintore si trova all’ingresso dell’appartamento.",
     "address": "Indirizzo da comunicare ai soccorsi"
   },
   "en": {
@@ -232,8 +232,8 @@ const data={
     "ev": "According to our local guide, the Plenitude On The Road charging station is about 100 metres away at Strada Provinciale 52, 23A, Pegognaga. Check availability, prices and compatibility with the charging provider.",
     "map": "Directions",
     "detTitle": "Smoke and carbon monoxide detector",
-    "det": "The combined smoke and carbon monoxide (CO) detector is at the beginning of the corridor. Do not touch, cover or disable it. If the alarm sounds, immediately go outside with all guests using the stairs and call 112. Do not return until emergency responders confirm it is safe. Notify OpenDoor once you are safe.",
-    "ext": "The fire extinguisher is located halfway along the corridor.",
+    "det": "The combined smoke and carbon monoxide (CO) detector is halfway along the corridor. Do not touch, cover or disable it. If the alarm sounds, immediately go outside with all guests using the stairs and call 112. Do not return until emergency responders confirm it is safe. Notify OpenDoor once you are safe.",
+    "ext": "The fire extinguisher is located at the apartment entrance.",
     "address": "Address to give emergency responders"
   },
   "de": {
@@ -349,8 +349,8 @@ const data={
     "ev": "Laut unserem Ortsführer befindet sich die Ladestation Plenitude On The Road etwa 100 Meter entfernt, Strada Provinciale 52, 23A, Pegognaga. Prüfen Sie Verfügbarkeit, Preise und Kompatibilität beim Ladeanbieter.",
     "map": "Wegbeschreibung",
     "detTitle": "Rauch- und Kohlenmonoxidmelder",
-    "det": "Der kombinierte Rauch- und Kohlenmonoxidmelder (CO) befindet sich am Anfang des Flurs. Nicht berühren, abdecken oder deaktivieren. Bei Alarm sofort mit allen Gästen über die Treppe ins Freie gehen und 112 anrufen. Erst zurückkehren, wenn die Einsatzkräfte Entwarnung geben. Informieren Sie OpenDoor, sobald Sie in Sicherheit sind.",
-    "ext": "Der Feuerlöscher befindet sich in der Mitte des Flurs.",
+    "det": "Der kombinierte Rauch- und Kohlenmonoxidmelder (CO) befindet sich in der Mitte des Flurs. Nicht berühren, abdecken oder deaktivieren. Bei Alarm sofort mit allen Gästen über die Treppe ins Freie gehen und 112 anrufen. Erst zurückkehren, wenn die Einsatzkräfte Entwarnung geben. Informieren Sie OpenDoor, sobald Sie in Sicherheit sind.",
+    "ext": "Der Feuerlöscher befindet sich am Eingang der Wohnung.",
     "address": "Adresse für die Rettungskräfte"
   },
   "fr": {
@@ -466,8 +466,8 @@ const data={
     "ev": "Selon notre guide local, la borne Plenitude On The Road se trouve à environ 100 mètres, Strada Provinciale 52, 23A, Pegognaga. Vérifiez la disponibilité, les tarifs et la compatibilité auprès de l’opérateur.",
     "map": "Itinéraire",
     "detTitle": "Détecteur de fumée et de monoxyde de carbone",
-    "det": "Le détecteur combiné de fumée et de monoxyde de carbone (CO) se trouve au début du couloir. Ne le touchez, couvrez ni désactivez. En cas d’alarme, sortez immédiatement avec tous les voyageurs par les escaliers et appelez le 112. Ne rentrez pas avant l’autorisation des secours. Prévenez OpenDoor une fois en sécurité.",
-    "ext": "L’extincteur se trouve au milieu du couloir.",
+    "det": "Le détecteur combiné de fumée et de monoxyde de carbone (CO) se trouve au milieu du couloir. Ne le touchez, couvrez ni désactivez. En cas d’alarme, sortez immédiatement avec tous les voyageurs par les escaliers et appelez le 112. Ne rentrez pas avant l’autorisation des secours. Prévenez OpenDoor une fois en sécurité.",
+    "ext": "L’extincteur se trouve à l’entrée du logement.",
     "address": "Adresse à communiquer aux secours"
   },
   "nl": {
@@ -583,8 +583,8 @@ const data={
     "ev": "Volgens onze lokale gids ligt het laadstation Plenitude On The Road op ongeveer 100 meter afstand, Strada Provinciale 52, 23A, Pegognaga. Controleer beschikbaarheid, tarieven en compatibiliteit bij de laadprovider.",
     "map": "Routebeschrijving",
     "detTitle": "Rook- en koolmonoxidemelder",
-    "det": "De gecombineerde rook- en koolmonoxidemelder (CO) bevindt zich aan het begin van de gang. Raak hem niet aan, bedek hem niet en schakel hem niet uit. Ga bij alarm onmiddellijk met alle gasten via de trap naar buiten en bel 112. Ga pas terug naar binnen als de hulpdiensten bevestigen dat het veilig is. Informeer OpenDoor zodra u veilig bent.",
-    "ext": "De brandblusser bevindt zich halverwege de gang.",
+    "det": "De gecombineerde rook- en koolmonoxidemelder (CO) bevindt zich halverwege de gang. Raak hem niet aan, bedek hem niet en schakel hem niet uit. Ga bij alarm onmiddellijk met alle gasten via de trap naar buiten en bel 112. Ga pas terug naar binnen als de hulpdiensten bevestigen dat het veilig is. Informeer OpenDoor zodra u veilig bent.",
+    "ext": "De brandblusser bevindt zich bij de ingang van het appartement.",
     "address": "Adres voor de hulpdiensten"
   },
   "pl": {
@@ -700,8 +700,8 @@ const data={
     "ev": "Według naszego lokalnego przewodnika stacja Plenitude On The Road znajduje się około 100 m od apartamentu, Strada Provinciale 52, 23A, Pegognaga. Sprawdź dostępność, ceny i kompatybilność u operatora.",
     "map": "Wskazówki dojazdu",
     "detTitle": "Czujnik dymu i tlenku węgla",
-    "det": "Połączony czujnik dymu i tlenku węgla (CO) znajduje się na początku korytarza. Nie dotykaj go, nie zakrywaj ani nie wyłączaj. W razie alarmu natychmiast wyjdź na zewnątrz ze wszystkimi gośćmi po schodach i zadzwoń pod 112. Nie wracaj, dopóki służby nie potwierdzą bezpieczeństwa. Powiadom OpenDoor po znalezieniu się w bezpiecznym miejscu.",
-    "ext": "Gaśnica znajduje się w połowie korytarza.",
+    "det": "Połączony czujnik dymu i tlenku węgla (CO) znajduje się w połowie korytarza. Nie dotykaj go, nie zakrywaj ani nie wyłączaj. W razie alarmu natychmiast wyjdź na zewnątrz ze wszystkimi gośćmi po schodach i zadzwoń pod 112. Nie wracaj, dopóki służby nie potwierdzą bezpieczeństwa. Powiadom OpenDoor po znalezieniu się w bezpiecznym miejscu.",
+    "ext": "Gaśnica znajduje się przy wejściu do apartamentu.",
     "address": "Adres dla służb ratunkowych"
   },
   "ro": {
@@ -817,8 +817,8 @@ const data={
     "ev": "Conform ghidului nostru local, stația Plenitude On The Road se află la aproximativ 100 m, Strada Provinciale 52, 23A, Pegognaga. Verificați disponibilitatea, tarifele și compatibilitatea la operator.",
     "map": "Indicații de orientare",
     "detTitle": "Detector de fum și monoxid de carbon",
-    "det": "Detectorul combinat de fum și monoxid de carbon (CO) se află la începutul coridorului. Nu îl atingeți, acoperiți sau dezactivați. În caz de alarmă ieșiți imediat afară cu toți oaspeții pe scări și sunați la 112. Nu reveniți până când echipele de intervenție nu confirmă că este sigur. Anunțați OpenDoor după ce sunteți în siguranță.",
-    "ext": "Stingătorul se află la mijlocul coridorului.",
+    "det": "Detectorul combinat de fum și monoxid de carbon (CO) se află la mijlocul coridorului. Nu îl atingeți, acoperiți sau dezactivați. În caz de alarmă ieșiți imediat afară cu toți oaspeții pe scări și sunați la 112. Nu reveniți până când echipele de intervenție nu confirmă că este sigur. Anunțați OpenDoor după ce sunteți în siguranță.",
+    "ext": "Stingătorul se află la intrarea în apartament.",
     "address": "Adresa de comunicat echipelor de intervenție"
   }
 };
@@ -832,7 +832,7 @@ function apply(config){
   }
   config.property.wasteDropoffLocation=null;
   config.property.firstAidLocation='firstAidLocationText';
-  config.property.fireExtinguisherLocation='A metà del corridoio';
+  config.property.fireExtinguisherLocation='All’ingresso dell’appartamento';
   const detector=config.houseManual?.find(x=>x.id==='coDetector');if(detector)detector.photo='assets/uploads/rilevatore-fumo-co-opendoor.webp';
   return config;
 }
