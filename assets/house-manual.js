@@ -1,4 +1,4 @@
-/* OpenDoor House Manual – seven site languages, version 1.6. */
+/* OpenDoor House Manual – seven site languages, version 1.7. */
 (() => {
 'use strict';
 const data={
@@ -22,7 +22,7 @@ const data={
     "sections": [
       [
         "Accesso e soggiorno",
-        "Gli orari di accesso vengono comunicati direttamente. Arrivo anticipato e partenza posticipata solo previo accordo. Non condividete il codice; chiudete e verificate le porte dell’appartamento e del condominio. Le chiavi fisiche servono solo per l’ingresso condominiale. In caso di smarrimento o problemi chiamateci subito; non forzate le serrature. Eventuali costi documentati imputabili agli ospiti potranno essere addebitati. Rispettate i residenti e lasciate liberi e puliti gli spazi comuni."
+        "Gli orari di accesso vengono comunicati direttamente. Arrivo anticipato e partenza posticipata solo previo accordo. Non condividete il codice; chiudete e verificate le porte dell’appartamento e del condominio. Le chiavi fisiche servono solo per l’ingresso condominiale. In caso di smarrimento o problemi chiamateci subito; non forzate le serrature. Eventuali costi documentati imputabili agli ospiti potranno essere addebitati. Rispettate i residenti e lasciate liberi e puliti gli spazi comuni. La porta dell’appartamento può essere aperta dall’interno anche senza batterie o alimentazione elettrica."
       ],
       [
         "Energia e comfort",
@@ -50,7 +50,7 @@ const data={
       ],
       [
         "Privacy e identificazione",
-        "Il gestore verifica personalmente a distanza l’identità di ciascun ospite all’arrivo tramite il dispositivo EZVIZ all’ingresso e il relativo documento. Nessun riconoscimento biometrico automatizzato. Sono installati dispositivi video esterni all’ingresso e sul balcone per sicurezza e, all’ingresso, verifica degli accessi. Quello sul balcone inquadra il balcone e non registra audio."
+        "OpenDoor informa gli ospiti che sono presenti dispositivi video esterni in corrispondenza dell’ingresso e sul balcone, destinati alla sicurezza della struttura, alla tutela del patrimonio e, per il dispositivo all’ingresso, alla verifica degli accessi. Il dispositivo sul balcone inquadra il balcone e non registra audio. Al check-in il gestore verifica personalmente a distanza la corrispondenza tra ciascun ospite presente e il documento di identità, anche ai fini degli obblighi di identificazione previsti dalla normativa applicabile. Non viene effettuato riconoscimento biometrico automatizzato. Il trattamento delle immagini e dei dati identificativi è soggetto al Regolamento (UE) 2016/679 e alla normativa nazionale applicabile, inclusi i principi di liceità, trasparenza, limitazione delle finalità, minimizzazione e limitazione della conservazione. Per le informazioni complete di cui all’art. 13 del GDPR, incluse le modalità di esercizio dei diritti, rivolgetevi al gestore all’indirizzo opendoor46020@gmail.com. La presente comunicazione sintetica non sostituisce l’informativa completa."
       ],
       [
         "Dispositivi di sicurezza e danni",
@@ -70,7 +70,7 @@ const data={
       ],
       [
         "Prima di partire",
-        "Riponete gli oggetti, lasciate pulite le stoviglie, gli asciugamani in bagno e la biancheria sui letti. Lasciate i sacchetti chiusi all’ingresso. Spegnete luci, TV e climatizzatore senza scollegare i dispositivi smart né cambiare le programmazioni. Chiudete finestre e balcone; controllate gli effetti personali, restituite le chiavi del condominio come indicato e chiudete la porta d’ingresso con il codice, verificando che sia bloccata. Se ritroviamo oggetti dimenticati, organizziamo su richiesta la spedizione a vostro carico."
+        "Riponete gli oggetti, lasciate pulite le stoviglie, gli asciugamani in bagno e la biancheria sui letti. Lasciate i sacchetti chiusi all’ingresso. Spegnete luci, TV e climatizzatore senza scollegare i dispositivi smart né cambiare le programmazioni. Chiudete finestre e balcone; controllate gli effetti personali, lasciate le chiavi del condominio sul tavolo o nella posizione originale presso il citofono e chiudete la porta d’ingresso con il codice, verificando che sia bloccata. Se ritroviamo oggetti dimenticati, organizziamo su richiesta la spedizione a vostro carico."
       ]
     ],
     "privacy": "ALL’INTERNO DEGLI AMBIENTI ABITATIVI NON SONO INSTALLATE TELECAMERE.",
@@ -106,7 +106,18 @@ const data={
       "Sera"
     ],
     "greenTitle": "Ospitalità responsabile",
-    "quickHelp": "Per qualsiasi problema chiamateci. In caso di emergenza o pericolo immediato chiamate il 112."
+    "quickHelp": "Per qualsiasi problema chiamateci. In caso di emergenza o pericolo immediato chiamate il 112.",
+    "key": "Lasciate le chiavi dell’ingresso principale del condominio sul tavolo dell’appartamento oppure riponetele dove le avete trovate, presso il citofono.",
+    "services": "Servizi e prodotti a disposizione",
+    "food": "Caffè e acqua sono offerti da OpenDoor. Gli altri prodotti alimentari e di uso comune messi a disposizione possono essere utilizzati a condizione di reintegrare quanto consumato con prodotti equivalenti, nella stessa quantità. Ad esempio, se utilizzate 1 kg di pasta, reintegrate 1 kg di pasta. Questa regola non riguarda i prodotti di cortesia e di primo soccorso.",
+    "extras": "Il deposito bagagli è disponibile previo accordo. Per soggiorni prolungati potete richiedere pulizie aggiuntive a pagamento, da concordare. Sono consentite le consegne di cibo a domicilio, nel rispetto del condominio; ritirate la consegna personalmente senza consentire l’accesso all’appartamento a persone non registrate.",
+    "evTitle": "Ricarica dei veicoli elettrici",
+    "ev": "A circa 100 metri dall’appartamento, secondo le indicazioni della nostra guida, si trova la colonnina Plenitude On The Road, in Strada Provinciale 52, 23A, Pegognaga. Verificate disponibilità, tariffe e compatibilità tramite il gestore della ricarica.",
+    "map": "Indicazioni stradali",
+    "detTitle": "Rilevatore di fumo e monossido di carbonio",
+    "det": "Il rilevatore combinato di fumo e monossido di carbonio (CO) è installato all’inizio del corridoio. Non toccatelo, non copritelo e non disattivatelo. In caso di allarme uscite immediatamente all’aperto con tutti gli ospiti, utilizzando le scale, e chiamate il 112. Non rientrate finché i soccorritori non confermano che è sicuro. Avvisate OpenDoor dopo esservi messi al sicuro.",
+    "ext": "L’estintore si trova dietro la porta d’ingresso dell’appartamento.",
+    "address": "Indirizzo da comunicare ai soccorsi"
   },
   "en": {
     "title": "House Manual",
@@ -128,7 +139,7 @@ const data={
     "sections": [
       [
         "Access and your stay",
-        "Arrival times are communicated directly. Early arrival and late departure must be agreed in advance. Do not share the code; close and check the apartment and building doors. Physical keys are only for the building entrance. If lost or access fails, call us immediately; do not force locks. Documented costs attributable to guests may be charged. Respect residents and keep common areas clean and clear."
+        "Arrival times are communicated directly. Early arrival and late departure must be agreed in advance. Do not share the code; close and check the apartment and building doors. Physical keys are only for the building entrance. If lost or access fails, call us immediately; do not force locks. Documented costs attributable to guests may be charged. Respect residents and keep common areas clean and clear. The apartment door can be opened from inside even without batteries or electrical power."
       ],
       [
         "Energy and comfort",
@@ -156,7 +167,7 @@ const data={
       ],
       [
         "Privacy and identification",
-        "At arrival the host personally checks each guest’s identity remotely using the EZVIZ entrance device and identity document. No automated biometric recognition is used. Exterior video devices are installed at the entrance and balcony for security and, at the entrance, access verification. The balcony device covers the balcony and does not record audio."
+        "OpenDoor informs guests that exterior video devices are installed at the entrance and on the balcony for property security and protection and, at the entrance, access verification. The balcony device covers the balcony and does not record audio. At check-in the host personally verifies remotely that each person present matches their identity document, including for applicable identification obligations. No automated biometric recognition is performed. Processing of images and identification data is subject to Regulation (EU) 2016/679 and applicable national law, including lawfulness, transparency, purpose limitation, data minimisation and storage limitation. For the complete information required by Article 13 GDPR, including how to exercise your rights, contact the host at opendoor46020@gmail.com. This summary does not replace the full privacy notice."
       ],
       [
         "Safety devices and damage",
@@ -176,7 +187,7 @@ const data={
       ],
       [
         "Before leaving",
-        "Put items back; leave dishes clean, used towels in the bathroom and linen on beds. Leave closed waste bags inside the entrance. Switch off lights, TV and air conditioning without unplugging smart devices or changing schedules. Close windows and balcony door, check belongings, return building keys as instructed and lock the entrance door with the code; verify it is locked. Found belongings can be shipped on request at your expense."
+        "Put items back; leave dishes clean, used towels in the bathroom and linen on beds. Leave closed waste bags inside the entrance. Switch off lights, TV and air conditioning without unplugging smart devices or changing schedules. Close windows and balcony door, check belongings, leave the building keys on the table or in their original place by the intercom and lock the entrance door with the code; verify it is locked. Found belongings can be shipped on request at your expense."
       ]
     ],
     "privacy": "NO CAMERAS ARE INSTALLED INSIDE THE LIVING AREAS.",
@@ -212,7 +223,18 @@ const data={
       "Evening"
     ],
     "greenTitle": "Responsible hospitality",
-    "quickHelp": "Call us for any problem. In an emergency or immediate danger, call 112."
+    "quickHelp": "Call us for any problem. In an emergency or immediate danger, call 112.",
+    "key": "Leave the building entrance keys on the apartment table or return them to their original place by the intercom.",
+    "services": "Available supplies and services",
+    "food": "Coffee and water are complimentary. Other shared food and everyday supplies may be used provided that you replace what you consume with equivalent products in the same quantity. For example, replace 1 kg of pasta if you use 1 kg. This does not apply to complimentary or first-aid supplies.",
+    "extras": "Luggage storage is available by prior arrangement. Additional paid cleaning can be arranged for longer stays. Food deliveries are welcome; respect the building and collect deliveries personally without admitting unregistered people into the apartment.",
+    "evTitle": "Electric vehicle charging",
+    "ev": "According to our local guide, the Plenitude On The Road charging station is about 100 metres away at Strada Provinciale 52, 23A, Pegognaga. Check availability, prices and compatibility with the charging provider.",
+    "map": "Directions",
+    "detTitle": "Smoke and carbon monoxide detector",
+    "det": "The combined smoke and carbon monoxide (CO) detector is at the beginning of the corridor. Do not touch, cover or disable it. If the alarm sounds, immediately go outside with all guests using the stairs and call 112. Do not return until emergency responders confirm it is safe. Notify OpenDoor once you are safe.",
+    "ext": "The fire extinguisher is behind the apartment entrance door.",
+    "address": "Address to give emergency responders"
   },
   "de": {
     "title": "Haushandbuch",
@@ -234,7 +256,7 @@ const data={
     "sections": [
       [
         "Zugang und Aufenthalt",
-        "Die Ankunftszeit wird direkt mitgeteilt. Frühe Anreise und spätere Abreise nur nach Absprache. Code nicht weitergeben; Wohnungs- und Haustür schließen und prüfen. Physische Schlüssel sind nur für den Hauseingang. Bei Verlust oder Zugangsproblemen sofort anrufen; Schlösser nicht gewaltsam öffnen. Nachgewiesene, von Gästen verursachte Kosten können berechnet werden. Bewohner respektieren; Gemeinschaftsflächen sauber und frei halten."
+        "Die Ankunftszeit wird direkt mitgeteilt. Frühe Anreise und spätere Abreise nur nach Absprache. Code nicht weitergeben; Wohnungs- und Haustür schließen und prüfen. Physische Schlüssel sind nur für den Hauseingang. Bei Verlust oder Zugangsproblemen sofort anrufen; Schlösser nicht gewaltsam öffnen. Nachgewiesene, von Gästen verursachte Kosten können berechnet werden. Bewohner respektieren; Gemeinschaftsflächen sauber und frei halten. Die Wohnungstür lässt sich von innen auch ohne Batterien oder Strom öffnen."
       ],
       [
         "Energie und Komfort",
@@ -262,7 +284,7 @@ const data={
       ],
       [
         "Datenschutz und Identifizierung",
-        "Bei Ankunft prüft der Gastgeber persönlich aus der Ferne die Identität jedes Gastes über das EZVIZ-Gerät am Eingang und das Ausweisdokument. Keine automatisierte biometrische Erkennung. Außen sind Videogeräte am Eingang und Balkon zur Sicherheit installiert, am Eingang auch zur Zugangskontrolle. Das Balkongerät erfasst den Balkon und zeichnet keinen Ton auf."
+        "OpenDoor informiert Gäste über die außen am Eingang und am Balkon installierten Videogeräte zum Schutz und zur Sicherheit der Unterkunft sowie am Eingang zur Zugangskontrolle. Das Balkongerät erfasst den Balkon und zeichnet keinen Ton auf. Beim Check-in gleicht der Gastgeber persönlich aus der Ferne die anwesenden Gäste mit ihren Ausweisdokumenten ab, auch zur Erfüllung geltender Identifizierungspflichten. Eine automatisierte biometrische Erkennung findet nicht statt. Die Verarbeitung von Bildern und Identifizierungsdaten unterliegt der Verordnung (EU) 2016/679 und dem anwendbaren nationalen Recht, insbesondere den Grundsätzen der Rechtmäßigkeit, Transparenz, Zweckbindung, Datenminimierung und Speicherbegrenzung. Die vollständigen Informationen nach Art. 13 DSGVO einschließlich der Ausübung Ihrer Rechte erhalten Sie beim Gastgeber unter opendoor46020@gmail.com. Diese Kurzmitteilung ersetzt nicht die vollständige Datenschutzerklärung."
       ],
       [
         "Sicherheitsgeräte und Schäden",
@@ -282,7 +304,7 @@ const data={
       ],
       [
         "Vor der Abreise",
-        "Gegenstände zurücklegen, Geschirr sauber, Handtücher im Bad und Bettwäsche auf den Betten lassen. Geschlossene Müllbeutel innen am Eingang abstellen. Licht, TV und Klimaanlage ausschalten, Smart-Geräte angeschlossen lassen und Programme nicht ändern. Fenster und Balkontür schließen, persönliche Dinge prüfen, Hausschlüssel wie angewiesen zurückgeben und Wohnungstür mit Code verriegeln; Verriegelung prüfen. Gefundene Gegenstände versenden wir auf Wunsch auf Ihre Kosten."
+        "Gegenstände zurücklegen, Geschirr sauber, Handtücher im Bad und Bettwäsche auf den Betten lassen. Geschlossene Müllbeutel innen am Eingang abstellen. Licht, TV und Klimaanlage ausschalten, Smart-Geräte angeschlossen lassen und Programme nicht ändern. Fenster und Balkontür schließen, persönliche Dinge prüfen, Hausschlüssel auf dem Tisch oder am ursprünglichen Platz bei der Gegensprechanlage hinterlassen und Wohnungstür mit Code verriegeln; Verriegelung prüfen. Gefundene Gegenstände versenden wir auf Wunsch auf Ihre Kosten."
       ]
     ],
     "privacy": "IN DEN WOHNRÄUMEN SIND KEINE KAMERAS INSTALLIERT.",
@@ -318,7 +340,18 @@ const data={
       "Abends"
     ],
     "greenTitle": "Verantwortungsvolle Gastfreundschaft",
-    "quickHelp": "Rufen Sie uns bei Problemen an. Bei einem Notfall oder unmittelbarer Gefahr wählen Sie 112."
+    "quickHelp": "Rufen Sie uns bei Problemen an. Bei einem Notfall oder unmittelbarer Gefahr wählen Sie 112.",
+    "key": "Lassen Sie die Hauseingangsschlüssel auf dem Tisch in der Wohnung oder legen Sie sie an ihren ursprünglichen Platz bei der Gegensprechanlage zurück.",
+    "services": "Verfügbare Produkte und Dienstleistungen",
+    "food": "Kaffee und Wasser sind kostenlos. Andere bereitgestellte Lebensmittel und Verbrauchsprodukte dürfen Sie nutzen, sofern Sie die verbrauchte Menge durch gleichwertige Produkte ersetzen. Wer beispielsweise 1 kg Nudeln verbraucht, ersetzt 1 kg Nudeln. Kostenlose Willkommensprodukte und Erste-Hilfe-Material sind davon ausgenommen.",
+    "extras": "Gepäckaufbewahrung ist nach vorheriger Absprache möglich. Bei längeren Aufenthalten können zusätzliche Reinigungen gegen Gebühr vereinbart werden. Essenslieferungen sind erlaubt; nehmen Sie diese persönlich entgegen und gewähren Sie nicht registrierten Personen keinen Zutritt zur Wohnung.",
+    "evTitle": "Laden von Elektrofahrzeugen",
+    "ev": "Laut unserem Ortsführer befindet sich die Ladestation Plenitude On The Road etwa 100 Meter entfernt, Strada Provinciale 52, 23A, Pegognaga. Prüfen Sie Verfügbarkeit, Preise und Kompatibilität beim Ladeanbieter.",
+    "map": "Wegbeschreibung",
+    "detTitle": "Rauch- und Kohlenmonoxidmelder",
+    "det": "Der kombinierte Rauch- und Kohlenmonoxidmelder (CO) befindet sich am Anfang des Flurs. Nicht berühren, abdecken oder deaktivieren. Bei Alarm sofort mit allen Gästen über die Treppe ins Freie gehen und 112 anrufen. Erst zurückkehren, wenn die Einsatzkräfte Entwarnung geben. Informieren Sie OpenDoor, sobald Sie in Sicherheit sind.",
+    "ext": "Der Feuerlöscher befindet sich hinter der Wohnungseingangstür.",
+    "address": "Adresse für die Rettungskräfte"
   },
   "fr": {
     "title": "Guide de la maison",
@@ -340,7 +373,7 @@ const data={
     "sections": [
       [
         "Accès et séjour",
-        "Les horaires d’arrivée sont communiqués directement. Arrivée anticipée et départ tardif sur accord préalable. Ne partagez pas le code ; fermez et vérifiez les portes du logement et de l’immeuble. Les clés physiques servent uniquement à l’entrée de l’immeuble. En cas de perte ou de problème, appelez-nous immédiatement, sans forcer la serrure. Les frais justifiés imputables aux voyageurs pourront être facturés. Respectez les résidents et gardez les espaces communs propres et dégagés."
+        "Les horaires d’arrivée sont communiqués directement. Arrivée anticipée et départ tardif sur accord préalable. Ne partagez pas le code ; fermez et vérifiez les portes du logement et de l’immeuble. Les clés physiques servent uniquement à l’entrée de l’immeuble. En cas de perte ou de problème, appelez-nous immédiatement, sans forcer la serrure. Les frais justifiés imputables aux voyageurs pourront être facturés. Respectez les résidents et gardez les espaces communs propres et dégagés. La porte du logement peut être ouverte de l’intérieur même sans piles ni alimentation électrique."
       ],
       [
         "Énergie et confort",
@@ -368,7 +401,7 @@ const data={
       ],
       [
         "Confidentialité et identification",
-        "À l’arrivée, le gestionnaire vérifie personnellement à distance l’identité de chaque voyageur via le dispositif EZVIZ à l’entrée et sa pièce d’identité. Aucune reconnaissance biométrique automatisée. Des dispositifs vidéo extérieurs sont installés à l’entrée et sur le balcon pour la sécurité, et à l’entrée pour la vérification des accès. Celui du balcon filme le balcon et n’enregistre pas le son."
+        "OpenDoor informe les voyageurs de la présence de dispositifs vidéo extérieurs à l’entrée et sur le balcon, destinés à la sécurité et à la protection du logement et, à l’entrée, à la vérification des accès. Le dispositif du balcon filme le balcon et n’enregistre pas le son. À l’arrivée, le gestionnaire vérifie personnellement à distance la correspondance entre chaque voyageur présent et sa pièce d’identité, notamment pour respecter les obligations d’identification applicables. Aucune reconnaissance biométrique automatisée n’est effectuée. Le traitement des images et des données d’identification est soumis au règlement (UE) 2016/679 et au droit national applicable, notamment aux principes de licéité, transparence, limitation des finalités, minimisation et limitation de la conservation. Pour obtenir les informations complètes prévues à l’article 13 du RGPD, notamment les modalités d’exercice de vos droits, contactez le gestionnaire à opendoor46020@gmail.com. Ce résumé ne remplace pas la notice complète."
       ],
       [
         "Dispositifs de sécurité et dommages",
@@ -388,7 +421,7 @@ const data={
       ],
       [
         "Avant le départ",
-        "Rangez les objets ; laissez la vaisselle propre, les serviettes dans la salle de bains et le linge sur les lits. Laissez les sacs fermés à l’intérieur de l’entrée. Éteignez lumières, TV et climatisation sans débrancher les appareils connectés ni modifier les programmes. Fermez fenêtres et balcon, vérifiez vos affaires, rendez les clés de l’immeuble comme indiqué et verrouillez la porte avec le code ; vérifiez le verrouillage. Les objets retrouvés peuvent être expédiés à votre demande et à vos frais."
+        "Rangez les objets ; laissez la vaisselle propre, les serviettes dans la salle de bains et le linge sur les lits. Laissez les sacs fermés à l’intérieur de l’entrée. Éteignez lumières, TV et climatisation sans débrancher les appareils connectés ni modifier les programmes. Fermez fenêtres et balcon, vérifiez vos affaires, laissez les clés de l’immeuble sur la table ou à leur emplacement d’origine près de l’interphone et verrouillez la porte avec le code ; vérifiez le verrouillage. Les objets retrouvés peuvent être expédiés à votre demande et à vos frais."
       ]
     ],
     "privacy": "AUCUNE CAMÉRA N’EST INSTALLÉE À L’INTÉRIEUR DES ESPACES HABITABLES.",
@@ -424,7 +457,18 @@ const data={
       "Soir"
     ],
     "greenTitle": "Hospitalité responsable",
-    "quickHelp": "Appelez-nous en cas de problème. En cas d’urgence ou de danger immédiat, appelez le 112."
+    "quickHelp": "Appelez-nous en cas de problème. En cas d’urgence ou de danger immédiat, appelez le 112.",
+    "key": "Laissez les clés de l’entrée de l’immeuble sur la table du logement ou remettez-les à leur emplacement d’origine près de l’interphone.",
+    "services": "Produits et services à disposition",
+    "food": "Le café et l’eau sont offerts. Les autres produits alimentaires et de consommation courante mis à disposition peuvent être utilisés à condition de remplacer les quantités consommées par des produits équivalents. Par exemple, remplacez 1 kg de pâtes si vous en utilisez 1 kg. Cette règle ne concerne pas les produits offerts ni le matériel de premiers secours.",
+    "extras": "La consigne de bagages est possible sur accord préalable. Pour les longs séjours, un ménage supplémentaire payant peut être convenu. Les livraisons de repas sont autorisées : récupérez-les personnellement, dans le respect de l’immeuble, sans laisser entrer de personnes non enregistrées dans le logement.",
+    "evTitle": "Recharge des véhicules électriques",
+    "ev": "Selon notre guide local, la borne Plenitude On The Road se trouve à environ 100 mètres, Strada Provinciale 52, 23A, Pegognaga. Vérifiez la disponibilité, les tarifs et la compatibilité auprès de l’opérateur.",
+    "map": "Itinéraire",
+    "detTitle": "Détecteur de fumée et de monoxyde de carbone",
+    "det": "Le détecteur combiné de fumée et de monoxyde de carbone (CO) se trouve au début du couloir. Ne le touchez, couvrez ni désactivez. En cas d’alarme, sortez immédiatement avec tous les voyageurs par les escaliers et appelez le 112. Ne rentrez pas avant l’autorisation des secours. Prévenez OpenDoor une fois en sécurité.",
+    "ext": "L’extincteur se trouve derrière la porte d’entrée du logement.",
+    "address": "Adresse à communiquer aux secours"
   },
   "nl": {
     "title": "Huishandleiding",
@@ -446,7 +490,7 @@ const data={
     "sections": [
       [
         "Toegang en verblijf",
-        "Aankomsttijden worden rechtstreeks meegedeeld. Eerder aankomen en later vertrekken alleen na overleg. Deel de code niet; sluit en controleer de woning- en gebouwdeur. Fysieke sleutels zijn alleen voor de ingang van het gebouw. Bel direct bij verlies of toegangsproblemen; forceer geen sloten. Aantoonbare kosten veroorzaakt door gasten kunnen worden doorberekend. Respecteer bewoners en houd gemeenschappelijke ruimten schoon en vrij."
+        "Aankomsttijden worden rechtstreeks meegedeeld. Eerder aankomen en later vertrekken alleen na overleg. Deel de code niet; sluit en controleer de woning- en gebouwdeur. Fysieke sleutels zijn alleen voor de ingang van het gebouw. Bel direct bij verlies of toegangsproblemen; forceer geen sloten. Aantoonbare kosten veroorzaakt door gasten kunnen worden doorberekend. Respecteer bewoners en houd gemeenschappelijke ruimten schoon en vrij. De woningdeur kan van binnenuit worden geopend, ook zonder batterijen of stroom."
       ],
       [
         "Energie en comfort",
@@ -474,7 +518,7 @@ const data={
       ],
       [
         "Privacy en identificatie",
-        "Bij aankomst controleert de host persoonlijk op afstand de identiteit van iedere gast via het EZVIZ-apparaat bij de ingang en het identiteitsdocument. Geen geautomatiseerde biometrische herkenning. Buiten zijn videoapparaten bij de ingang en het balkon geïnstalleerd voor beveiliging en bij de ingang ook toegangscontrole. Het balkonapparaat filmt het balkon en neemt geen geluid op."
+        "OpenDoor informeert gasten over de videoapparaten buiten bij de ingang en op het balkon, bedoeld voor beveiliging en bescherming van het verblijf en bij de ingang voor toegangscontrole. Het balkonapparaat filmt het balkon en neemt geen geluid op. Bij aankomst controleert de host persoonlijk op afstand of iedere aanwezige gast overeenkomt met het identiteitsdocument, mede ter naleving van toepasselijke identificatieverplichtingen. Er vindt geen geautomatiseerde biometrische herkenning plaats. De verwerking van beelden en identificatiegegevens valt onder Verordening (EU) 2016/679 en het toepasselijke nationale recht, waaronder rechtmatigheid, transparantie, doelbinding, minimale gegevensverwerking en opslagbeperking. Neem voor de volledige informatie volgens artikel 13 AVG, inclusief de uitoefening van uw rechten, contact op met de host via opendoor46020@gmail.com. Deze samenvatting vervangt de volledige privacyverklaring niet."
       ],
       [
         "Veiligheidsapparaten en schade",
@@ -494,7 +538,7 @@ const data={
       ],
       [
         "Voor vertrek",
-        "Leg spullen terug, laat vaat schoon, handdoeken in de badkamer en beddengoed op de bedden. Laat gesloten afvalzakken binnen bij de ingang. Zet licht, tv en airco uit zonder slimme apparaten los te koppelen of programma’s te wijzigen. Sluit ramen en balkondeur, controleer uw spullen, geef gebouwsleutels volgens instructies terug en vergrendel de woningdeur met de code; controleer de vergrendeling. Gevonden spullen kunnen op verzoek op uw kosten worden verzonden."
+        "Leg spullen terug, laat vaat schoon, handdoeken in de badkamer en beddengoed op de bedden. Laat gesloten afvalzakken binnen bij de ingang. Zet licht, tv en airco uit zonder slimme apparaten los te koppelen of programma’s te wijzigen. Sluit ramen en balkondeur, controleer uw spullen, laat de gebouwsleutels op tafel of op hun oorspronkelijke plek bij de intercom achter en vergrendel de woningdeur met de code; controleer de vergrendeling. Gevonden spullen kunnen op verzoek op uw kosten worden verzonden."
       ]
     ],
     "privacy": "BINNEN DE WOONRUIMTEN ZIJN GEEN CAMERA’S GEÏNSTALLEERD.",
@@ -530,7 +574,18 @@ const data={
       "Avond"
     ],
     "greenTitle": "Verantwoorde gastvrijheid",
-    "quickHelp": "Bel ons bij problemen. Bel bij een noodsituatie of onmiddellijk gevaar 112."
+    "quickHelp": "Bel ons bij problemen. Bel bij een noodsituatie of onmiddellijk gevaar 112.",
+    "key": "Laat de sleutels van de hoofdingang van het gebouw op de tafel in het appartement liggen of leg ze terug op hun oorspronkelijke plek bij de intercom.",
+    "services": "Beschikbare producten en diensten",
+    "food": "Koffie en water zijn gratis. Andere aangeboden voedingsmiddelen en gebruiksproducten mogen worden gebruikt als u de verbruikte hoeveelheid vervangt door gelijkwaardige producten. Vervang bijvoorbeeld 1 kg pasta als u 1 kg gebruikt. Dit geldt niet voor gratis welkomstproducten en EHBO-materiaal.",
+    "extras": "Bagageopslag is mogelijk na voorafgaand overleg. Bij langere verblijven kunt u tegen betaling extra schoonmaak afspreken. Maaltijdbezorging is toegestaan; neem de bestelling persoonlijk aan met respect voor het gebouw en laat geen niet-geregistreerde personen in het appartement binnen.",
+    "evTitle": "Elektrische voertuigen opladen",
+    "ev": "Volgens onze lokale gids ligt het laadstation Plenitude On The Road op ongeveer 100 meter afstand, Strada Provinciale 52, 23A, Pegognaga. Controleer beschikbaarheid, tarieven en compatibiliteit bij de laadprovider.",
+    "map": "Routebeschrijving",
+    "detTitle": "Rook- en koolmonoxidemelder",
+    "det": "De gecombineerde rook- en koolmonoxidemelder (CO) bevindt zich aan het begin van de gang. Raak hem niet aan, bedek hem niet en schakel hem niet uit. Ga bij alarm onmiddellijk met alle gasten via de trap naar buiten en bel 112. Ga pas terug naar binnen als de hulpdiensten bevestigen dat het veilig is. Informeer OpenDoor zodra u veilig bent.",
+    "ext": "De brandblusser bevindt zich achter de voordeur van het appartement.",
+    "address": "Adres voor de hulpdiensten"
   },
   "pl": {
     "title": "Poradnik gościa",
@@ -552,7 +607,7 @@ const data={
     "sections": [
       [
         "Dostęp i pobyt",
-        "Godziny przyjazdu przekazujemy bezpośrednio. Wcześniejszy przyjazd i późniejszy wyjazd po uzgodnieniu. Nie udostępniaj kodu; zamykaj i sprawdzaj drzwi apartamentu i budynku. Fizyczne klucze służą tylko do wejścia do budynku. W razie zgubienia lub problemu z dostępem zadzwoń natychmiast; nie otwieraj zamków siłą. Udokumentowane koszty zawinione przez gości mogą zostać naliczone. Szanuj mieszkańców, utrzymuj czystość i drożność części wspólnych."
+        "Godziny przyjazdu przekazujemy bezpośrednio. Wcześniejszy przyjazd i późniejszy wyjazd po uzgodnieniu. Nie udostępniaj kodu; zamykaj i sprawdzaj drzwi apartamentu i budynku. Fizyczne klucze służą tylko do wejścia do budynku. W razie zgubienia lub problemu z dostępem zadzwoń natychmiast; nie otwieraj zamków siłą. Udokumentowane koszty zawinione przez gości mogą zostać naliczone. Szanuj mieszkańców, utrzymuj czystość i drożność części wspólnych. Drzwi apartamentu można otworzyć od wewnątrz nawet bez baterii lub zasilania."
       ],
       [
         "Energia i komfort",
@@ -580,7 +635,7 @@ const data={
       ],
       [
         "Prywatność i identyfikacja",
-        "Przy przyjeździe gospodarz osobiście zdalnie sprawdza tożsamość każdego gościa za pomocą urządzenia EZVIZ przy wejściu oraz dokumentu tożsamości. Brak automatycznego rozpoznawania biometrycznego. Na zewnątrz przy wejściu i na balkonie zainstalowano urządzenia wideo dla bezpieczeństwa, przy wejściu także do weryfikacji dostępu. Urządzenie na balkonie obejmuje balkon i nie nagrywa dźwięku."
+        "OpenDoor informuje gości o urządzeniach wideo zainstalowanych na zewnątrz przy wejściu i na balkonie w celu ochrony i bezpieczeństwa obiektu, a przy wejściu również kontroli dostępu. Urządzenie na balkonie obejmuje balkon i nie rejestruje dźwięku. Przy zameldowaniu gospodarz osobiście zdalnie weryfikuje zgodność tożsamości każdego obecnego gościa z dokumentem tożsamości, również w celu realizacji obowiązków identyfikacyjnych. Nie stosuje się automatycznego rozpoznawania biometrycznego. Przetwarzanie obrazu i danych identyfikacyjnych podlega rozporządzeniu (UE) 2016/679 i właściwemu prawu krajowemu, w tym zasadom zgodności z prawem, przejrzystości, ograniczenia celu, minimalizacji danych i ograniczenia przechowywania. W celu uzyskania pełnych informacji wymaganych przez art. 13 RODO, w tym o wykonywaniu praw, skontaktuj się z gospodarzem: opendoor46020@gmail.com. Niniejsze podsumowanie nie zastępuje pełnej informacji o prywatności."
       ],
       [
         "Urządzenia bezpieczeństwa i szkody",
@@ -600,7 +655,7 @@ const data={
       ],
       [
         "Przed wyjazdem",
-        "Odłóż przedmioty, zostaw czyste naczynia, ręczniki w łazience i pościel na łóżkach. Zamknięte worki zostaw wewnątrz przy wejściu. Wyłącz światła, telewizor i klimatyzację bez odłączania urządzeń smart i zmiany programów. Zamknij okna i balkon, sprawdź rzeczy osobiste, oddaj klucze do budynku zgodnie z instrukcją i zamknij drzwi apartamentu kodem; sprawdź blokadę. Znalezione rzeczy możemy wysłać na życzenie na Twój koszt."
+        "Odłóż przedmioty, zostaw czyste naczynia, ręczniki w łazience i pościel na łóżkach. Zamknięte worki zostaw wewnątrz przy wejściu. Wyłącz światła, telewizor i klimatyzację bez odłączania urządzeń smart i zmiany programów. Zamknij okna i balkon, sprawdź rzeczy osobiste, zostaw klucze do budynku na stole lub w pierwotnym miejscu przy domofonie i zamknij drzwi apartamentu kodem; sprawdź blokadę. Znalezione rzeczy możemy wysłać na życzenie na Twój koszt."
       ]
     ],
     "privacy": "WEWNĄTRZ POMIESZCZEŃ MIESZKALNYCH NIE MA ZAINSTALOWANYCH KAMER.",
@@ -636,7 +691,18 @@ const data={
       "Wieczorem"
     ],
     "greenTitle": "Odpowiedzialna gościnność",
-    "quickHelp": "Zadzwoń do nas w razie problemu. W nagłym przypadku lub przy bezpośrednim zagrożeniu zadzwoń pod 112."
+    "quickHelp": "Zadzwoń do nas w razie problemu. W nagłym przypadku lub przy bezpośrednim zagrożeniu zadzwoń pod 112.",
+    "key": "Zostaw klucze do głównego wejścia budynku na stole w apartamencie lub odłóż je na pierwotne miejsce przy domofonie.",
+    "services": "Dostępne produkty i usługi",
+    "food": "Kawa i woda są bezpłatne. Z pozostałych udostępnionych produktów spożywczych i codziennego użytku można korzystać pod warunkiem uzupełnienia zużytej ilości równoważnymi produktami. Na przykład zużycie 1 kg makaronu oznacza uzupełnienie 1 kg makaronu. Nie dotyczy to bezpłatnych produktów powitalnych ani artykułów pierwszej pomocy.",
+    "extras": "Przechowanie bagażu jest możliwe po wcześniejszym uzgodnieniu. Przy dłuższych pobytach można uzgodnić dodatkowe płatne sprzątanie. Dostawy jedzenia są dozwolone; odbieraj je osobiście, szanując mieszkańców i nie wpuszczając niezarejestrowanych osób do apartamentu.",
+    "evTitle": "Ładowanie pojazdów elektrycznych",
+    "ev": "Według naszego lokalnego przewodnika stacja Plenitude On The Road znajduje się około 100 m od apartamentu, Strada Provinciale 52, 23A, Pegognaga. Sprawdź dostępność, ceny i kompatybilność u operatora.",
+    "map": "Wskazówki dojazdu",
+    "detTitle": "Czujnik dymu i tlenku węgla",
+    "det": "Połączony czujnik dymu i tlenku węgla (CO) znajduje się na początku korytarza. Nie dotykaj go, nie zakrywaj ani nie wyłączaj. W razie alarmu natychmiast wyjdź na zewnątrz ze wszystkimi gośćmi po schodach i zadzwoń pod 112. Nie wracaj, dopóki służby nie potwierdzą bezpieczeństwa. Powiadom OpenDoor po znalezieniu się w bezpiecznym miejscu.",
+    "ext": "Gaśnica znajduje się za drzwiami wejściowymi apartamentu.",
+    "address": "Adres dla służb ratunkowych"
   },
   "ro": {
     "title": "Ghidul locuinței",
@@ -658,7 +724,7 @@ const data={
     "sections": [
       [
         "Acces și sejur",
-        "Orele de sosire sunt comunicate direct. Sosirea devreme și plecarea târzie doar cu acord prealabil. Nu divulgați codul; închideți și verificați ușile apartamentului și clădirii. Cheile fizice sunt doar pentru intrarea în clădire. Dacă le pierdeți sau aveți probleme, sunați imediat; nu forțați încuietorile. Costurile documentate imputabile oaspeților pot fi facturate. Respectați locatarii și păstrați spațiile comune curate și libere."
+        "Orele de sosire sunt comunicate direct. Sosirea devreme și plecarea târzie doar cu acord prealabil. Nu divulgați codul; închideți și verificați ușile apartamentului și clădirii. Cheile fizice sunt doar pentru intrarea în clădire. Dacă le pierdeți sau aveți probleme, sunați imediat; nu forțați încuietorile. Costurile documentate imputabile oaspeților pot fi facturate. Respectați locatarii și păstrați spațiile comune curate și libere. Ușa apartamentului se poate deschide din interior chiar și fără baterii sau alimentare electrică."
       ],
       [
         "Energie și confort",
@@ -686,7 +752,7 @@ const data={
       ],
       [
         "Confidențialitate și identificare",
-        "La sosire, gazda verifică personal de la distanță identitatea fiecărui oaspete prin dispozitivul EZVIZ de la intrare și actul de identitate. Nu există recunoaștere biometrică automată. Sunt instalate dispozitive video exterioare la intrare și pe balcon pentru securitate, iar la intrare și pentru verificarea accesului. Dispozitivul de pe balcon filmează balconul și nu înregistrează sunet."
+        "OpenDoor informează oaspeții că sunt instalate dispozitive video exterioare la intrare și pe balcon pentru securitatea și protejarea proprietății, iar la intrare și pentru verificarea accesului. Dispozitivul de pe balcon filmează balconul și nu înregistrează sunet. La sosire, gazda verifică personal de la distanță concordanța dintre fiecare oaspete prezent și documentul său de identitate, inclusiv pentru îndeplinirea obligațiilor legale de identificare aplicabile. Nu se efectuează recunoaștere biometrică automatizată. Prelucrarea imaginilor și datelor de identificare se supune Regulamentului (UE) 2016/679 și legislației naționale aplicabile, inclusiv principiilor legalității, transparenței, limitării scopului, reducerii la minimum a datelor și limitării stocării. Pentru informațiile complete prevăzute la art. 13 GDPR, inclusiv exercitarea drepturilor, contactați gazda la opendoor46020@gmail.com. Această informare sintetică nu înlocuiește informarea completă."
       ],
       [
         "Dispozitive de siguranță și daune",
@@ -706,7 +772,7 @@ const data={
       ],
       [
         "Înainte de plecare",
-        "Puneți obiectele la loc, lăsați vasele curate, prosoapele în baie și lenjeria pe paturi. Lăsați sacii închiși în interior lângă intrare. Opriți luminile, televizorul și climatizarea fără a deconecta dispozitivele inteligente sau a schimba programările. Închideți ferestrele și ușa balconului, verificați bunurile personale, returnați cheile clădirii conform indicațiilor și încuiați ușa apartamentului cu codul; verificați blocarea. Obiectele găsite pot fi expediate la cerere, pe cheltuiala dumneavoastră."
+        "Puneți obiectele la loc, lăsați vasele curate, prosoapele în baie și lenjeria pe paturi. Lăsați sacii închiși în interior lângă intrare. Opriți luminile, televizorul și climatizarea fără a deconecta dispozitivele inteligente sau a schimba programările. Închideți ferestrele și ușa balconului, verificați bunurile personale, lăsați cheile clădirii pe masă sau în locul inițial lângă interfon și încuiați ușa apartamentului cu codul; verificați blocarea. Obiectele găsite pot fi expediate la cerere, pe cheltuiala dumneavoastră."
       ]
     ],
     "privacy": "ÎN INTERIORUL SPAȚIILOR DE LOCUIT NU SUNT INSTALATE CAMERE VIDEO.",
@@ -742,7 +808,18 @@ const data={
       "Seara"
     ],
     "greenTitle": "Ospitalitate responsabilă",
-    "quickHelp": "Sunați-ne pentru orice problemă. În caz de urgență sau pericol imediat, sunați la 112."
+    "quickHelp": "Sunați-ne pentru orice problemă. În caz de urgență sau pericol imediat, sunați la 112.",
+    "key": "Lăsați cheile intrării principale a clădirii pe masa din apartament sau puneți-le în locul inițial, lângă interfon.",
+    "services": "Produse și servicii disponibile",
+    "food": "Cafeaua și apa sunt oferite gratuit. Celelalte produse alimentare și de uz curent puse la dispoziție pot fi folosite cu condiția să înlocuiți cantitatea consumată cu produse echivalente. De exemplu, dacă folosiți 1 kg de paste, înlocuiți 1 kg de paste. Regula nu se aplică produselor de bun venit gratuite sau materialelor de prim ajutor.",
+    "extras": "Depozitarea bagajelor este disponibilă cu acord prealabil. Pentru sejururi lungi puteți solicita curățenie suplimentară contra cost, de comun acord. Livrările de mâncare sunt permise; preluați-le personal, respectând locatarii și fără a permite accesul în apartament persoanelor neînregistrate.",
+    "evTitle": "Încărcarea vehiculelor electrice",
+    "ev": "Conform ghidului nostru local, stația Plenitude On The Road se află la aproximativ 100 m, Strada Provinciale 52, 23A, Pegognaga. Verificați disponibilitatea, tarifele și compatibilitatea la operator.",
+    "map": "Indicații de orientare",
+    "detTitle": "Detector de fum și monoxid de carbon",
+    "det": "Detectorul combinat de fum și monoxid de carbon (CO) se află la începutul coridorului. Nu îl atingeți, acoperiți sau dezactivați. În caz de alarmă ieșiți imediat afară cu toți oaspeții pe scări și sunați la 112. Nu reveniți până când echipele de intervenție nu confirmă că este sigur. Anunțați OpenDoor după ce sunteți în siguranță.",
+    "ext": "Stingătorul se află în spatele ușii de intrare a apartamentului.",
+    "address": "Adresa de comunicat echipelor de intervenție"
   }
 };
 const times=['05:00–10:00','14:00–16:00','18:00–23:00'];
@@ -751,10 +828,11 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 function apply(config){
   for(const [code,d] of Object.entries(data)){
     if(!config.strings[code])continue;
-    Object.assign(config.strings[code],{rules:d.title,rulesIntro:d.intro,hotWaterIntro:d.schedule,hotWaterAvailable:d.water,hotWaterHours:schedule,hotWaterEco:'',closeDoor:d.close,wasteText:d.waste,firstAidLocationText:d.aidLocation+' '+d.aid.join(', ')+'. '+d.aidNote+' '+d.aidEmergency});
+    Object.assign(config.strings[code],{rules:d.title,rulesIntro:d.intro,hotWaterIntro:d.schedule,hotWaterAvailable:d.water,hotWaterHours:schedule,hotWaterEco:'',closeDoor:d.close,wasteText:d.waste,returnKeysText:d.key,coDetectorTitle:d.detTitle,coDetector:d.detTitle,coDetectorInfo:d.det,firstAidLocationText:d.aidLocation+' '+d.aid.join(', ')+'. '+d.aidNote+' '+d.aidEmergency});
   }
   config.property.wasteDropoffLocation=null;
   config.property.firstAidLocation='firstAidLocationText';
+  const detector=config.houseManual?.find(x=>x.id==='coDetector');if(detector)detector.photo='assets/uploads/rilevatore-fumo-co-opendoor.webp';
   return config;
 }
 const hmIcons={"smoke":"<path d=\"M3 15h13v4H3zM19 15v4m-3-7c0-3-4-2-4-5m7 5c0-5-4-3-4-7M3 3l18 18\"/>","paw":"<ellipse cx=\"5\" cy=\"8\" rx=\"2\" ry=\"3\"/><ellipse cx=\"10\" cy=\"5\" rx=\"2\" ry=\"3\"/><ellipse cx=\"16\" cy=\"6\" rx=\"2\" ry=\"3\"/><ellipse cx=\"20\" cy=\"10\" rx=\"2\" ry=\"3\"/><path d=\"M6 17c0-3 4-6 6-6s6 3 6 6-3 4-6 2c-3 2-6 1-6-2Z\"/>","users":"<circle cx=\"9\" cy=\"7\" r=\"3\"/><path d=\"M3 21v-3a6 6 0 0 1 12 0v3m1-17a3 3 0 0 1 0 6m2 4a5 5 0 0 1 3 4v3\"/>","moon":"<path d=\"M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z\"/>","flame":"<path d=\"M12 3c2 5 7 6 7 12a7 7 0 0 1-14 0c0-3 2-6 4-8 0 3 2 4 3 4 1-3 1-5 0-8ZM12 14c-3 3-3 6 0 6s3-3 0-6ZM3 3l18 18\"/>","bolt":"<path d=\"m13 2-9 12h7l-1 8 10-12h-7z\"/>","shield":"<path d=\"m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6Z\"/><path d=\"m8 12 3 3 5-6\"/>","key":"<circle cx=\"7\" cy=\"12\" r=\"5\"/><path d=\"M12 12h10m-2 0v4m-4-4v3\"/>","home":"<path d=\"m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z\"/>","cross":"<path d=\"M9 3h6v6h6v6h-6v6H9v-6H3V9h6Z\"/>","alert":"<path d=\"m12 3 10 18H2zM12 9v5m0 3h.01\"/>","logout":"<path d=\"M9 3H4v18h5m3-9h10m-4-4 4 4-4 4\"/>","phone":"<path d=\"M5 3h4l2 5-3 2a16 16 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2Z\"/>","list":"<path d=\"M9 5h12M9 12h12M9 19h12M3 5h.01M3 12h.01M3 19h.01\"/>","thermometer":"<path d=\"M9 14V5a3 3 0 0 1 6 0v9a5 5 0 1 1-6 0Z\"/><path d=\"M12 7v10\"/><circle cx=\"12\" cy=\"18\" r=\"1\"/>","plug":"<path d=\"M9 3v5m6-5v5M6 8h12v3a6 6 0 0 1-6 6v4m0-4a6 6 0 0 1-6-6Z\"/>","utensils":"<path d=\"M5 3v7m4-7v7M3 3v5a4 4 0 0 0 8 0V3M7 12v9m11 0V3c-3 2-4 5-4 9h4\"/>","bed":"<path d=\"M3 5v16m18-10v10M3 16h18M3 9h16a2 2 0 0 1 2 2v5M7 9V6h5v3\"/>","balcony":"<path d=\"M3 21h18M5 21V4h14v17M3 12h18M8 12v9m4-9v9m4-9v9\"/>","child":"<circle cx=\"12\" cy=\"5\" r=\"3\"/><path d=\"m4 10 8 3 8-3m-8 3v4m0 0-5 5m5-5 5 5\"/>","camera":"<path d=\"M3 6h4l2-3h6l2 3h4v15H3Z\"/><circle cx=\"12\" cy=\"13\" r=\"4\"/>","droplet":"<path d=\"M12 2s-7 8-7 13a7 7 0 0 0 14 0c0-5-7-13-7-13Z\"/>","siren":"<path d=\"M5 21h14M6 21v-7a6 6 0 0 1 12 0v7M12 2v2M3 5l2 2m14 0 2-2M2 12h2m16 0h2M12 11v3\"/>","check":"<path d=\"m5 12 4 4L19 6\"/>","clock":"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>","sun":"<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5\"/>","sunset":"<path d=\"M3 18h18M3 22h18M7 15a5 5 0 0 1 10 0M12 2v5M4 8l2 2m12 0 2-2\"/>","bandage":"<rect x=\"3\" y=\"8\" width=\"18\" height=\"8\" rx=\"4\" transform=\"rotate(-45 12 12)\"/><path d=\"m9 9 6 6m-5-3h.01m4 0h.01\"/>","bag":"<path d=\"M4 8h16l-1 13H5Z M9 8V5a3 3 0 0 1 6 0v3\"/>"};
@@ -778,12 +856,13 @@ function render(lang){
   const quickIcons=['smoke','paw','users','moon','flame','bolt','shield'];
   const quickTones=['danger','danger','danger','warning','danger','green','warning'];
   const quick=section(0,'<ul class="hm-quick">'+d.quick.map((s,i)=>'<li class="hm-rule hm-rule-'+quickTones[i]+'"><span class="hm-rule-icon">'+hmIcon(quickIcons[i])+'</span><span>'+esc(s)+'</span></li>').join('')+'</ul><div class="hm-checkout">'+hmIcon('clock')+'<span>'+esc(d.checkout)+'</span></div>');
-  const access=section(1,paragraphs(d.sections[0][1]));
-  const living=section(2,[1,2,3,4,5].map(i=>subsection(i)).join(''));
-  const safety=section(3,subsection(6,emphasis(d.sections[6][1]))+subsection(7,emphasis(d.privacy)+paragraphs(d.sections[7][1]))+subsection(8));
+  const extraBlock=(title,body,symbol='info')=>'<div class="hm-subsection"><h3><span class="hm-sub-icon">'+hmIcon(symbol)+'</span>'+esc(title)+'</h3>'+body+'</div>';
+  const access=section(1,paragraphs(d.sections[0][1])+extraBlock(d.services,p(d.extras),'bag')+extraBlock(d.evTitle,p(d.ev)+'<p class="hm-website"><a href="https://www.google.com/maps/dir/?api=1&destination=Strada%20Provinciale%2052%2C%2023A%2C%2046020%20Pegognaga%20(MN)%2C%20Italia" target="_blank" rel="noopener noreferrer">'+esc(d.map)+'</a></p>','bolt'));
+  const living=section(2,[1,2,3,4,5].map(i=>subsection(i)).join('')+extraBlock(d.services,p(d.food),'utensils'));
+  const safety=section(3,subsection(6,emphasis(d.sections[6][1]))+subsection(7,emphasis(d.privacy)+paragraphs(d.sections[7][1]))+subsection(8)+extraBlock(d.detTitle,p(d.det)+'<img class="hm-detector-photo" src="assets/uploads/rilevatore-fumo-co-opendoor.webp" alt="'+esc(d.detTitle)+'" width="340" height="340" loading="lazy">'+p(d.ext),'siren'));
   const aid=section(4,p(d.aidLocation)+'<ul class="hm-aid-items">'+d.aid.map((s,i)=>'<li>'+hmIcon(['cross','bandage','droplet','bag'][i])+'<span>'+esc(s)+'</span></li>').join('')+'</ul>'+p(d.aidNote)+emphasis(d.aidEmergency));
   const power='<ol class="hm-steps">'+sentences(d.sections[9][1]).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>';
-  const issues=section(5,subsection(9,power)+'<div class="hm-subsection hm-water">'+emphasis(d.water)+'</div>'+subsection(10)+subsection(11,emphasis(d.sections[11][1]))+p(d.quickHelp));
+  const issues=section(5,subsection(9,power)+'<div class="hm-subsection hm-water">'+emphasis(d.water)+'</div>'+subsection(10)+subsection(11,emphasis(d.sections[11][1]))+extraBlock(d.address,p('OpenDoor Stay · Via Guglielmo Marconi, 12 · 46020 Pegognaga (MN), Italia · 5°'),'home')+p(d.quickHelp));
   const departure=section(6,'<div class="hm-checkout">'+hmIcon('clock')+'<span>'+esc(d.checkout)+'</span></div><ul class="hm-departure">'+sentences(d.sections[12][1]).map(s=>'<li>'+hmIcon('check')+'<span>'+esc(s)+'</span></li>').join('')+'</ul>'+emphasis(d.clean));
   return '<div class="hm-manual">'+quick+green+access+living+safety+aid+issues+departure+section(7,p(d.contact)+'<div class="hm-contacts">'+contacts+'</div><p class="hm-website"><a href="https://opendoorstay.it">www.opendoorstay.it</a></p>')+'</div>';
 }
