@@ -265,7 +265,7 @@
     if(item.instructions?.length===1&&device)instructions=`<p>${esc(t(item.instructions[0]))}</p>`;
     const needsHeading=device&&item.instructions?.length!==1;
     const body=`${needsHeading?`<h2>${esc(t('stepsTitle'))}</h2>`:''}${instructions}`;
-    const image=(device||item.photo||item.photoTitleKey)?houseGuideImage(item.photo,item.photoAltKey||item.photoTitleKey||id,item.photoHintKey||'guidePhotoPending'):'';
+    const image=(device||item.photo||(item.photoTitleKey&&id!=='waste'))?houseGuideImage(item.photo,item.photoAltKey||item.photoTitleKey||id,item.photoHintKey||'guidePhotoPending'):'';
     const video=['appliances','oven'].includes(id)||item.video?houseGuideVideo(item,id):'';
     return houseGuideLayout(heading(id,intro,id==='appliances'?'home':'house'),body,image,video);
   }
