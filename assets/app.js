@@ -196,7 +196,7 @@
   }
   function safetyBody(showCall=true) {
     const note=(symbol,title,body)=>`<div class="safety-note"><span class="icon-box">${icon(symbol)}</span><div><h3>${esc(t(title))}</h3>${body}</div></div>`;
-    return `<div class="safety-notes">${note('extinguisher','safetyDevicesTitle',`<p>${esc(t('safetyText'))}</p>${config.property.fireExtinguisherLocation?`<p><strong>${esc(t('extinguisher'))}</strong> ${esc(config.property.fireExtinguisherLocation)}</p>`:''}`)}${note('key','safetyPassagesTitle',`<p>${esc(t('safetyPassagesText'))}</p>`)}${note('sun','safetyWindowsTitle',`<p>${esc(t('balconyText'))}</p><p>${esc(t('childrenText'))}</p>`)}${showCall?note('siren','safetyEmergencyTitle',`<p>${esc(t('safetyEmergencyText'))}</p><div class="actions">${call(config.emergency.number,t('call112'),'button danger')}</div>`):''}</div>`;
+    return `<div class="safety-notes">${note('extinguisher','safetyDevicesTitle',`<p>${esc(t('safetyText'))}</p>${config.property.fireExtinguisherLocation?`<p><strong>${esc(t('extinguisher'))}</strong> ${esc(t('extinguisherLocationText'))}</p>`:''}`)}${note('key','safetyPassagesTitle',`<p>${esc(t('safetyPassagesText'))}</p>`)}${note('sun','safetyWindowsTitle',`<p>${esc(t('balconyText'))}</p><p>${esc(t('childrenText'))}</p>`)}${showCall?note('siren','safetyEmergencyTitle',`<p>${esc(t('safetyEmergencyText'))}</p><div class="actions">${call(config.emergency.number,t('call112'),'button danger')}</div>`):''}</div>`;
   }
   function house() {
     const ids=['rules','oven','hotWater','tv','balcony','waste'];
@@ -302,7 +302,7 @@
       <section class="panel first-aid-panel tone-safety"><h2>${esc(t("extinguisher"))}</h2>
         <p>${esc(t("extinguisherLocationText"))}</p>${photo(safetyPhoto,"extinguisher","extinguisher")}</section>
       <section class="panel first-aid-panel tone-safety"><h2>${esc(t("coDetectorTitle"))}</h2>
-        <p>${esc(t("coDetectorInfo"))}</p>${photo(detectorPhoto,"coDetectorTitle","coDetectorTitle")}</section>
+        <p>${esc(t("coDetectorInfo"))}</p>${detectorPhoto?`<img class="first-aid-photo safety-detector-photo" src="${esc(detectorPhoto)}" alt="${esc(t("coDetectorTitle"))}" width="340" height="340" loading="lazy">`:photo(null,"coDetectorTitle","coDetectorTitle")}</section>
       <section class="panel"><p>${esc(t("safetyPassagesText"))}</p><div class="actions">${quickContact()}</div></section>
     </div>`;
   }

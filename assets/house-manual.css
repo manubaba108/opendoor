@@ -60,4 +60,6 @@
 .hm-aid-items,.hm-departure{list-style:none;padding:0;margin:16px 0;display:grid;gap:8px}.hm-aid-items{grid-template-columns:repeat(2,minmax(0,1fr))}.hm-aid-items li,.hm-departure li{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border:1px solid #dcebe6;border-radius:10px;background:#f5faf8}.hm-aid-items .hm-icon,.hm-departure .hm-icon{color:var(--hm-teal);width:21px;height:21px;flex-basis:21px;margin-top:3px}.hm-contacts .hm-icon{width:22px;height:22px;flex-basis:auto}.hm-contacts .button{gap:5px}
 @media(max-width:600px){.hm-heading-icon{width:42px;height:42px;flex-basis:42px}.hm-aid-items{grid-template-columns:1fr}.hm-times>div{justify-content:flex-start}.hm-times>div strong{margin-left:auto}.hm-rule-icon{width:32px;height:32px;flex-basis:32px}.hm-quick li.hm-rule{padding:12px;gap:10px}.hm-sub-7 .hm-emphasis{font-size:1.05rem}}
 
-.hm-detector-photo{display:block;width:min(100%,340px);height:auto;aspect-ratio:1;border:1px solid var(--line,#dce5e1);border-radius:16px;margin:16px 0;object-fit:contain}
+
+/* Detector photograph belongs only to the safety guide. Preserve the full frame. */
+.single-safety-guide .safety-detector-photo{display:block;width:min(100%,480px);max-width:100%;height:auto;max-height:none;aspect-ratio:1/1;object-fit:contain;margin:20px auto 4px;border-radius:16px;background:#f4f6f5;border:1px solid var(--line,#dce5e1)}

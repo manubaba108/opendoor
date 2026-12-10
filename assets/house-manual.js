@@ -1,4 +1,4 @@
-/* OpenDoor House Manual – seven site languages, version 1.7. */
+/* OpenDoor House Manual – seven site languages, version 1.8. */
 (() => {
 'use strict';
 const data={
@@ -116,7 +116,7 @@ const data={
     "map": "Indicazioni stradali",
     "detTitle": "Rilevatore di fumo e monossido di carbonio",
     "det": "Il rilevatore combinato di fumo e monossido di carbonio (CO) è installato all’inizio del corridoio. Non toccatelo, non copritelo e non disattivatelo. In caso di allarme uscite immediatamente all’aperto con tutti gli ospiti, utilizzando le scale, e chiamate il 112. Non rientrate finché i soccorritori non confermano che è sicuro. Avvisate OpenDoor dopo esservi messi al sicuro.",
-    "ext": "L’estintore si trova dietro la porta d’ingresso dell’appartamento.",
+    "ext": "L’estintore si trova a metà del corridoio.",
     "address": "Indirizzo da comunicare ai soccorsi"
   },
   "en": {
@@ -233,7 +233,7 @@ const data={
     "map": "Directions",
     "detTitle": "Smoke and carbon monoxide detector",
     "det": "The combined smoke and carbon monoxide (CO) detector is at the beginning of the corridor. Do not touch, cover or disable it. If the alarm sounds, immediately go outside with all guests using the stairs and call 112. Do not return until emergency responders confirm it is safe. Notify OpenDoor once you are safe.",
-    "ext": "The fire extinguisher is behind the apartment entrance door.",
+    "ext": "The fire extinguisher is located halfway along the corridor.",
     "address": "Address to give emergency responders"
   },
   "de": {
@@ -350,7 +350,7 @@ const data={
     "map": "Wegbeschreibung",
     "detTitle": "Rauch- und Kohlenmonoxidmelder",
     "det": "Der kombinierte Rauch- und Kohlenmonoxidmelder (CO) befindet sich am Anfang des Flurs. Nicht berühren, abdecken oder deaktivieren. Bei Alarm sofort mit allen Gästen über die Treppe ins Freie gehen und 112 anrufen. Erst zurückkehren, wenn die Einsatzkräfte Entwarnung geben. Informieren Sie OpenDoor, sobald Sie in Sicherheit sind.",
-    "ext": "Der Feuerlöscher befindet sich hinter der Wohnungseingangstür.",
+    "ext": "Der Feuerlöscher befindet sich in der Mitte des Flurs.",
     "address": "Adresse für die Rettungskräfte"
   },
   "fr": {
@@ -467,7 +467,7 @@ const data={
     "map": "Itinéraire",
     "detTitle": "Détecteur de fumée et de monoxyde de carbone",
     "det": "Le détecteur combiné de fumée et de monoxyde de carbone (CO) se trouve au début du couloir. Ne le touchez, couvrez ni désactivez. En cas d’alarme, sortez immédiatement avec tous les voyageurs par les escaliers et appelez le 112. Ne rentrez pas avant l’autorisation des secours. Prévenez OpenDoor une fois en sécurité.",
-    "ext": "L’extincteur se trouve derrière la porte d’entrée du logement.",
+    "ext": "L’extincteur se trouve au milieu du couloir.",
     "address": "Adresse à communiquer aux secours"
   },
   "nl": {
@@ -584,7 +584,7 @@ const data={
     "map": "Routebeschrijving",
     "detTitle": "Rook- en koolmonoxidemelder",
     "det": "De gecombineerde rook- en koolmonoxidemelder (CO) bevindt zich aan het begin van de gang. Raak hem niet aan, bedek hem niet en schakel hem niet uit. Ga bij alarm onmiddellijk met alle gasten via de trap naar buiten en bel 112. Ga pas terug naar binnen als de hulpdiensten bevestigen dat het veilig is. Informeer OpenDoor zodra u veilig bent.",
-    "ext": "De brandblusser bevindt zich achter de voordeur van het appartement.",
+    "ext": "De brandblusser bevindt zich halverwege de gang.",
     "address": "Adres voor de hulpdiensten"
   },
   "pl": {
@@ -701,7 +701,7 @@ const data={
     "map": "Wskazówki dojazdu",
     "detTitle": "Czujnik dymu i tlenku węgla",
     "det": "Połączony czujnik dymu i tlenku węgla (CO) znajduje się na początku korytarza. Nie dotykaj go, nie zakrywaj ani nie wyłączaj. W razie alarmu natychmiast wyjdź na zewnątrz ze wszystkimi gośćmi po schodach i zadzwoń pod 112. Nie wracaj, dopóki służby nie potwierdzą bezpieczeństwa. Powiadom OpenDoor po znalezieniu się w bezpiecznym miejscu.",
-    "ext": "Gaśnica znajduje się za drzwiami wejściowymi apartamentu.",
+    "ext": "Gaśnica znajduje się w połowie korytarza.",
     "address": "Adres dla służb ratunkowych"
   },
   "ro": {
@@ -818,7 +818,7 @@ const data={
     "map": "Indicații de orientare",
     "detTitle": "Detector de fum și monoxid de carbon",
     "det": "Detectorul combinat de fum și monoxid de carbon (CO) se află la începutul coridorului. Nu îl atingeți, acoperiți sau dezactivați. În caz de alarmă ieșiți imediat afară cu toți oaspeții pe scări și sunați la 112. Nu reveniți până când echipele de intervenție nu confirmă că este sigur. Anunțați OpenDoor după ce sunteți în siguranță.",
-    "ext": "Stingătorul se află în spatele ușii de intrare a apartamentului.",
+    "ext": "Stingătorul se află la mijlocul coridorului.",
     "address": "Adresa de comunicat echipelor de intervenție"
   }
 };
@@ -828,10 +828,11 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 function apply(config){
   for(const [code,d] of Object.entries(data)){
     if(!config.strings[code])continue;
-    Object.assign(config.strings[code],{rules:d.title,rulesIntro:d.intro,hotWaterIntro:d.schedule,hotWaterAvailable:d.water,hotWaterHours:schedule,hotWaterEco:'',closeDoor:d.close,wasteText:d.waste,returnKeysText:d.key,coDetectorTitle:d.detTitle,coDetector:d.detTitle,coDetectorInfo:d.det,firstAidLocationText:d.aidLocation+' '+d.aid.join(', ')+'. '+d.aidNote+' '+d.aidEmergency});
+    Object.assign(config.strings[code],{rules:d.title,rulesIntro:d.intro,hotWaterIntro:d.schedule,hotWaterAvailable:d.water,hotWaterHours:schedule,hotWaterEco:'',closeDoor:d.close,wasteText:d.waste,returnKeysText:d.key,coDetectorTitle:d.detTitle,coDetector:d.detTitle,coDetectorInfo:d.det,extinguisherLocationText:d.ext,firstAidLocationText:d.aidLocation+' '+d.aid.join(', ')+'. '+d.aidNote+' '+d.aidEmergency});
   }
   config.property.wasteDropoffLocation=null;
   config.property.firstAidLocation='firstAidLocationText';
+  config.property.fireExtinguisherLocation='A metà del corridoio';
   const detector=config.houseManual?.find(x=>x.id==='coDetector');if(detector)detector.photo='assets/uploads/rilevatore-fumo-co-opendoor.webp';
   return config;
 }
@@ -859,7 +860,7 @@ function render(lang){
   const extraBlock=(title,body,symbol='info')=>'<div class="hm-subsection"><h3><span class="hm-sub-icon">'+hmIcon(symbol)+'</span>'+esc(title)+'</h3>'+body+'</div>';
   const access=section(1,paragraphs(d.sections[0][1])+extraBlock(d.services,p(d.extras),'bag')+extraBlock(d.evTitle,p(d.ev)+'<p class="hm-website"><a href="https://www.google.com/maps/dir/?api=1&destination=Strada%20Provinciale%2052%2C%2023A%2C%2046020%20Pegognaga%20(MN)%2C%20Italia" target="_blank" rel="noopener noreferrer">'+esc(d.map)+'</a></p>','bolt'));
   const living=section(2,[1,2,3,4,5].map(i=>subsection(i)).join('')+extraBlock(d.services,p(d.food),'utensils'));
-  const safety=section(3,subsection(6,emphasis(d.sections[6][1]))+subsection(7,emphasis(d.privacy)+paragraphs(d.sections[7][1]))+subsection(8)+extraBlock(d.detTitle,p(d.det)+'<img class="hm-detector-photo" src="assets/uploads/rilevatore-fumo-co-opendoor.webp" alt="'+esc(d.detTitle)+'" width="340" height="340" loading="lazy">'+p(d.ext),'siren'));
+  const safety=section(3,subsection(6,emphasis(d.sections[6][1]))+subsection(7,emphasis(d.privacy)+paragraphs(d.sections[7][1]))+subsection(8)+extraBlock(d.detTitle,p(d.det)+p(d.ext),'siren'));
   const aid=section(4,p(d.aidLocation)+'<ul class="hm-aid-items">'+d.aid.map((s,i)=>'<li>'+hmIcon(['cross','bandage','droplet','bag'][i])+'<span>'+esc(s)+'</span></li>').join('')+'</ul>'+p(d.aidNote)+emphasis(d.aidEmergency));
   const power='<ol class="hm-steps">'+sentences(d.sections[9][1]).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>';
   const issues=section(5,subsection(9,power)+'<div class="hm-subsection hm-water">'+emphasis(d.water)+'</div>'+subsection(10)+subsection(11,emphasis(d.sections[11][1]))+extraBlock(d.address,p('OpenDoor Stay · Via Guglielmo Marconi, 12 · 46020 Pegognaga (MN), Italia · 5°'),'home')+p(d.quickHelp));
