@@ -50,7 +50,7 @@ const data={
       ],
       [
         "Privacy e identificazione",
-        "OpenDoor informa gli ospiti che sono presenti dispositivi video esterni in corrispondenza dell’ingresso e sul balcone, destinati alla sicurezza della struttura, alla tutela del patrimonio e, per il dispositivo all’ingresso, alla verifica degli accessi. Il dispositivo sul balcone inquadra il balcone e non registra audio. Al check-in il gestore verifica personalmente a distanza la corrispondenza tra ciascun ospite presente e il documento di identità, anche ai fini degli obblighi di identificazione previsti dalla normativa applicabile. Non viene effettuato riconoscimento biometrico automatizzato. Il trattamento delle immagini e dei dati identificativi è soggetto al Regolamento (UE) 2016/679 e alla normativa nazionale applicabile, inclusi i principi di liceità, trasparenza, limitazione delle finalità, minimizzazione e limitazione della conservazione. Per le informazioni complete di cui all’art. 13 del GDPR, incluse le modalità di esercizio dei diritti, rivolgetevi al gestore all’indirizzo opendoor46020@gmail.com. La presente comunicazione sintetica non sostituisce l’informativa completa."
+        "Lo spioncino EZVIZ all’ingresso registra audio e video durante gli eventi di identificazione; la telecamera sul balcone registra solo video. Le registrazioni locali sono cancellate entro 48 ore; il cloud di registrazione EZVIZ è disattivato. I registri WELOCK e Ring sono cancellati entro tre mesi. Il gestore non monitora la navigazione Wi-Fi. Per finalità, basi giuridiche e diritti consulta l’informativa completa."
       ],
       [
         "Dispositivi di sicurezza e danni",
@@ -167,7 +167,7 @@ const data={
       ],
       [
         "Privacy and identification",
-        "OpenDoor informs guests that exterior video devices are installed at the entrance and on the balcony for property security and protection and, at the entrance, access verification. The balcony device covers the balcony and does not record audio. At check-in the host personally verifies remotely that each person present matches their identity document, including for applicable identification obligations. No automated biometric recognition is performed. Processing of images and identification data is subject to Regulation (EU) 2016/679 and applicable national law, including lawfulness, transparency, purpose limitation, data minimisation and storage limitation. For the complete information required by Article 13 GDPR, including how to exercise your rights, contact the host at opendoor46020@gmail.com. This summary does not replace the full privacy notice."
+        "The EZVIZ door viewer records audio and video for identification; the balcony camera records video only. Local recordings are deleted within 48 hours; EZVIZ cloud recording storage is disabled. WELOCK and Ring access logs are deleted within three months. The host does not monitor Wi-Fi browsing. See the full privacy notice for purposes, legal bases and rights."
       ],
       [
         "Safety devices and damage",
@@ -284,7 +284,7 @@ const data={
       ],
       [
         "Datenschutz und Identifizierung",
-        "OpenDoor informiert Gäste über die außen am Eingang und am Balkon installierten Videogeräte zum Schutz und zur Sicherheit der Unterkunft sowie am Eingang zur Zugangskontrolle. Das Balkongerät erfasst den Balkon und zeichnet keinen Ton auf. Beim Check-in gleicht der Gastgeber persönlich aus der Ferne die anwesenden Gäste mit ihren Ausweisdokumenten ab, auch zur Erfüllung geltender Identifizierungspflichten. Eine automatisierte biometrische Erkennung findet nicht statt. Die Verarbeitung von Bildern und Identifizierungsdaten unterliegt der Verordnung (EU) 2016/679 und dem anwendbaren nationalen Recht, insbesondere den Grundsätzen der Rechtmäßigkeit, Transparenz, Zweckbindung, Datenminimierung und Speicherbegrenzung. Die vollständigen Informationen nach Art. 13 DSGVO einschließlich der Ausübung Ihrer Rechte erhalten Sie beim Gastgeber unter opendoor46020@gmail.com. Diese Kurzmitteilung ersetzt nicht die vollständige Datenschutzerklärung."
+        "Der EZVIZ-Türspion zeichnet zur Identifizierung Bild und Ton auf; die Balkonkamera nur Video. Lokale Aufzeichnungen werden binnen 48 Stunden gelöscht; der EZVIZ-Cloud-Speicher für Aufzeichnungen ist deaktiviert. WELOCK- und Ring-Zutrittsprotokolle werden binnen drei Monaten gelöscht. Der Gastgeber überwacht das Surfverhalten im WLAN nicht. Zwecke, Rechtsgrundlagen und Rechte stehen in der vollständigen Datenschutzerklärung."
       ],
       [
         "Sicherheitsgeräte und Schäden",
@@ -401,7 +401,7 @@ const data={
       ],
       [
         "Confidentialité et identification",
-        "OpenDoor informe les voyageurs de la présence de dispositifs vidéo extérieurs à l’entrée et sur le balcon, destinés à la sécurité et à la protection du logement et, à l’entrée, à la vérification des accès. Le dispositif du balcon filme le balcon et n’enregistre pas le son. À l’arrivée, le gestionnaire vérifie personnellement à distance la correspondance entre chaque voyageur présent et sa pièce d’identité, notamment pour respecter les obligations d’identification applicables. Aucune reconnaissance biométrique automatisée n’est effectuée. Le traitement des images et des données d’identification est soumis au règlement (UE) 2016/679 et au droit national applicable, notamment aux principes de licéité, transparence, limitation des finalités, minimisation et limitation de la conservation. Pour obtenir les informations complètes prévues à l’article 13 du RGPD, notamment les modalités d’exercice de vos droits, contactez le gestionnaire à opendoor46020@gmail.com. Ce résumé ne remplace pas la notice complète."
+        "Le judas EZVIZ enregistre l’image et le son pour l’identification ; la caméra du balcon enregistre uniquement la vidéo. Les enregistrements locaux sont supprimés sous 48 heures ; le stockage cloud des enregistrements EZVIZ est désactivé. Les journaux WELOCK et Ring sont supprimés sous trois mois. L’hôte ne surveille pas la navigation Wi-Fi. Consultez l’information complète pour les finalités, bases légales et droits."
       ],
       [
         "Dispositifs de sécurité et dommages",
@@ -518,7 +518,7 @@ const data={
       ],
       [
         "Privacy en identificatie",
-        "OpenDoor informeert gasten over de videoapparaten buiten bij de ingang en op het balkon, bedoeld voor beveiliging en bescherming van het verblijf en bij de ingang voor toegangscontrole. Het balkonapparaat filmt het balkon en neemt geen geluid op. Bij aankomst controleert de host persoonlijk op afstand of iedere aanwezige gast overeenkomt met het identiteitsdocument, mede ter naleving van toepasselijke identificatieverplichtingen. Er vindt geen geautomatiseerde biometrische herkenning plaats. De verwerking van beelden en identificatiegegevens valt onder Verordening (EU) 2016/679 en het toepasselijke nationale recht, waaronder rechtmatigheid, transparantie, doelbinding, minimale gegevensverwerking en opslagbeperking. Neem voor de volledige informatie volgens artikel 13 AVG, inclusief de uitoefening van uw rechten, contact op met de host via opendoor46020@gmail.com. Deze samenvatting vervangt de volledige privacyverklaring niet."
+        "De EZVIZ-deurviewer neemt beeld en geluid op voor identificatie; de balkoncamera alleen video. Lokale opnamen worden binnen 48 uur gewist; EZVIZ-cloudopslag voor opnamen is uitgeschakeld. WELOCK- en Ring-toegangslogboeken worden binnen drie maanden gewist. De host volgt het wifi-surfgedrag niet. Lees de volledige verklaring voor doelen, grondslagen en rechten."
       ],
       [
         "Veiligheidsapparaten en schade",
@@ -635,7 +635,7 @@ const data={
       ],
       [
         "Prywatność i identyfikacja",
-        "OpenDoor informuje gości o urządzeniach wideo zainstalowanych na zewnątrz przy wejściu i na balkonie w celu ochrony i bezpieczeństwa obiektu, a przy wejściu również kontroli dostępu. Urządzenie na balkonie obejmuje balkon i nie rejestruje dźwięku. Przy zameldowaniu gospodarz osobiście zdalnie weryfikuje zgodność tożsamości każdego obecnego gościa z dokumentem tożsamości, również w celu realizacji obowiązków identyfikacyjnych. Nie stosuje się automatycznego rozpoznawania biometrycznego. Przetwarzanie obrazu i danych identyfikacyjnych podlega rozporządzeniu (UE) 2016/679 i właściwemu prawu krajowemu, w tym zasadom zgodności z prawem, przejrzystości, ograniczenia celu, minimalizacji danych i ograniczenia przechowywania. W celu uzyskania pełnych informacji wymaganych przez art. 13 RODO, w tym o wykonywaniu praw, skontaktuj się z gospodarzem: opendoor46020@gmail.com. Niniejsze podsumowanie nie zastępuje pełnej informacji o prywatności."
+        "Wizjer EZVIZ rejestruje obraz i dźwięk w celu identyfikacji; kamera balkonu tylko obraz. Nagrania lokalne są usuwane w ciągu 48 godzin; zapis nagrań w chmurze EZVIZ jest wyłączony. Rejestry dostępu WELOCK i Ring są usuwane w ciągu trzech miesięcy. Gospodarz nie monitoruje przeglądania przez Wi-Fi. Cele, podstawy prawne i prawa opisano w pełnej informacji."
       ],
       [
         "Urządzenia bezpieczeństwa i szkody",
@@ -752,7 +752,7 @@ const data={
       ],
       [
         "Confidențialitate și identificare",
-        "OpenDoor informează oaspeții că sunt instalate dispozitive video exterioare la intrare și pe balcon pentru securitatea și protejarea proprietății, iar la intrare și pentru verificarea accesului. Dispozitivul de pe balcon filmează balconul și nu înregistrează sunet. La sosire, gazda verifică personal de la distanță concordanța dintre fiecare oaspete prezent și documentul său de identitate, inclusiv pentru îndeplinirea obligațiilor legale de identificare aplicabile. Nu se efectuează recunoaștere biometrică automatizată. Prelucrarea imaginilor și datelor de identificare se supune Regulamentului (UE) 2016/679 și legislației naționale aplicabile, inclusiv principiilor legalității, transparenței, limitării scopului, reducerii la minimum a datelor și limitării stocării. Pentru informațiile complete prevăzute la art. 13 GDPR, inclusiv exercitarea drepturilor, contactați gazda la opendoor46020@gmail.com. Această informare sintetică nu înlocuiește informarea completă."
+        "Vizorul EZVIZ înregistrează audio și video pentru identificare; camera de pe balcon înregistrează doar video. Înregistrările locale sunt șterse în 48 de ore; stocarea în cloud a înregistrărilor EZVIZ este dezactivată. Jurnalele WELOCK și Ring sunt șterse în trei luni. Gazda nu monitorizează navigarea Wi-Fi. Consultați informarea completă pentru scopuri, temeiuri juridice și drepturi."
       ],
       [
         "Dispozitive de siguranță și daune",
@@ -860,7 +860,7 @@ function render(lang){
   const extraBlock=(title,body,symbol='info')=>'<div class="hm-subsection"><h3><span class="hm-sub-icon">'+hmIcon(symbol)+'</span>'+esc(title)+'</h3>'+body+'</div>';
   const access=section(1,paragraphs(d.sections[0][1])+extraBlock(d.services,p(d.extras),'bag')+extraBlock(d.evTitle,p(d.ev)+'<p class="hm-website"><a href="https://www.google.com/maps/dir/?api=1&destination=Strada%20Provinciale%2052%2C%2023A%2C%2046020%20Pegognaga%20(MN)%2C%20Italia" target="_blank" rel="noopener noreferrer">'+esc(d.map)+'</a></p>','bolt'));
   const living=section(2,[1,2,3,4,5].map(i=>subsection(i)).join('')+extraBlock(d.services,p(d.food),'utensils'));
-  const safety=section(3,subsection(6,emphasis(d.sections[6][1]))+subsection(7,emphasis(d.privacy)+paragraphs(d.sections[7][1]))+subsection(8)+extraBlock(d.detTitle,p(d.det)+p(d.ext),'siren'));
+  const safety=section(3,subsection(6,emphasis(d.sections[6][1]))+subsection(7,emphasis(d.privacy)+paragraphs(d.sections[7][1])+'<p class="hm-website">'+window.OpendoorPrivacy.link(lang)+'</p>')+subsection(8)+extraBlock(d.detTitle,p(d.det)+p(d.ext),'siren'));
   const aid=section(4,p(d.aidLocation)+'<ul class="hm-aid-items">'+d.aid.map((s,i)=>'<li>'+hmIcon(['cross','bandage','droplet','bag'][i])+'<span>'+esc(s)+'</span></li>').join('')+'</ul>'+p(d.aidNote)+emphasis(d.aidEmergency));
   const power='<ol class="hm-steps">'+sentences(d.sections[9][1]).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>';
   const issues=section(5,subsection(9,power)+'<div class="hm-subsection hm-water">'+emphasis(d.water)+'</div>'+subsection(10)+subsection(11,emphasis(d.sections[11][1]))+extraBlock(d.address,p('OpenDoor Stay · Via Guglielmo Marconi, 12 · 46020 Pegognaga (MN), Italia · 5°'),'home')+p(d.quickHelp));

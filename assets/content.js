@@ -1415,7 +1415,10 @@ window.OPENDOOR = {
       "kettleName": "Bollitore elettrico",
       "kettleIntro": "Con il bollitore puoi scaldare l'acqua per tè e tisane. Per la doccia trovi le indicazioni nella guida «Bagno e acqua calda».",
       "kettleHowTo": "Riempi il bollitore con acqua tra i livelli MIN e MAX, appoggialo sulla base e accendilo. Aspetta che si spenga automaticamente, poi versa con attenzione.\n⚠️ Attenzione: non accenderlo mai vuoto.",
-      "returnKeysText": "Lasciate le chiavi dell’ingresso principale del condominio sul tavolo dell’appartamento oppure riponetele dove le avete trovate, presso il citofono."
+      "returnKeysText": "Lasciate le chiavi dell’ingresso principale del condominio sul tavolo dell’appartamento oppure riponetele dove le avete trovate, presso il citofono.",
+      "privacy": "Privacy Policy",
+      "privacyIntro": "Informativa sul trattamento dei dati personali, videosorveglianza e tecnologie del sito",
+      "privacyFull": "Leggi l’informativa completa sulla privacy"
     },
     "en": {
       "navHome": "Home",
@@ -1881,7 +1884,10 @@ window.OPENDOOR = {
       "kettleName": "Electric kettle",
       "kettleIntro": "Use the kettle to heat water for tea. For shower hot water, see the Bathroom & hot water guide.",
       "kettleHowTo": "Fill the kettle with water between the MIN and MAX marks, place it on its base and switch it on. Wait for it to turn off automatically, then pour carefully.\n⚠️ Important: never switch on an empty kettle.",
-      "returnKeysText": "Leave the building entrance keys on the apartment table or return them to their original place by the intercom."
+      "returnKeysText": "Leave the building entrance keys on the apartment table or return them to their original place by the intercom.",
+      "privacy": "Privacy Policy",
+      "privacyIntro": "Personal data, video surveillance and website technologies",
+      "privacyFull": "Read the full privacy notice"
     },
     "de": {
       "navHome": "Start",
@@ -2347,7 +2353,10 @@ window.OPENDOOR = {
       "kettleName": "Wasserkocher",
       "kettleIntro": "Mit dem Wasserkocher kannst du Wasser für Tee erhitzen. Hinweise zum Duschwasser findest du unter „Bad und Warmwasser“.",
       "kettleHowTo": "Fülle den Wasserkocher zwischen den Markierungen MIN und MAX, stelle ihn auf die Basis und schalte ihn ein. Warte, bis er sich automatisch ausschaltet, und gieße das Wasser vorsichtig aus.\n⚠️ Wichtig: Schalte den Wasserkocher niemals leer ein.",
-      "returnKeysText": "Lassen Sie die Hauseingangsschlüssel auf dem Tisch in der Wohnung oder legen Sie sie an ihren ursprünglichen Platz bei der Gegensprechanlage zurück."
+      "returnKeysText": "Lassen Sie die Hauseingangsschlüssel auf dem Tisch in der Wohnung oder legen Sie sie an ihren ursprünglichen Platz bei der Gegensprechanlage zurück.",
+      "privacy": "Datenschutzerklärung",
+      "privacyIntro": "Personenbezogene Daten, Videoüberwachung und Website-Technologien",
+      "privacyFull": "Vollständige Datenschutzerklärung lesen"
     },
     "fr": {
       "navHome": "Accueil",
@@ -2813,7 +2822,10 @@ window.OPENDOOR = {
       "kettleName": "Bouilloire électrique",
       "kettleIntro": "Utilisez la bouilloire pour préparer du thé. Pour l'eau chaude de la douche, consultez le guide « Salle de bain et eau chaude ».",
       "kettleHowTo": "Remplissez la bouilloire entre les repères MIN et MAX, posez-la sur son socle et mettez-la en marche. Attendez qu'elle s'arrête automatiquement, puis versez l'eau avec précaution.\n⚠️ Attention : ne l'allumez jamais à vide.",
-      "returnKeysText": "Laissez les clés de l’entrée de l’immeuble sur la table du logement ou remettez-les à leur emplacement d’origine près de l’interphone."
+      "returnKeysText": "Laissez les clés de l’entrée de l’immeuble sur la table du logement ou remettez-les à leur emplacement d’origine près de l’interphone.",
+      "privacy": "Politique de confidentialité",
+      "privacyIntro": "Données personnelles, vidéosurveillance et technologies du site",
+      "privacyFull": "Lire l’information complète sur la confidentialité"
     },
     "nl": {
       "navHome": "Home",
@@ -3279,7 +3291,10 @@ window.OPENDOOR = {
       "kettleName": "Waterkoker",
       "kettleIntro": "Gebruik de waterkoker voor thee en warme dranken. Voor warm douchewater kun je de gids Badkamer en warm water bekijken.",
       "kettleHowTo": "Vul de waterkoker tussen de MIN- en MAX-markering, zet hem op de voet en schakel hem in. Wacht tot hij automatisch uitschakelt en schenk voorzichtig.\n⚠️ Let op: zet een lege waterkoker nooit aan.",
-      "returnKeysText": "Laat de sleutels van de hoofdingang van het gebouw op de tafel in het appartement liggen of leg ze terug op hun oorspronkelijke plek bij de intercom."
+      "returnKeysText": "Laat de sleutels van de hoofdingang van het gebouw op de tafel in het appartement liggen of leg ze terug op hun oorspronkelijke plek bij de intercom.",
+      "privacy": "Privacyverklaring",
+      "privacyIntro": "Persoonsgegevens, cameratoezicht en websitetechnologie",
+      "privacyFull": "Lees de volledige privacyverklaring"
     },
     "pl": {
       "navHome": "Start",
@@ -3745,7 +3760,10 @@ window.OPENDOOR = {
       "kettleName": "Czajnik elektryczny",
       "kettleIntro": "Czajnik służy do podgrzewania wody na herbatę. Informacje o ciepłej wodzie pod prysznicem znajdziesz w poradniku Łazienka i ciepła woda.",
       "kettleHowTo": "Napełnij czajnik wodą między oznaczeniami MIN i MAX, postaw go na podstawie i włącz. Poczekaj, aż wyłączy się automatycznie, a następnie ostrożnie nalej wodę.\n⚠️ Uwaga: nigdy nie włączaj pustego czajnika.",
-      "returnKeysText": "Zostaw klucze do głównego wejścia budynku na stole w apartamencie lub odłóż je na pierwotne miejsce przy domofonie."
+      "returnKeysText": "Zostaw klucze do głównego wejścia budynku na stole w apartamencie lub odłóż je na pierwotne miejsce przy domofonie.",
+      "privacy": "Polityka prywatności",
+      "privacyIntro": "Dane osobowe, monitoring wizyjny i technologie strony",
+      "privacyFull": "Przeczytaj pełną informację o prywatności"
     },
     "ro": {
       "navHome": "Acasă",
@@ -4211,7 +4229,10 @@ window.OPENDOOR = {
       "kettleName": "Fierbător electric",
       "kettleIntro": "Folosește fierbătorul pentru apă de ceai. Pentru apa caldă de la duș, consultă ghidul Baie și apă caldă.",
       "kettleHowTo": "Umple fierbătorul cu apă între marcajele MIN și MAX, așază-l pe bază și pornește-l. Așteaptă să se oprească automat, apoi toarnă cu grijă.\n⚠️ Atenție: nu porni niciodată fierbătorul gol.",
-      "returnKeysText": "Lăsați cheile intrării principale a clădirii pe masa din apartament sau puneți-le în locul inițial, lângă interfon."
+      "returnKeysText": "Lăsați cheile intrării principale a clădirii pe masa din apartament sau puneți-le în locul inițial, lângă interfon.",
+      "privacy": "Politica de confidențialitate",
+      "privacyIntro": "Date cu caracter personal, supraveghere video și tehnologii ale site-ului",
+      "privacyFull": "Citiți informarea completă privind confidențialitatea"
     }
   },
   "reviews": {
