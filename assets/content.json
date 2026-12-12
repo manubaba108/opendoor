@@ -375,6 +375,19 @@
       "photo": null,
       "video": null,
       "videoPoster": null
+    },
+    {
+      "id": "microwave",
+      "icon": "appliance",
+      "enabled": true,
+      "instructions": [
+        "guideStepsPending",
+        "guideAskHost"
+      ],
+      "model": null,
+      "photo": null,
+      "video": null,
+      "videoPoster": null
     }
   ],
   "localFood": [
@@ -1443,7 +1456,7 @@
       "laundryCategory": "Lavanderia",
       "kettleName": "Bollitore elettrico",
       "kettleIntro": "Con il bollitore puoi scaldare l'acqua per tè e tisane. Per la doccia trovi le indicazioni nella guida «Bagno e acqua calda».",
-      "kettleHowTo": "Riempi il bollitore con acqua tra i livelli MIN e MAX, appoggialo sulla base e accendilo. Aspetta che si spenga automaticamente, poi versa con attenzione.\n⚠️ Attenzione: non accenderlo mai vuoto.",
+      "kettleHowTo": "Riempi il bollitore con acqua tra i livelli MIN e MAX, appoggialo sulla base e accendilo. Aspetta che si spenga automaticamente, poi versa con attenzione.\nAttenzione: non accenderlo mai vuoto.",
       "returnKeysText": "Lasciate le chiavi dell’ingresso principale del condominio sul tavolo dell’appartamento oppure riponetele dove le avete trovate, presso il citofono.",
       "privacy": "Privacy Policy",
       "privacyIntro": "Informativa sul trattamento dei dati personali, videosorveglianza e tecnologie del sito",
@@ -1452,7 +1465,8 @@
       "power": "Corrente elettrica",
       "powerIndoor": "Se scatta il quadro interno, contattate il gestore prima di riattivarlo. Non aprite il quadro e non toccate cavi o componenti.",
       "powerMeter": "Spegnete gli apparecchi energivori. Scendete con le scale al piano terra (0), proseguite per l’ulteriore rampa: al termine trovate i contatori. Individuate quello con scritto OPENDOOR. Solo in caso di normale sovraccarico e in sicurezza riattivate la leva. Se non torna la corrente o salta di nuovo chiamateci. Non toccate altri contatori o componenti; con acqua, scintille o odore di bruciato non intervenite.",
-      "heatingAdjust": "La temperatura di riferimento è 22 °C. Potete regolarla manualmente, senza modificare la programmazione."
+      "heatingAdjust": "La temperatura di riferimento è 22 °C. Potete regolarla manualmente, senza modificare la programmazione.",
+      "microwave": "Microonde"
     },
     "en": {
       "navHome": "Home",
@@ -1917,7 +1931,7 @@
       "laundryCategory": "Laundrette",
       "kettleName": "Electric kettle",
       "kettleIntro": "Use the kettle to heat water for tea. For shower hot water, see the Bathroom & hot water guide.",
-      "kettleHowTo": "Fill the kettle with water between the MIN and MAX marks, place it on its base and switch it on. Wait for it to turn off automatically, then pour carefully.\n⚠️ Important: never switch on an empty kettle.",
+      "kettleHowTo": "Fill the kettle with water between the MIN and MAX marks, place it on its base and switch it on. Wait for it to turn off automatically, then pour carefully.\nImportant: never switch on an empty kettle.",
       "returnKeysText": "Leave the building entrance keys on the apartment table or return them to their original place by the intercom.",
       "privacy": "Privacy Policy",
       "privacyIntro": "Personal data, video surveillance and website technologies",
@@ -1926,7 +1940,8 @@
       "power": "Power outage",
       "powerIndoor": "If the indoor breaker trips, contact the host before resetting it. Do not open the panel or touch wires or components.",
       "powerMeter": "Switch off high-power appliances. Take the stairs to the ground floor (0), then down the additional flight; the meters are at the bottom. Find the one marked OPENDOOR. Only for a normal overload and if safe, reset its lever. If power does not return or trips again, call us. Do not touch other meters or components; do not intervene if there is water, sparking or a burning smell.",
-      "heatingAdjust": "The reference temperature is 22 °C. You may adjust it manually without changing the schedule."
+      "heatingAdjust": "The reference temperature is 22 °C. You may adjust it manually without changing the schedule.",
+      "microwave": "Microwave"
     },
     "de": {
       "navHome": "Start",
@@ -2391,7 +2406,7 @@
       "laundryCategory": "Waschsalon",
       "kettleName": "Wasserkocher",
       "kettleIntro": "Mit dem Wasserkocher kannst du Wasser für Tee erhitzen. Hinweise zum Duschwasser findest du unter „Bad und Warmwasser“.",
-      "kettleHowTo": "Fülle den Wasserkocher zwischen den Markierungen MIN und MAX, stelle ihn auf die Basis und schalte ihn ein. Warte, bis er sich automatisch ausschaltet, und gieße das Wasser vorsichtig aus.\n⚠️ Wichtig: Schalte den Wasserkocher niemals leer ein.",
+      "kettleHowTo": "Fülle den Wasserkocher zwischen den Markierungen MIN und MAX, stelle ihn auf die Basis und schalte ihn ein. Warte, bis er sich automatisch ausschaltet, und gieße das Wasser vorsichtig aus.\nWichtig: Schalte den Wasserkocher niemals leer ein.",
       "returnKeysText": "Lassen Sie die Hauseingangsschlüssel auf dem Tisch in der Wohnung oder legen Sie sie an ihren ursprünglichen Platz bei der Gegensprechanlage zurück.",
       "privacy": "Datenschutzerklärung",
       "privacyIntro": "Personenbezogene Daten, Videoüberwachung und Website-Technologien",
@@ -2400,7 +2415,8 @@
       "power": "Stromausfall",
       "powerIndoor": "Wenn der Sicherungsschalter in der Wohnung auslöst, kontaktieren Sie vor dem Wiedereinschalten den Gastgeber. Öffnen Sie den Verteiler nicht und berühren Sie keine Kabel oder Bauteile.",
       "powerMeter": "Leistungsstarke Geräte ausschalten. Über die Treppe ins Erdgeschoss (0), dann eine weitere Treppe hinunter; unten befinden sich die Zähler. Den Zähler mit OPENDOOR suchen. Nur bei normaler Überlastung und wenn sicher möglich den Hebel wieder einschalten. Kommt der Strom nicht zurück oder fällt erneut aus, anrufen. Andere Zähler oder Komponenten nicht berühren; bei Wasser, Funken oder Brandgeruch nicht eingreifen.",
-      "heatingAdjust": "Die Referenztemperatur beträgt 22 °C. Sie können sie manuell ändern, ohne die Zeitprogramme zu ändern."
+      "heatingAdjust": "Die Referenztemperatur beträgt 22 °C. Sie können sie manuell ändern, ohne die Zeitprogramme zu ändern.",
+      "microwave": "Mikrowelle"
     },
     "fr": {
       "navHome": "Accueil",
@@ -2865,7 +2881,7 @@
       "laundryCategory": "Laverie",
       "kettleName": "Bouilloire électrique",
       "kettleIntro": "Utilisez la bouilloire pour préparer du thé. Pour l'eau chaude de la douche, consultez le guide « Salle de bain et eau chaude ».",
-      "kettleHowTo": "Remplissez la bouilloire entre les repères MIN et MAX, posez-la sur son socle et mettez-la en marche. Attendez qu'elle s'arrête automatiquement, puis versez l'eau avec précaution.\n⚠️ Attention : ne l'allumez jamais à vide.",
+      "kettleHowTo": "Remplissez la bouilloire entre les repères MIN et MAX, posez-la sur son socle et mettez-la en marche. Attendez qu'elle s'arrête automatiquement, puis versez l'eau avec précaution.\nAttention : ne l'allumez jamais à vide.",
       "returnKeysText": "Laissez les clés de l’entrée de l’immeuble sur la table du logement ou remettez-les à leur emplacement d’origine près de l’interphone.",
       "privacy": "Politique de confidentialité",
       "privacyIntro": "Données personnelles, vidéosurveillance et technologies du site",
@@ -2874,7 +2890,8 @@
       "power": "Coupure électrique",
       "powerIndoor": "Si le disjoncteur intérieur se déclenche, contactez l’hôte avant de le réarmer. N’ouvrez pas le tableau et ne touchez ni câbles ni composants.",
       "powerMeter": "Éteignez les appareils puissants. Descendez par l’escalier au rez-de-chaussée (0), puis descendez encore une volée : les compteurs sont en bas. Repérez celui marqué OPENDOOR. Uniquement en cas de surcharge normale et sans risque, réenclenchez son levier. Si le courant ne revient pas ou disjoncte à nouveau, appelez-nous. Ne touchez pas les autres compteurs ou composants ; n’intervenez pas en présence d’eau, d’étincelles ou d’odeur de brûlé.",
-      "heatingAdjust": "La température de référence est de 22 °C. Vous pouvez la régler manuellement sans modifier la programmation."
+      "heatingAdjust": "La température de référence est de 22 °C. Vous pouvez la régler manuellement sans modifier la programmation.",
+      "microwave": "Micro-ondes"
     },
     "nl": {
       "navHome": "Home",
@@ -3339,7 +3356,7 @@
       "laundryCategory": "Wasserette",
       "kettleName": "Waterkoker",
       "kettleIntro": "Gebruik de waterkoker voor thee en warme dranken. Voor warm douchewater kun je de gids Badkamer en warm water bekijken.",
-      "kettleHowTo": "Vul de waterkoker tussen de MIN- en MAX-markering, zet hem op de voet en schakel hem in. Wacht tot hij automatisch uitschakelt en schenk voorzichtig.\n⚠️ Let op: zet een lege waterkoker nooit aan.",
+      "kettleHowTo": "Vul de waterkoker tussen de MIN- en MAX-markering, zet hem op de voet en schakel hem in. Wacht tot hij automatisch uitschakelt en schenk voorzichtig.\nLet op: zet een lege waterkoker nooit aan.",
       "returnKeysText": "Laat de sleutels van de hoofdingang van het gebouw op de tafel in het appartement liggen of leg ze terug op hun oorspronkelijke plek bij de intercom.",
       "privacy": "Privacyverklaring",
       "privacyIntro": "Persoonsgegevens, cameratoezicht en websitetechnologie",
@@ -3348,7 +3365,8 @@
       "power": "Stroomuitval",
       "powerIndoor": "Als de schakelaar in het appartement uitschakelt, neem dan contact op met de host voordat u deze terugzet. Open de meterkast niet en raak geen draden of onderdelen aan.",
       "powerMeter": "Schakel krachtige apparaten uit. Neem de trap naar de begane grond (0), dan nog een trap omlaag; onderaan staan de meters. Zoek OPENDOOR. Zet alleen bij normale overbelasting en als het veilig is de hendel terug. Bel ons als stroom niet terugkomt of opnieuw uitvalt. Raak andere meters of onderdelen niet aan; grijp niet in bij water, vonken of brandlucht.",
-      "heatingAdjust": "De referentietemperatuur is 22 °C. U mag deze handmatig aanpassen zonder de planning te wijzigen."
+      "heatingAdjust": "De referentietemperatuur is 22 °C. U mag deze handmatig aanpassen zonder de planning te wijzigen.",
+      "microwave": "Magnetron"
     },
     "pl": {
       "navHome": "Start",
@@ -3813,7 +3831,7 @@
       "laundryCategory": "Pralnia",
       "kettleName": "Czajnik elektryczny",
       "kettleIntro": "Czajnik służy do podgrzewania wody na herbatę. Informacje o ciepłej wodzie pod prysznicem znajdziesz w poradniku Łazienka i ciepła woda.",
-      "kettleHowTo": "Napełnij czajnik wodą między oznaczeniami MIN i MAX, postaw go na podstawie i włącz. Poczekaj, aż wyłączy się automatycznie, a następnie ostrożnie nalej wodę.\n⚠️ Uwaga: nigdy nie włączaj pustego czajnika.",
+      "kettleHowTo": "Napełnij czajnik wodą między oznaczeniami MIN i MAX, postaw go na podstawie i włącz. Poczekaj, aż wyłączy się automatycznie, a następnie ostrożnie nalej wodę.\nUwaga: nigdy nie włączaj pustego czajnika.",
       "returnKeysText": "Zostaw klucze do głównego wejścia budynku na stole w apartamencie lub odłóż je na pierwotne miejsce przy domofonie.",
       "privacy": "Polityka prywatności",
       "privacyIntro": "Dane osobowe, monitoring wizyjny i technologie strony",
@@ -3822,7 +3840,8 @@
       "power": "Brak prądu",
       "powerIndoor": "Jeśli wyłączy się zabezpieczenie w apartamencie, skontaktuj się z gospodarzem przed ponownym włączeniem. Nie otwieraj rozdzielnicy ani nie dotykaj przewodów i elementów.",
       "powerMeter": "Wyłącz urządzenia o dużej mocy. Zejdź schodami na parter (0), następnie jeszcze jeden bieg schodów w dół; na końcu znajdują się liczniki. Znajdź OPENDOOR. Tylko przy zwykłym przeciążeniu i gdy jest to bezpieczne, przestaw dźwignię licznika. Jeżeli prąd nie wróci lub znowu zaniknie, zadzwoń. Nie dotykaj innych liczników ani elementów; nie interweniuj przy wodzie, iskrach lub zapachu spalenizny.",
-      "heatingAdjust": "Temperatura referencyjna wynosi 22 °C. Można ją zmieniać ręcznie bez zmiany harmonogramu."
+      "heatingAdjust": "Temperatura referencyjna wynosi 22 °C. Można ją zmieniać ręcznie bez zmiany harmonogramu.",
+      "microwave": "Kuchenka mikrofalowa"
     },
     "ro": {
       "navHome": "Acasă",
@@ -4287,7 +4306,7 @@
       "laundryCategory": "Spălătorie",
       "kettleName": "Fierbător electric",
       "kettleIntro": "Folosește fierbătorul pentru apă de ceai. Pentru apa caldă de la duș, consultă ghidul Baie și apă caldă.",
-      "kettleHowTo": "Umple fierbătorul cu apă între marcajele MIN și MAX, așază-l pe bază și pornește-l. Așteaptă să se oprească automat, apoi toarnă cu grijă.\n⚠️ Atenție: nu porni niciodată fierbătorul gol.",
+      "kettleHowTo": "Umple fierbătorul cu apă între marcajele MIN și MAX, așază-l pe bază și pornește-l. Așteaptă să se oprească automat, apoi toarnă cu grijă.\nAtenție: nu porni niciodată fierbătorul gol.",
       "returnKeysText": "Lăsați cheile intrării principale a clădirii pe masa din apartament sau puneți-le în locul inițial, lângă interfon.",
       "privacy": "Politica de confidențialitate",
       "privacyIntro": "Date cu caracter personal, supraveghere video și tehnologii ale site-ului",
@@ -4296,7 +4315,8 @@
       "power": "Întreruperea curentului",
       "powerIndoor": "Dacă siguranța din apartament se declanșează, contactați gazda înainte de rearmare. Nu deschideți tabloul și nu atingeți cabluri sau componente.",
       "powerMeter": "Opriți aparatele puternice. Coborâți pe scări la parter (0), apoi încă un rând de scări; la capăt se află contoarele. Identificați contorul OPENDOOR. Doar în caz de suprasarcină normală și dacă este sigur, rearmați maneta. Dacă nu revine curentul sau se întrerupe din nou, sunați-ne. Nu atingeți alte contoare sau componente; nu interveniți în prezența apei, scânteilor sau mirosului de ars.",
-      "heatingAdjust": "Temperatura de referință este 22 °C. O puteți regla manual fără a modifica programarea."
+      "heatingAdjust": "Temperatura de referință este 22 °C. O puteți regla manual fără a modifica programarea.",
+      "microwave": "Cuptor cu microunde"
     }
   },
   "reviews": {

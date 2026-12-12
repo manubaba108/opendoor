@@ -50,7 +50,7 @@ const data={
       ],
       [
         "Privacy e identificazione",
-        "Lo spioncino EZVIZ all’ingresso registra audio e video durante gli eventi di identificazione; la telecamera sul balcone registra solo video. Le registrazioni locali sono cancellate entro 48 ore; il cloud di registrazione EZVIZ è disattivato. I registri WELOCK e Ring sono cancellati entro tre mesi. Il gestore non monitora la navigazione Wi-Fi. Per finalità, basi giuridiche e diritti consulta l’informativa completa."
+        "Il gestore verifica personalmente a distanza la corrispondenza tra ogni ospite presente all’ingresso e il relativo documento. Non viene effettuato riconoscimento biometrico automatizzato. Non vengono conservate intenzionalmente copie dei documenti. Lo spioncino EZVIZ all’ingresso registra audio e video durante gli eventi di identificazione; la telecamera sul balcone registra solo video. Le registrazioni locali sono cancellate entro 48 ore; il cloud di registrazione EZVIZ è disattivato. I registri WELOCK e Ring sono cancellati entro tre mesi. Il gestore non monitora la navigazione Wi-Fi. Per finalità, basi giuridiche e diritti consulta l’informativa completa. Salvo necessità di legge o tutela dei diritti."
       ],
       [
         "Dispositivi di sicurezza e danni",
@@ -167,7 +167,7 @@ const data={
       ],
       [
         "Privacy and identification",
-        "The EZVIZ door viewer records audio and video for identification; the balcony camera records video only. Local recordings are deleted within 48 hours; EZVIZ cloud recording storage is disabled. WELOCK and Ring access logs are deleted within three months. The host does not monitor Wi-Fi browsing. See the full privacy notice for purposes, legal bases and rights."
+        "The host personally checks remotely that each guest present at the entrance matches their identity document. No automated biometric recognition is used. Identity document copies are not intentionally retained. The EZVIZ door viewer records audio and video for identification; the balcony camera records video only. Local recordings are deleted within 48 hours; EZVIZ cloud recording storage is disabled. WELOCK and Ring access logs are deleted within three months. The host does not monitor Wi-Fi browsing. See the full privacy notice for purposes, legal bases and rights. Except where required by law or to protect rights."
       ],
       [
         "Safety devices and damage",
@@ -284,7 +284,7 @@ const data={
       ],
       [
         "Datenschutz und Identifizierung",
-        "Der EZVIZ-Türspion zeichnet zur Identifizierung Bild und Ton auf; die Balkonkamera nur Video. Lokale Aufzeichnungen werden binnen 48 Stunden gelöscht; der EZVIZ-Cloud-Speicher für Aufzeichnungen ist deaktiviert. WELOCK- und Ring-Zutrittsprotokolle werden binnen drei Monaten gelöscht. Der Gastgeber überwacht das Surfverhalten im WLAN nicht. Zwecke, Rechtsgrundlagen und Rechte stehen in der vollständigen Datenschutzerklärung."
+        "Der Gastgeber prüft persönlich aus der Ferne, ob jeder am Eingang anwesende Gast mit seinem Ausweis übereinstimmt. Es erfolgt keine automatisierte biometrische Erkennung. Ausweiskopien werden nicht absichtlich aufbewahrt. Der EZVIZ-Türspion zeichnet zur Identifizierung Bild und Ton auf; die Balkonkamera nur Video. Lokale Aufzeichnungen werden binnen 48 Stunden gelöscht; der EZVIZ-Cloud-Speicher für Aufzeichnungen ist deaktiviert. WELOCK- und Ring-Zutrittsprotokolle werden binnen drei Monaten gelöscht. Der Gastgeber überwacht das Surfverhalten im WLAN nicht. Zwecke, Rechtsgrundlagen und Rechte stehen in der vollständigen Datenschutzerklärung. Vorbehaltlich gesetzlicher Pflichten oder der Rechtswahrung."
       ],
       [
         "Sicherheitsgeräte und Schäden",
@@ -401,7 +401,7 @@ const data={
       ],
       [
         "Confidentialité et identification",
-        "Le judas EZVIZ enregistre l’image et le son pour l’identification ; la caméra du balcon enregistre uniquement la vidéo. Les enregistrements locaux sont supprimés sous 48 heures ; le stockage cloud des enregistrements EZVIZ est désactivé. Les journaux WELOCK et Ring sont supprimés sous trois mois. L’hôte ne surveille pas la navigation Wi-Fi. Consultez l’information complète pour les finalités, bases légales et droits."
+        "L’hôte vérifie personnellement à distance que chaque voyageur présent à l’entrée correspond à son document d’identité. Aucune reconnaissance biométrique automatisée n’est effectuée. Aucune copie des documents n’est conservée volontairement. Le judas EZVIZ enregistre l’image et le son pour l’identification ; la caméra du balcon enregistre uniquement la vidéo. Les enregistrements locaux sont supprimés sous 48 heures ; le stockage cloud des enregistrements EZVIZ est désactivé. Les journaux WELOCK et Ring sont supprimés sous trois mois. L’hôte ne surveille pas la navigation Wi-Fi. Consultez l’information complète pour les finalités, bases légales et droits. Sauf obligation légale ou défense des droits."
       ],
       [
         "Dispositifs de sécurité et dommages",
@@ -518,7 +518,7 @@ const data={
       ],
       [
         "Privacy en identificatie",
-        "De EZVIZ-deurviewer neemt beeld en geluid op voor identificatie; de balkoncamera alleen video. Lokale opnamen worden binnen 48 uur gewist; EZVIZ-cloudopslag voor opnamen is uitgeschakeld. WELOCK- en Ring-toegangslogboeken worden binnen drie maanden gewist. De host volgt het wifi-surfgedrag niet. Lees de volledige verklaring voor doelen, grondslagen en rechten."
+        "De host controleert persoonlijk op afstand of iedere gast bij de ingang overeenkomt met het identiteitsdocument. Er vindt geen geautomatiseerde biometrische herkenning plaats. Kopieën van identiteitsdocumenten worden niet bewust bewaard. De EZVIZ-deurviewer neemt beeld en geluid op voor identificatie; de balkoncamera alleen video. Lokale opnamen worden binnen 48 uur gewist; EZVIZ-cloudopslag voor opnamen is uitgeschakeld. WELOCK- en Ring-toegangslogboeken worden binnen drie maanden gewist. De host volgt het wifi-surfgedrag niet. Lees de volledige verklaring voor doelen, grondslagen en rechten. Behalve bij wettelijke verplichtingen of rechtsbescherming."
       ],
       [
         "Veiligheidsapparaten en schade",
@@ -635,7 +635,7 @@ const data={
       ],
       [
         "Prywatność i identyfikacja",
-        "Wizjer EZVIZ rejestruje obraz i dźwięk w celu identyfikacji; kamera balkonu tylko obraz. Nagrania lokalne są usuwane w ciągu 48 godzin; zapis nagrań w chmurze EZVIZ jest wyłączony. Rejestry dostępu WELOCK i Ring są usuwane w ciągu trzech miesięcy. Gospodarz nie monitoruje przeglądania przez Wi-Fi. Cele, podstawy prawne i prawa opisano w pełnej informacji."
+        "Gospodarz osobiście sprawdza zdalnie zgodność każdej osoby obecnej przy wejściu z dokumentem tożsamości. Nie stosuje się zautomatyzowanego rozpoznawania biometrycznego. Kopii dokumentów nie przechowuje się celowo. Wizjer EZVIZ rejestruje obraz i dźwięk w celu identyfikacji; kamera balkonu tylko obraz. Nagrania lokalne są usuwane w ciągu 48 godzin; zapis nagrań w chmurze EZVIZ jest wyłączony. Rejestry dostępu WELOCK i Ring są usuwane w ciągu trzech miesięcy. Gospodarz nie monitoruje przeglądania przez Wi-Fi. Cele, podstawy prawne i prawa opisano w pełnej informacji. Z wyjątkiem obowiązków prawnych lub ochrony praw."
       ],
       [
         "Urządzenia bezpieczeństwa i szkody",
@@ -752,7 +752,7 @@ const data={
       ],
       [
         "Confidențialitate și identificare",
-        "Vizorul EZVIZ înregistrează audio și video pentru identificare; camera de pe balcon înregistrează doar video. Înregistrările locale sunt șterse în 48 de ore; stocarea în cloud a înregistrărilor EZVIZ este dezactivată. Jurnalele WELOCK și Ring sunt șterse în trei luni. Gazda nu monitorizează navigarea Wi-Fi. Consultați informarea completă pentru scopuri, temeiuri juridice și drepturi."
+        "Gazda verifică personal de la distanță dacă fiecare oaspete prezent la intrare corespunde documentului de identitate. Nu se efectuează recunoaștere biometrică automatizată. Copiile documentelor nu sunt păstrate intenționat. Vizorul EZVIZ înregistrează audio și video pentru identificare; camera de pe balcon înregistrează doar video. Înregistrările locale sunt șterse în 48 de ore; stocarea în cloud a înregistrărilor EZVIZ este dezactivată. Jurnalele WELOCK și Ring sunt șterse în trei luni. Gazda nu monitorizează navigarea Wi-Fi. Consultați informarea completă pentru scopuri, temeiuri juridice și drepturi. Cu excepția obligațiilor legale sau a apărării drepturilor."
       ],
       [
         "Dispozitive de siguranță și daune",
