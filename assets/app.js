@@ -200,7 +200,7 @@
     return `<div class="safety-notes">${note('extinguisher','safetyDevicesTitle',`<p>${esc(t('safetyText'))}</p>${config.property.fireExtinguisherLocation?`<p><strong>${esc(t('extinguisher'))}</strong> ${esc(t('extinguisherLocationText'))}</p>`:''}`)}${note('key','safetyPassagesTitle',`<p>${esc(t('safetyPassagesText'))}</p>`)}${note('sun','safetyWindowsTitle',`<p>${esc(t('balconyText'))}</p><p>${esc(t('childrenText'))}</p>`)}${showCall?note('siren','safetyEmergencyTitle',`<p>${esc(t('safetyEmergencyText'))}</p><div class="actions">${call(config.emergency.number,t('call112'),'button danger')}</div>`):''}</div>`;
   }
   function house() {
-    const ids=['rules','oven','hotWater','tv','balcony','waste'];
+    const ids=['rules','appliances','kitchen','oven','boiler','washingMachine','hotWater','tv','climate','heating','power','balcony','waste'];
     const manual=ids.map(id=>config.houseManual.find(item=>item.id===id&&item.enabled)).filter(Boolean);
     const manualTile=item=>`<a class="manual-tile tone-${toneFor("house/"+item.id)}" href="#/house/${item.id}"><span class="icon-box">${icon(item.icon)}</span><strong>${esc(t(item.id==="appliances"?"coffeeMachine":item.id))}</strong><span>${esc(t(item.id==="boiler"?"boilerTileDesc":"openGuide"))}</span></a>`;
     return `${heading("allHouseGuides","extraGuidesDesc")}<div class="manual-grid focused-house-guides">${manual.map(manualTile).join("")}</div>`;
@@ -254,7 +254,7 @@
     if(id==='boiler')return boilerGuide();
     if(id==='rest')return sofaGuide();
     if(id==='rules')return `${heading(id,'rulesIntro','home')}${window.OpendoorHouseManual.render(lang)}`;
-    const device=['heating','climate','tv','oven','hob','lights','appliances'].includes(id);
+    const device=['heating','climate','tv','oven','hob','lights','appliances','washingMachine','power'].includes(id);
     const intro={balcony:'balconyIntro',waste:'wasteIntro'}[id];
     let instructions=id==='balcony'
       ?`<div class="balcony-notes"><h3>${esc(t('balconyUseTitle'))}</h3><p>${esc(t('balconyText'))}</p><h3>${esc(t('balconyChildrenTitle'))}</h3><p>${esc(t('childrenText'))}</p></div>`
@@ -267,8 +267,8 @@
     const needsHeading=device&&item.instructions?.length!==1;
     const body=`${needsHeading?`<h2>${esc(t('stepsTitle'))}</h2>`:''}${instructions}`;
     const image=(device||item.photo||(item.photoTitleKey&&id!=='waste'))?houseGuideImage(item.photo,item.photoAltKey||item.photoTitleKey||id,item.photoHintKey||'guidePhotoPending'):'';
-    const video=['appliances','oven'].includes(id)||item.video?houseGuideVideo(item,id):'';
-    return houseGuideLayout(heading(id,intro,id==='appliances'?'home':'house'),body,image,video);
+    const video=['appliances','oven','heating','climate','tv','washingMachine','power'].includes(id)||item.video?houseGuideVideo(item,id):'';
+    return houseGuideLayout(heading(id==='appliances'?'coffeeMachine':id,intro,id==='appliances'?'home':'house'),body,image,video+(['power','washingMachine','oven','heating','climate','tv'].includes(id)?`<div class="actions">${quickContact()}</div>`:''));
   }
   function parking() {
     const ev=config.nearbyServices.find(x=>x.category==='ev');

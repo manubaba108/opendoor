@@ -256,7 +256,10 @@
       "id": "heating",
       "icon": "thermometer",
       "enabled": true,
-      "instructions": [],
+      "instructions": [
+        "heatingAdjust",
+        "guideAskHost"
+      ],
       "model": null,
       "photo": null,
       "video": null
@@ -346,6 +349,32 @@
       "enabled": false,
       "photo": "assets/uploads/rilevatore-fumo-co-opendoor.webp",
       "instructions": []
+    },
+    {
+      "id": "washingMachine",
+      "icon": "appliance",
+      "enabled": true,
+      "instructions": [
+        "guideStepsPending",
+        "guideAskHost"
+      ],
+      "model": null,
+      "photo": null,
+      "video": null,
+      "videoPoster": null
+    },
+    {
+      "id": "power",
+      "icon": "shield",
+      "enabled": true,
+      "instructions": [
+        "powerIndoor",
+        "powerMeter"
+      ],
+      "model": null,
+      "photo": null,
+      "video": null,
+      "videoPoster": null
     }
   ],
   "localFood": [
@@ -1390,7 +1419,7 @@
       "coDetectorTitle": "Rilevatore di fumo e monossido di carbonio",
       "coDetectorInfo": "Il rilevatore combinato di fumo e monossido di carbonio (CO) è installato a metà del corridoio. Non toccatelo, non copritelo e non disattivatelo. In caso di allarme uscite immediatamente all’aperto con tutti gli ospiti, utilizzando le scale, e chiamate il 112. Non rientrate finché i soccorritori non confermano che è sicuro. Avvisate OpenDoor dopo esservi messi al sicuro.",
       "safetyPhotoPending": "Foto da aggiungere",
-      "coffeeMachineInfo": "La macchinetta del caffè è a tua disposizione! ☕ Il video con le istruzioni sarà disponibile qui. Se nel frattempo hai bisogno di una mano, scrivimi pure.",
+      "coffeeMachineInfo": "Guardate il video della macchina del caffè. Se avete bisogno di aiuto, contattateci.",
       "hotWaterTileDesc": "Orari dell’acqua calda",
       "coDetector": "Rilevatore di fumo e monossido di carbonio",
       "parkingMapTitle": "Mappa dei parcheggi",
@@ -1418,7 +1447,12 @@
       "returnKeysText": "Lasciate le chiavi dell’ingresso principale del condominio sul tavolo dell’appartamento oppure riponetele dove le avete trovate, presso il citofono.",
       "privacy": "Privacy Policy",
       "privacyIntro": "Informativa sul trattamento dei dati personali, videosorveglianza e tecnologie del sito",
-      "privacyFull": "Leggi l’informativa completa sulla privacy"
+      "privacyFull": "Leggi l’informativa completa sulla privacy",
+      "washingMachine": "Lavatrice",
+      "power": "Corrente elettrica",
+      "powerIndoor": "Se scatta il quadro interno, contattate il gestore prima di riattivarlo. Non aprite il quadro e non toccate cavi o componenti.",
+      "powerMeter": "Spegnete gli apparecchi energivori. Scendete con le scale al piano terra (0), proseguite per l’ulteriore rampa: al termine trovate i contatori. Individuate quello con scritto OPENDOOR. Solo in caso di normale sovraccarico e in sicurezza riattivate la leva. Se non torna la corrente o salta di nuovo chiamateci. Non toccate altri contatori o componenti; con acqua, scintille o odore di bruciato non intervenite.",
+      "heatingAdjust": "La temperatura di riferimento è 22 °C. Potete regolarla manualmente, senza modificare la programmazione."
     },
     "en": {
       "navHome": "Home",
@@ -1859,7 +1893,7 @@
       "coDetectorTitle": "Smoke and carbon monoxide detector",
       "coDetectorInfo": "The combined smoke and carbon monoxide (CO) detector is halfway along the corridor. Do not touch, cover or disable it. If the alarm sounds, immediately go outside with all guests using the stairs and call 112. Do not return until emergency responders confirm it is safe. Notify OpenDoor once you are safe.",
       "safetyPhotoPending": "Photo to be added",
-      "coffeeMachineInfo": "The coffee machine is yours to use! ☕ An instruction video will be available here soon. Until then, just message me if you'd like a hand.",
+      "coffeeMachineInfo": "Watch the coffee machine video. Contact us if you need help.",
       "hotWaterTileDesc": "Hot-water schedule",
       "coDetector": "Smoke and carbon monoxide detector",
       "parkingMapTitle": "Parking map",
@@ -1887,7 +1921,12 @@
       "returnKeysText": "Leave the building entrance keys on the apartment table or return them to their original place by the intercom.",
       "privacy": "Privacy Policy",
       "privacyIntro": "Personal data, video surveillance and website technologies",
-      "privacyFull": "Read the full privacy notice"
+      "privacyFull": "Read the full privacy notice",
+      "washingMachine": "Washing machine",
+      "power": "Power outage",
+      "powerIndoor": "If the indoor breaker trips, contact the host before resetting it. Do not open the panel or touch wires or components.",
+      "powerMeter": "Switch off high-power appliances. Take the stairs to the ground floor (0), then down the additional flight; the meters are at the bottom. Find the one marked OPENDOOR. Only for a normal overload and if safe, reset its lever. If power does not return or trips again, call us. Do not touch other meters or components; do not intervene if there is water, sparking or a burning smell.",
+      "heatingAdjust": "The reference temperature is 22 °C. You may adjust it manually without changing the schedule."
     },
     "de": {
       "navHome": "Start",
@@ -2328,7 +2367,7 @@
       "coDetectorTitle": "Rauch- und Kohlenmonoxidmelder",
       "coDetectorInfo": "Der kombinierte Rauch- und Kohlenmonoxidmelder (CO) befindet sich in der Mitte des Flurs. Nicht berühren, abdecken oder deaktivieren. Bei Alarm sofort mit allen Gästen über die Treppe ins Freie gehen und 112 anrufen. Erst zurückkehren, wenn die Einsatzkräfte Entwarnung geben. Informieren Sie OpenDoor, sobald Sie in Sicherheit sind.",
       "safetyPhotoPending": "Foto folgt",
-      "coffeeMachineInfo": "Die Kaffeemaschine steht dir zur Verfügung! ☕ Ein Anleitungsvideo wird hier noch ergänzt. Wenn du vorher Hilfe brauchst, schreib mir einfach.",
+      "coffeeMachineInfo": "Sehen Sie sich das Kaffeemaschinen-Video an. Bei Fragen kontaktieren Sie uns.",
       "hotWaterTileDesc": "Warmwasserzeiten",
       "coDetector": "Rauch- und Kohlenmonoxidmelder",
       "parkingMapTitle": "Parkplatzkarte",
@@ -2356,7 +2395,12 @@
       "returnKeysText": "Lassen Sie die Hauseingangsschlüssel auf dem Tisch in der Wohnung oder legen Sie sie an ihren ursprünglichen Platz bei der Gegensprechanlage zurück.",
       "privacy": "Datenschutzerklärung",
       "privacyIntro": "Personenbezogene Daten, Videoüberwachung und Website-Technologien",
-      "privacyFull": "Vollständige Datenschutzerklärung lesen"
+      "privacyFull": "Vollständige Datenschutzerklärung lesen",
+      "washingMachine": "Waschmaschine",
+      "power": "Stromausfall",
+      "powerIndoor": "Wenn der Sicherungsschalter in der Wohnung auslöst, kontaktieren Sie vor dem Wiedereinschalten den Gastgeber. Öffnen Sie den Verteiler nicht und berühren Sie keine Kabel oder Bauteile.",
+      "powerMeter": "Leistungsstarke Geräte ausschalten. Über die Treppe ins Erdgeschoss (0), dann eine weitere Treppe hinunter; unten befinden sich die Zähler. Den Zähler mit OPENDOOR suchen. Nur bei normaler Überlastung und wenn sicher möglich den Hebel wieder einschalten. Kommt der Strom nicht zurück oder fällt erneut aus, anrufen. Andere Zähler oder Komponenten nicht berühren; bei Wasser, Funken oder Brandgeruch nicht eingreifen.",
+      "heatingAdjust": "Die Referenztemperatur beträgt 22 °C. Sie können sie manuell ändern, ohne die Zeitprogramme zu ändern."
     },
     "fr": {
       "navHome": "Accueil",
@@ -2797,7 +2841,7 @@
       "coDetectorTitle": "Détecteur de fumée et de monoxyde de carbone",
       "coDetectorInfo": "Le détecteur combiné de fumée et de monoxyde de carbone (CO) se trouve au milieu du couloir. Ne le touchez, couvrez ni désactivez. En cas d’alarme, sortez immédiatement avec tous les voyageurs par les escaliers et appelez le 112. Ne rentrez pas avant l’autorisation des secours. Prévenez OpenDoor une fois en sécurité.",
       "safetyPhotoPending": "Photo à venir",
-      "coffeeMachineInfo": "La machine à café est à votre disposition ! ☕ Une vidéo explicative sera bientôt disponible ici. En attendant, écrivez-moi si vous avez besoin d'aide.",
+      "coffeeMachineInfo": "Regardez la vidéo de la machine à café. Contactez-nous si besoin.",
       "hotWaterTileDesc": "Horaires de l’eau chaude",
       "coDetector": "Détecteur de fumée et de monoxyde de carbone",
       "parkingMapTitle": "Plan du stationnement",
@@ -2825,7 +2869,12 @@
       "returnKeysText": "Laissez les clés de l’entrée de l’immeuble sur la table du logement ou remettez-les à leur emplacement d’origine près de l’interphone.",
       "privacy": "Politique de confidentialité",
       "privacyIntro": "Données personnelles, vidéosurveillance et technologies du site",
-      "privacyFull": "Lire l’information complète sur la confidentialité"
+      "privacyFull": "Lire l’information complète sur la confidentialité",
+      "washingMachine": "Lave-linge",
+      "power": "Coupure électrique",
+      "powerIndoor": "Si le disjoncteur intérieur se déclenche, contactez l’hôte avant de le réarmer. N’ouvrez pas le tableau et ne touchez ni câbles ni composants.",
+      "powerMeter": "Éteignez les appareils puissants. Descendez par l’escalier au rez-de-chaussée (0), puis descendez encore une volée : les compteurs sont en bas. Repérez celui marqué OPENDOOR. Uniquement en cas de surcharge normale et sans risque, réenclenchez son levier. Si le courant ne revient pas ou disjoncte à nouveau, appelez-nous. Ne touchez pas les autres compteurs ou composants ; n’intervenez pas en présence d’eau, d’étincelles ou d’odeur de brûlé.",
+      "heatingAdjust": "La température de référence est de 22 °C. Vous pouvez la régler manuellement sans modifier la programmation."
     },
     "nl": {
       "navHome": "Home",
@@ -3266,7 +3315,7 @@
       "coDetectorTitle": "Rook- en koolmonoxidemelder",
       "coDetectorInfo": "De gecombineerde rook- en koolmonoxidemelder (CO) bevindt zich halverwege de gang. Raak hem niet aan, bedek hem niet en schakel hem niet uit. Ga bij alarm onmiddellijk met alle gasten via de trap naar buiten en bel 112. Ga pas terug naar binnen als de hulpdiensten bevestigen dat het veilig is. Informeer OpenDoor zodra u veilig bent.",
       "safetyPhotoPending": "Foto volgt",
-      "coffeeMachineInfo": "De koffiemachine staat voor je klaar! ☕ Hier komt binnenkort een instructievideo. Heb je eerder hulp nodig? Stuur me gerust een bericht.",
+      "coffeeMachineInfo": "Bekijk de video van de koffiemachine. Neem contact op als u hulp nodig hebt.",
       "hotWaterTileDesc": "Tijden voor warm water",
       "coDetector": "Rook- en koolmonoxidemelder",
       "parkingMapTitle": "Parkeerkaart",
@@ -3294,7 +3343,12 @@
       "returnKeysText": "Laat de sleutels van de hoofdingang van het gebouw op de tafel in het appartement liggen of leg ze terug op hun oorspronkelijke plek bij de intercom.",
       "privacy": "Privacyverklaring",
       "privacyIntro": "Persoonsgegevens, cameratoezicht en websitetechnologie",
-      "privacyFull": "Lees de volledige privacyverklaring"
+      "privacyFull": "Lees de volledige privacyverklaring",
+      "washingMachine": "Wasmachine",
+      "power": "Stroomuitval",
+      "powerIndoor": "Als de schakelaar in het appartement uitschakelt, neem dan contact op met de host voordat u deze terugzet. Open de meterkast niet en raak geen draden of onderdelen aan.",
+      "powerMeter": "Schakel krachtige apparaten uit. Neem de trap naar de begane grond (0), dan nog een trap omlaag; onderaan staan de meters. Zoek OPENDOOR. Zet alleen bij normale overbelasting en als het veilig is de hendel terug. Bel ons als stroom niet terugkomt of opnieuw uitvalt. Raak andere meters of onderdelen niet aan; grijp niet in bij water, vonken of brandlucht.",
+      "heatingAdjust": "De referentietemperatuur is 22 °C. U mag deze handmatig aanpassen zonder de planning te wijzigen."
     },
     "pl": {
       "navHome": "Start",
@@ -3735,7 +3789,7 @@
       "coDetectorTitle": "Czujnik dymu i tlenku węgla",
       "coDetectorInfo": "Połączony czujnik dymu i tlenku węgla (CO) znajduje się w połowie korytarza. Nie dotykaj go, nie zakrywaj ani nie wyłączaj. W razie alarmu natychmiast wyjdź na zewnątrz ze wszystkimi gośćmi po schodach i zadzwoń pod 112. Nie wracaj, dopóki służby nie potwierdzą bezpieczeństwa. Powiadom OpenDoor po znalezieniu się w bezpiecznym miejscu.",
       "safetyPhotoPending": "Zdjęcie do dodania",
-      "coffeeMachineInfo": "Ekspres do kawy jest do Twojej dyspozycji! ☕ Wkrótce pojawi się tutaj film z instrukcją. Jeśli wcześniej potrzebujesz pomocy, napisz do mnie.",
+      "coffeeMachineInfo": "Obejrzyj film o ekspresie do kawy. Skontaktuj się z nami, jeśli potrzebujesz pomocy.",
       "hotWaterTileDesc": "Godziny dostępności ciepłej wody",
       "coDetector": "Czujnik dymu i tlenku węgla",
       "parkingMapTitle": "Mapa parkingów",
@@ -3763,7 +3817,12 @@
       "returnKeysText": "Zostaw klucze do głównego wejścia budynku na stole w apartamencie lub odłóż je na pierwotne miejsce przy domofonie.",
       "privacy": "Polityka prywatności",
       "privacyIntro": "Dane osobowe, monitoring wizyjny i technologie strony",
-      "privacyFull": "Przeczytaj pełną informację o prywatności"
+      "privacyFull": "Przeczytaj pełną informację o prywatności",
+      "washingMachine": "Pralka",
+      "power": "Brak prądu",
+      "powerIndoor": "Jeśli wyłączy się zabezpieczenie w apartamencie, skontaktuj się z gospodarzem przed ponownym włączeniem. Nie otwieraj rozdzielnicy ani nie dotykaj przewodów i elementów.",
+      "powerMeter": "Wyłącz urządzenia o dużej mocy. Zejdź schodami na parter (0), następnie jeszcze jeden bieg schodów w dół; na końcu znajdują się liczniki. Znajdź OPENDOOR. Tylko przy zwykłym przeciążeniu i gdy jest to bezpieczne, przestaw dźwignię licznika. Jeżeli prąd nie wróci lub znowu zaniknie, zadzwoń. Nie dotykaj innych liczników ani elementów; nie interweniuj przy wodzie, iskrach lub zapachu spalenizny.",
+      "heatingAdjust": "Temperatura referencyjna wynosi 22 °C. Można ją zmieniać ręcznie bez zmiany harmonogramu."
     },
     "ro": {
       "navHome": "Acasă",
@@ -4204,7 +4263,7 @@
       "coDetectorTitle": "Detector de fum și monoxid de carbon",
       "coDetectorInfo": "Detectorul combinat de fum și monoxid de carbon (CO) se află la mijlocul coridorului. Nu îl atingeți, acoperiți sau dezactivați. În caz de alarmă ieșiți imediat afară cu toți oaspeții pe scări și sunați la 112. Nu reveniți până când echipele de intervenție nu confirmă că este sigur. Anunțați OpenDoor după ce sunteți în siguranță.",
       "safetyPhotoPending": "Fotografie în curs de adăugare",
-      "coffeeMachineInfo": "Aparatul de cafea îți stă la dispoziție! ☕ Aici va fi adăugat în curând un videoclip cu instrucțiuni. Până atunci, scrie-mi dacă ai nevoie de ajutor.",
+      "coffeeMachineInfo": "Urmăriți videoclipul aparatului de cafea. Contactați-ne dacă aveți nevoie de ajutor.",
       "hotWaterTileDesc": "Programul apei calde",
       "coDetector": "Detector de fum și monoxid de carbon",
       "parkingMapTitle": "Harta parcărilor",
@@ -4232,7 +4291,12 @@
       "returnKeysText": "Lăsați cheile intrării principale a clădirii pe masa din apartament sau puneți-le în locul inițial, lângă interfon.",
       "privacy": "Politica de confidențialitate",
       "privacyIntro": "Date cu caracter personal, supraveghere video și tehnologii ale site-ului",
-      "privacyFull": "Citiți informarea completă privind confidențialitatea"
+      "privacyFull": "Citiți informarea completă privind confidențialitatea",
+      "washingMachine": "Mașină de spălat",
+      "power": "Întreruperea curentului",
+      "powerIndoor": "Dacă siguranța din apartament se declanșează, contactați gazda înainte de rearmare. Nu deschideți tabloul și nu atingeți cabluri sau componente.",
+      "powerMeter": "Opriți aparatele puternice. Coborâți pe scări la parter (0), apoi încă un rând de scări; la capăt se află contoarele. Identificați contorul OPENDOOR. Doar în caz de suprasarcină normală și dacă este sigur, rearmați maneta. Dacă nu revine curentul sau se întrerupe din nou, sunați-ne. Nu atingeți alte contoare sau componente; nu interveniți în prezența apei, scânteilor sau mirosului de ars.",
+      "heatingAdjust": "Temperatura de referință este 22 °C. O puteți regla manual fără a modifica programarea."
     }
   },
   "reviews": {
